@@ -19,6 +19,12 @@ setup:  ## Create the virtualenv and install dependencies
 	$(PY) -m venv $(VENV)
 	$(VPIP) install --upgrade pip
 	$(VPIP) install -r requirements-dev.txt
+	@# ultralytics pulls the GUI build of OpenCV, which needs system libGL/libxcb.
+	@# Both builds share the same cv2/ directory, so keep only the headless one.
+	@$(VPY) -c "import cv2" >/dev/null 2>&1 || ( \
+	  echo "Switching OpenCV to the headless build (no system GUI libraries needed)"; \
+	  $(VPIP) uninstall -y -q opencv-python opencv-python-headless; \
+	  $(VPIP) install -q --no-deps opencv-python-headless )
 	@echo "Done. Next: make models"
 
 models:  ## Download model weights into models/

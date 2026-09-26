@@ -36,26 +36,32 @@ fi
 rm -f "${ARCHIVE}"
 echo "Building ${ARCHIVE}"
 
-zip -r -q "${ARCHIVE}" . \
-  -x '.git/*' \
-  -x '.git' \
-  -x '.venv/*' \
-  -x '.run/*' \
-  -x '*/__pycache__/*' \
-  -x '__pycache__/*' \
-  -x '*.pyc' \
-  -x '.pytest_cache/*' \
-  -x '.mypy_cache/*' \
-  -x '.ruff_cache/*' \
-  -x 'models/*.pt' \
-  -x 'models/*.onnx' \
-  -x 'outputs/*.jpg' \
-  -x '.env' \
-  -x '*.zip' \
-  -x '*.log' \
-  -x 'Dockerfile.sandbox' \
-  -x '_sandbox-ca.crt' \
-  -x '.DS_Store'
+# Zip from the PARENT directory so every path inside the archive is prefixed
+# with the project folder. Unzipping then produces one tidy directory rather
+# than scattering ~90 files into the reviewer's current folder.
+cd "$(dirname "${ROOT}")"
+
+zip -r -q "${ARCHIVE}" "${NAME}" \
+  -x "${NAME}/.git/*" \
+  -x "${NAME}/.venv/*" \
+  -x "${NAME}/.run/*" \
+  -x "${NAME}/**/__pycache__/*" \
+  -x "${NAME}/__pycache__/*" \
+  -x "${NAME}/*.pyc" \
+  -x "${NAME}/.pytest_cache/*" \
+  -x "${NAME}/.mypy_cache/*" \
+  -x "${NAME}/.ruff_cache/*" \
+  -x "${NAME}/models/*.pt" \
+  -x "${NAME}/models/*.onnx" \
+  -x "${NAME}/outputs/*.jpg" \
+  -x "${NAME}/.env" \
+  -x "${NAME}/*.zip" \
+  -x "${NAME}/*.log" \
+  -x "${NAME}/Dockerfile.sandbox" \
+  -x "${NAME}/_sandbox-ca.crt" \
+  -x "${NAME}/.DS_Store"
+
+cd "${ROOT}"
 
 SIZE="$(du -h "${ARCHIVE}" | cut -f1)"
 COUNT="$(unzip -l "${ARCHIVE}" | tail -1 | awk '{print $2}')"
@@ -65,11 +71,21 @@ echo "  archive : $(cd "$(dirname "${ARCHIVE}")" && pwd)/$(basename "${ARCHIVE}"
 echo "  size    : ${SIZE}"
 echo "  files   : ${COUNT}"
 echo
-echo "Sanity check -- these must all be present:"
+echo "Verifying archive contents:"
+
+# Build the archive's file list once and compare exactly. Matching each path
+# with a regex is fragile (paths contain dots, and unzip's listing is padded),
+# so use literal set membership instead.
+ARCHIVE_LIST="$(mktemp)"
+trap 'rm -f "${ARCHIVE_LIST}"' EXIT
+unzip -Z1 "${ARCHIVE}" | sed "s|^${NAME}/||" | sort > "${ARCHIVE_LIST}"
+
 for required in README.md SUBMISSION_CHECKLIST.md requirements.txt Dockerfile \
                 docker-compose.yml docs/technical_report.md docs/architecture.md \
-                docs/api.md app/gateway/app.py web/index.html; do
-  if unzip -l "${ARCHIVE}" | grep -q " ${required}$"; then
+                docs/api.md app/gateway/app.py app/detector/detector.py \
+                app/grouping/grouper.py app/visualization/renderer.py \
+                web/index.html run.sh Makefile .env.example; do
+  if grep -Fxq "${required}" "${ARCHIVE_LIST}"; then
     echo "  [ok]   ${required}"
   else
     echo "  [MISS] ${required}" >&2
@@ -77,9 +93,18 @@ for required in README.md SUBMISSION_CHECKLIST.md requirements.txt Dockerfile \
 done
 
 echo
-echo "Sample visualisations included:"
-unzip -l "${ARCHIVE}" | grep -c "sample_data/output/.*_visualization.jpg" \
-  | xargs -I{} echo "  {} annotated image(s)"
+echo "  annotated sample images: $(grep -c 'sample_data/output/.*_visualization\.jpg' "${ARCHIVE_LIST}" || true)"
+echo "  total files:             $(wc -l < "${ARCHIVE_LIST}" | tr -d ' ')"
+
+echo
+echo "Cross-checking against the files git tracks:"
+MISSING="$(comm -23 <(git -C "${ROOT}" ls-files | sort) "${ARCHIVE_LIST}" || true)"
+if [[ -z "${MISSING}" ]]; then
+  echo "  every tracked file is present in the archive"
+else
+  echo "  MISSING from the archive:" >&2
+  echo "${MISSING}" | sed 's/^/    /' >&2
+fi
 
 echo
 echo "Note: model weights are NOT in the archive (~33 MB, and not ours to"

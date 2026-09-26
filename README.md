@@ -607,12 +607,15 @@ Run from the project root, not from `app/` or `scripts/`.
 PORT=8080 python -m app.gateway.app      # or use another port
 ```
 
-**`ImportError: libGL.so.1` (some Linux distros)**
-The project uses `opencv-python-headless`, which needs no OpenGL. If another
-package pulled in plain `opencv-python`:
+**`ImportError: libGL.so.1` / `libxcb.so.1` (headless Linux servers)**
+Ultralytics depends on the GUI build of OpenCV, and both OpenCV distributions
+install into the same `cv2/` directory, so the headless build gets shadowed.
+`./run.sh` and `make setup` detect and fix this automatically. To do it by hand:
 ```bash
-pip uninstall -y opencv-python && pip install opencv-python-headless
+pip uninstall -y opencv-python opencv-python-headless
+pip install --no-deps opencv-python-headless
 ```
+Nothing in this project uses OpenCV's GUI functions.
 
 **Very few detections**
 Lower the threshold: `-F "confidence_threshold=0.03"`, or set
