@@ -1,0 +1,57 @@
+{
+  "images": 5,
+  "mean_total_ms": 2492.7,
+  "mean_detections": 75.4,
+  "results": [
+    {
+      "image": "1.jpg",
+      "detections": 47,
+      "groups": 12,
+      "ocr_used": true,
+      "detection_ms": 758.94,
+      "grouping_ms": 2530.31,
+      "visualization_ms": 40.24,
+      "total_ms": 3383.69
+    },
+    {
+      "image": "2.jpg",
+      "detections": 36,
+      "groups": 8,
+      "ocr_used": true,
+      "detection_ms": 570.86,
+      "grouping_ms": 1152.77,
+      "visualization_ms": 11.65,
+      "total_ms": 1764.83
+    },
+    {
+      "image": "3.jpg",
+      "detections": 46,
+      "groups": 8,
+      "ocr_used": true,
+      "detection_ms": 380.01,
+      "grouping_ms": 771.18,
+      "visualization_ms": 10.95,
+      "total_ms": 1194.39
+    },
+    {
+      "image": "4.jpg",
+      "detections": 51,
+      "groups": 14,
+      "ocr_used": true,
+      "detection_ms": 393.26,
+      "grouping_ms": 1383.47,
+      "visualization_ms": 12.52,
+      "total_ms": 1813.42
+    },
+    {
+      "image": "5.jpg",
+      "detections": 197,
+      "groups": 32,
+      "ocr_used": true,
+      "detection_ms": 886.11,
+      "grouping_ms": 3392.83,
+      "visualization_ms": 18.29,
+      "total_ms": 4306.97
+    }
+  ]
+}

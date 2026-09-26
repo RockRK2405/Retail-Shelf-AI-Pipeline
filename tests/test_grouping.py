@@ -1,0 +1,191 @@
+"""Grouping logic: OCR normalisation, label discipline, clustering, schemas."""
+from __future__ import annotations
+
+import numpy as np
+import pytest
+
+from app.detector.schemas import BBox, Detection
+from app.grouping.grouper import _union_find_clusters
+from app.grouping.ocr import (
+    OcrRecord,
+    dominant_token,
+    is_brandlike,
+    normalise_text,
+    text_similarity,
+)
+from app.grouping.schemas import GroupingResult, ProductGroup
+
+
+# ------------------------------------------------------- text normalisation
+def test_brand_tokens_survive_normalisation():
+    assert "goo.n" in normalise_text("GOO.N まっさら")
+    assert "merries" in normalise_text("Merries Trusiki")
+    assert normalise_text("Head & Shoulders") == ["head", "shoulders"]
+
+
+def test_packaging_boilerplate_is_stripped():
+    tokens = normalise_text("NEW 58 pcs Japan Quality Baby Diapers")
+    for noise in ("new", "pcs", "japan", "quality", "baby", "diapers"):
+        assert noise not in tokens
+
+
+def test_normalisation_handles_empty_and_junk_input():
+    assert normalise_text("") == []
+    assert normalise_text("!!! ??? ...") == []
+    assert normalise_text("12 34 56") == []
+
+
+# -------------------------------------------------------- brand discipline
+@pytest.mark.parametrize("token", ["merries", "goo.n", "yokosun", "moony", "bournvita"])
+def test_real_brand_names_are_accepted(token):
+    assert is_brandlike(token)
+
+
+@pytest.mark.parametrize("token", ["m58", "xl24", "92c", "l54", "2x", "38"])
+def test_pack_size_codes_are_never_used_as_brands(token):
+    assert not is_brandlike(token)
+
+
+def test_a_brand_name_needs_corroboration_from_two_crops():
+    """One OCR read is never enough to name a brand."""
+    single = [OcrRecord(tokens=["merries"], confidence=0.99), OcrRecord()]
+    assert dominant_token(single, [0, 1], min_support=2) is None
+
+    corroborated = [
+        OcrRecord(tokens=["merries"], confidence=0.95),
+        OcrRecord(tokens=["merries"], confidence=0.93),
+    ]
+    assert dominant_token(corroborated, [0, 1], min_support=2) == "merries"
+
+
+def test_a_minority_reading_does_not_name_the_group():
+    records = [
+        OcrRecord(tokens=["merries"], confidence=0.9),
+        OcrRecord(tokens=["goo.n"], confidence=0.9),
+        OcrRecord(tokens=["yokosun"], confidence=0.9),
+        OcrRecord(tokens=["moony"], confidence=0.9),
+    ]
+    assert dominant_token(records, [0, 1, 2, 3], min_support=2) is None
+
+
+def test_groups_without_any_text_stay_unnamed():
+    assert dominant_token([OcrRecord(), OcrRecord()], [0, 1], min_support=2) is None
+
+
+# ------------------------------------------------------- text similarity
+def test_shared_brand_text_scores_high():
+    assert text_similarity(["merries"], ["merries"]) == pytest.approx(1.0)
+    assert text_similarity(["goo.n", "m58"], ["goo.n", "xl38"]) == pytest.approx(0.5)
+
+
+def test_unreadable_crops_never_penalise_a_pair():
+    """OCR is positive-only evidence, so an empty read scores 0, not -1."""
+    assert text_similarity([], ["merries"]) == 0.0
+    assert text_similarity([], []) == 0.0
+
+
+def test_disjoint_text_scores_zero():
+    assert text_similarity(["merries"], ["goo.n"]) == 0.0
+
+
+# ------------------------------------------------------------- clustering
+def test_identical_items_land_in_one_group():
+    similarity = np.ones((4, 4), dtype=np.float32)
+    assert len(set(_union_find_clusters(similarity, 0.72).tolist())) == 1
+
+
+def test_dissimilar_items_land_in_separate_groups():
+    similarity = np.eye(4, dtype=np.float32)
+    assert len(set(_union_find_clusters(similarity, 0.72).tolist())) == 4
+
+
+def test_two_blocks_are_discovered_without_being_told_how_many():
+    similarity = np.array(
+        [
+            [1.0, 0.9, 0.1, 0.1],
+            [0.9, 1.0, 0.1, 0.1],
+            [0.1, 0.1, 1.0, 0.95],
+            [0.1, 0.1, 0.95, 1.0],
+        ],
+        dtype=np.float32,
+    )
+    labels = _union_find_clusters(similarity, 0.72)
+    assert len(set(labels.tolist())) == 2
+    assert labels[0] == labels[1]
+    assert labels[2] == labels[3]
+    assert labels[0] != labels[2]
+
+
+def test_threshold_controls_granularity():
+    similarity = np.array(
+        [[1.0, 0.8, 0.5], [0.8, 1.0, 0.5], [0.5, 0.5, 1.0]], dtype=np.float32
+    )
+    assert len(set(_union_find_clusters(similarity, 0.4).tolist())) == 1
+    assert len(set(_union_find_clusters(similarity, 0.75).tolist())) == 2
+    assert len(set(_union_find_clusters(similarity, 0.95).tolist())) == 3
+
+
+# ---------------------------------------------------------------- schemas
+def test_group_round_trips_and_counts_members():
+    group = ProductGroup("group_001", ["det_001", "det_002"], label="MERRIES", label_source="ocr")
+    body = group.to_dict()
+
+    assert body["member_count"] == 2
+    assert body["group_id"] == "group_001"
+    assert body["label"] == "MERRIES"
+    assert body["label_source"] == "ocr"
+
+
+def test_grouping_result_rebuilds_labels_from_json():
+    result = GroupingResult(
+        groups=[ProductGroup("group_001", ["det_001", "det_002"], label="GOO.N", label_source="ocr")],
+        assignments={"det_001": "group_001", "det_002": "group_001"},
+    )
+    restored = GroupingResult.from_dict(result.to_dict())
+
+    assert restored.labels["det_001"] == "GOO.N"
+    assert restored.assignments["det_002"] == "group_001"
+
+
+def test_unlabelled_group_falls_back_to_its_id():
+    assert ProductGroup("group_007", ["det_001"]).to_dict()["label"] == "group_007"
+
+
+# ------------------------------------------------------------- integration
+@pytest.mark.integration
+def test_real_grouper_groups_identical_products_together(shelf_image, sample_detections):
+    """Two red packs and two blue packs must not all land in one group."""
+    from app.common.config import get_settings
+    from app.grouping.grouper import get_grouper
+
+    result = get_grouper(get_settings()).group(shelf_image, sample_detections)
+
+    assert 1 < len(result.groups) <= len(sample_detections)
+    assert len(result.assignments) == len(sample_detections)
+
+    by_detection = result.assignments
+    assert by_detection["det_001"] == by_detection["det_002"], "identical reds should group"
+    assert by_detection["det_003"] == by_detection["det_004"], "identical blues should group"
+    assert by_detection["det_001"] != by_detection["det_003"], "red and blue must differ"
+
+
+@pytest.mark.integration
+def test_real_grouper_handles_zero_detections(shelf_image):
+    from app.common.config import get_settings
+    from app.grouping.grouper import get_grouper
+
+    result = get_grouper(get_settings()).group(shelf_image, [])
+    assert result.groups == []
+    assert result.assignments == {}
+
+
+@pytest.mark.integration
+def test_real_grouper_handles_a_single_detection(shelf_image):
+    from app.common.config import get_settings
+    from app.grouping.grouper import get_grouper
+
+    detections = [Detection("det_001", BBox(20, 80, 115, 320), 0.9)]
+    result = get_grouper(get_settings()).group(shelf_image, detections)
+
+    assert len(result.groups) == 1
+    assert result.groups[0].detection_ids == ["det_001"]

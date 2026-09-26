@@ -1,0 +1,48 @@
+# Retail Shelf AI Pipeline -- runtime dependencies (CPU by default).
+#
+# NOTE ON IMAGE SIZE
+# On Linux, `pip install torch` from PyPI pulls the CUDA build and ~3 GB of
+# nvidia-* wheels even on a CPU-only machine. For a much smaller install, use
+# the PyTorch CPU index instead:
+#
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#
+# or, for Docker:
+#
+#   docker compose build --build-arg TORCH_INDEX=https://download.pytorch.org/whl/cpu
+#
+# Everything else here is small.
+
+# --- web layer ---------------------------------------------------------------
+Flask==3.1.3
+Werkzeug==3.1.8
+gunicorn==26.2.0
+requests==2.34.2
+python-dotenv==1.2.3
+
+# --- detection + embeddings --------------------------------------------------
+# Ultralytics pulls torch/torchvision. Weights come from GitHub release assets
+# (see scripts/download_models.py), never from a private or paid source.
+ultralytics==8.4.163
+torch==2.14.0
+torchvision==0.29.0
+
+# --- imaging / numerics ------------------------------------------------------
+# NOTE: ultralytics depends on `opencv-python` (the GUI build), which needs
+# system libGL/libxcb. Both OpenCV distributions install into the same cv2/
+# directory, so pip ends up with one of them shadowing the other. On a headless
+# server (and in the Docker image) reinstall the headless build alone:
+#
+#   pip uninstall -y opencv-python opencv-python-headless
+#   pip install --no-deps opencv-python-headless==5.0.0.93
+#
+# Nothing in this project uses OpenCV's GUI functions.
+opencv-python-headless==5.0.0.93
+numpy==2.4.6
+scikit-learn==1.9.1
+Pillow==12.3.0
+
+# --- OCR (optional at runtime; the pipeline degrades gracefully without it) ---
+# rapidocr-onnxruntime ships its PP-OCR models inside the wheel, so OCR works
+# fully offline with no model download at run time.
+rapidocr-onnxruntime==1.4.4

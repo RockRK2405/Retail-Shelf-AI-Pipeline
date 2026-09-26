@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Retail Shelf AI Pipeline</title>
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="dot" aria-hidden="true"></span>
+    <h1>Retail Shelf AI Pipeline</h1>
+  </div>
+  <div class="status" id="serviceStatus" role="status">checking&nbsp;service…</div>
+</header>
+
+<main class="layout">
+  <!-- ------------------------------------------------ controls -->
+  <section class="panel controls" aria-labelledby="uploadHeading">
+    <h2 id="uploadHeading">1 &middot; Upload a shelf photo</h2>
+
+    <div id="dropzone" class="dropzone" tabindex="0" role="button"
+         aria-label="Choose an image or drop one here">
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/bmp,image/webp" hidden />
+      <div class="dz-empty" id="dzEmpty">
+        <strong>Drop an image here</strong>
+        <span>or click to browse &middot; JPG, PNG, BMP, WEBP</span>
+      </div>
+      <img id="preview" class="preview" alt="Selected shelf photo preview" hidden />
+    </div>
+    <p class="filename" id="fileName"></p>
+
+    <h2>2 &middot; Tune (optional)</h2>
+    <label class="slider">
+      <span>Detection confidence <output id="confOut">0.05</output></span>
+      <input type="range" id="confidence" min="0.01" max="0.60" step="0.01" value="0.05" />
+      <small>Lower finds more products on densely packed shelves.</small>
+    </label>
+    <label class="slider">
+      <span>Grouping threshold <output id="threshOut">0.72</output></span>
+      <input type="range" id="threshold" min="0.40" max="0.95" step="0.01" value="0.72" />
+      <small>Higher splits groups more aggressively.</small>
+    </label>
+
+    <button id="submitBtn" class="primary" disabled>Run pipeline</button>
+    <p class="hint" id="hint">Select an image to begin.</p>
+  </section>
+
+  <!-- ------------------------------------------------ results -->
+  <section class="panel results" aria-labelledby="resultHeading">
+    <h2 id="resultHeading">Result</h2>
+
+    <div id="idle" class="placeholder">
+      <p>Detection, grouping and the colour-coded visualisation will appear here.</p>
+    </div>
+
+    <div id="loading" class="placeholder" hidden>
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loadingText">Running detection and grouping…</p>
+    </div>
+
+    <div id="errorBox" class="errorbox" hidden>
+      <strong id="errorCode">Error</strong>
+      <p id="errorMessage"></p>
+    </div>
+
+    <div id="output" hidden>
+      <div class="metrics">
+        <div class="metric"><span id="mDet">0</span><label>products</label></div>
+        <div class="metric"><span id="mGrp">0</span><label>groups</label></div>
+        <div class="metric"><span id="mTime">0</span><label>ms total</label></div>
+      </div>
+
+      <div class="timings" id="timings"></div>
+
+      <figure class="vizwrap">
+        <img id="viz" alt="Detected products with colour-coded group boxes" />
+        <figcaption>Each colour is one product group. Labels show the group id, or a brand name when OCR evidence supports it.</figcaption>
+      </figure>
+
+      <h3>Groups</h3>
+      <div class="grouplist" id="groupList"></div>
+
+      <details class="jsonwrap">
+        <summary>Raw JSON response</summary>
+        <div class="jsonbar">
+          <button id="copyJson" class="ghost" type="button">Copy</button>
+        </div>
+        <pre id="json"></pre>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>POST <code>/predict</code> &middot; GET <code>/health</code> &middot; GET <code>/ready</code></span>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

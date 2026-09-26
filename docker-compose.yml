@@ -1,0 +1,120 @@
+# Retail Shelf AI Pipeline -- microservice topology.
+#
+#   docker compose up --build
+#     -> gateway on http://localhost:8000, calling the detector and grouping
+#        services over HTTP. This mirrors the assignment's block diagram: each
+#        block is its own process, independently scalable.
+#
+#   docker compose --profile single up --build gateway-single
+#     -> the same pipeline in one container (lowest latency, fewest moving
+#        parts). Use this if you just want to see it work.
+#
+# Scale a block independently, e.g. two detector replicas:
+#   docker compose up --build --scale detector=2
+# (Compose round-robins the internal DNS name, so no gateway change is needed.)
+
+x-common: &common
+  build:
+    context: .
+    dockerfile: Dockerfile
+    args:
+      # Uncomment for a ~3 GB smaller CPU-only image:
+      # TORCH_INDEX: https://download.pytorch.org/whl/cpu
+      TORCH_INDEX: ""
+  image: retail-shelf-pipeline:latest
+  restart: unless-stopped
+  environment: &common-env
+    DEVICE: cpu
+    LOG_LEVEL: INFO
+    LOG_JSON: "false"
+    OMP_NUM_THREADS: "2"
+
+services:
+  # ------------------------------------------------------------- detection
+  detector:
+    <<: *common
+    command: >
+      gunicorn --bind 0.0.0.0:8001
+      --workers 1 --threads 2 --worker-class gthread
+      --timeout 180 --graceful-timeout 30
+      --access-logfile - --error-logfile -
+      "app.detector.app:create_app()"
+    environment:
+      <<: *common-env
+      PORT: "8001"
+      DETECTOR_BACKEND: yoloe
+      DETECTOR_WEIGHTS: yoloe-11s-seg-pf.pt
+      DETECTION_CONFIDENCE: "0.05"
+      DETECTION_MAX_DET: "600"
+    expose: ["8001"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8001/health',timeout=5).status==200 else 1)"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 120s
+
+  # -------------------------------------------------------------- grouping
+  grouping:
+    <<: *common
+    command: >
+      gunicorn --bind 0.0.0.0:8002
+      --workers 1 --threads 2 --worker-class gthread
+      --timeout 180 --graceful-timeout 30
+      --access-logfile - --error-logfile -
+      "app.grouping.app:create_app()"
+    environment:
+      <<: *common-env
+      PORT: "8002"
+      GROUPING_THRESHOLD: "0.72"
+      OCR_ENABLED: "true"
+      OCR_WORKERS: "2"
+    expose: ["8002"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8002/health',timeout=5).status==200 else 1)"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 120s
+
+  # --------------------------------------------- gateway (public entrypoint)
+  gateway:
+    <<: *common
+    command: >
+      gunicorn --bind 0.0.0.0:8000
+      --workers 2 --threads 4 --worker-class gthread
+      --timeout 180 --graceful-timeout 30
+      --access-logfile - --error-logfile -
+      "app.gateway.app:create_app()"
+    environment:
+      <<: *common-env
+      PORT: "8000"
+      PIPELINE_MODE: http
+      DETECTOR_URL: http://detector:8001
+      GROUPING_URL: http://grouping:8002
+      MAX_IMAGE_SIZE_MB: "15"
+    ports: ["8000:8000"]
+    volumes:
+      # Generated visualisations survive a container restart and are easy to
+      # inspect from the host. In production this would be object storage.
+      - ./outputs:/app/outputs
+    depends_on:
+      detector: {condition: service_healthy}
+      grouping: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=5).status==200 else 1)"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  # ------------------------------------- single-container mode (opt-in only)
+  gateway-single:
+    <<: *common
+    profiles: ["single"]
+    environment:
+      <<: *common-env
+      PIPELINE_MODE: inproc
+    ports: ["8000:8000"]
+    volumes:
+      - ./outputs:/app/outputs
