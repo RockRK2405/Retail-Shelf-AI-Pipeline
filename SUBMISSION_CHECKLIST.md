@@ -77,7 +77,7 @@ Regenerate everything with `python scripts/run_demo.py`.
 ## 5. Test command
 
 ```bash
-pytest tests/ -q                       # 113 tests, ~0.7 s, no models needed
+pytest tests/ -q                       # 116 tests, ~0.8 s, no models needed
 RUN_INTEGRATION=1 pytest tests/ -q     # + 5 tests that load the real models
 ```
 
@@ -85,23 +85,23 @@ RUN_INTEGRATION=1 pytest tests/ -q     # + 5 tests that load the real models
 
 `make test`:
 ```
-113 passed, 5 skipped in 0.66s
+116 passed, 5 skipped in 0.75s
 ```
 
 `RUN_INTEGRATION=1 pytest tests/ -q`:
 ```
-118 passed in 7.1s
+121 passed in 7.2s
 ```
 
 `python scripts/run_demo.py`:
 ```
-1.jpg     47 products   12 groups   det  732ms  grp 2477ms  total 3297ms  brands: GOO.N, MERRIES, YOKOSUN
-2.jpg     36 products    8 groups   det  717ms  grp 1145ms  total 1904ms  brands: MERRIES
-3.jpg     46 products    8 groups   det  381ms  grp  769ms  total 1198ms  brands: SENI
-4.jpg     51 products   14 groups   det  400ms  grp 1399ms  total 1835ms  brands: VITA
-5.jpg    197 products   32 groups   det 1683ms  grp 3382ms  total 5091ms  brands: KOOSHY, RANCH
+1.jpg     47 products   12 groups   det 1059ms  grp 2626ms  total 3774ms  brands: GOO.N, MERRIES, YOKOSUN
+2.jpg     36 products    8 groups   det  713ms  grp 1106ms  total 1860ms  brands: MERRIES
+3.jpg     46 products    8 groups   det  362ms  grp  786ms  total 1183ms  brands: SENI
+4.jpg     51 products   14 groups   det  394ms  grp 1394ms  total 1824ms  brands: VITA
+5.jpg    197 products   32 groups   det 1028ms  grp 3341ms  total 4396ms  brands: KOOSHY, RANCH
 
-Mean end-to-end latency: 2665 ms
+Mean end-to-end latency: 2607 ms
 ```
 
 `curl .../predict` returns `"status": "success"` with a `bbox` and a `group_id`
@@ -126,7 +126,7 @@ Infilect_Assignment/
 │   ├── visualization/            colour-coded renderer
 │   └── gateway/                  public API, web UI, orchestration
 ├── web/                          index.html · styles.css · app.js
-├── tests/                        118 tests
+├── tests/                        121 tests
 ├── scripts/                      download_models · run_demo · services · make_submission
 ├── sample_data/
 │   ├── input/                    5 real shelf photographs
@@ -187,7 +187,7 @@ runnable.
 | Browser displays output | Web UI shows the image, counts, timings and JSON |
 | Clean JSON | `docs/api.md`, `sample_data/output/*_result.json` |
 | Errors handled | `tests/test_api.py`, `docs/api.md` error table |
-| Tests pass | `pytest tests/ -q` → 113 passed |
+| Tests pass | `pytest tests/ -q` → 116 passed |
 | Architecture documented | `docs/architecture.md` |
 | API documented | `docs/api.md` |
 | Technical report | `docs/technical_report.md` |

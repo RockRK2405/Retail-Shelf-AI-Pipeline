@@ -189,3 +189,48 @@ def test_real_grouper_handles_a_single_detection(shelf_image):
 
     assert len(result.groups) == 1
     assert result.groups[0].detection_ids == ["det_001"]
+
+
+# ------------------------------------------------- truncated-label handling
+def test_a_clipped_reading_does_not_become_a_second_brand():
+    """A box that cuts off a pack yields a consistent partial read.
+
+    "RRIES" from a clipped MERRIES passes the two-readings rule because the
+    truncation is systematic, so it is caught by substring suppression instead.
+    """
+    from app.grouping.grouper import _drop_truncated_labels
+
+    groups = [
+        ProductGroup("group_001", ["d1"] * 19, label="MERRIES", label_source="ocr", label_confidence=0.9),
+        ProductGroup("group_003", ["d2"] * 4, label="RRIES", label_source="ocr", label_confidence=0.9),
+    ]
+    _drop_truncated_labels(groups)
+
+    assert groups[0].label == "MERRIES", "the fuller reading must survive"
+    assert groups[1].label == "group_003"
+    assert groups[1].label_source == "cluster"
+    assert groups[1].label_confidence == 0.0
+
+
+def test_distinct_brands_are_not_suppressed():
+    from app.grouping.grouper import _drop_truncated_labels
+
+    groups = [
+        ProductGroup("group_001", ["d1"], label="MERRIES", label_source="ocr", label_confidence=0.9),
+        ProductGroup("group_002", ["d2"], label="GOO.N", label_source="ocr", label_confidence=0.9),
+        ProductGroup("group_003", ["d3"], label="YOKOSUN", label_source="ocr", label_confidence=0.9),
+    ]
+    _drop_truncated_labels(groups)
+
+    assert [g.label for g in groups] == ["MERRIES", "GOO.N", "YOKOSUN"]
+
+
+def test_suppression_leaves_unnamed_groups_alone():
+    from app.grouping.grouper import _drop_truncated_labels
+
+    groups = [
+        ProductGroup("group_001", ["d1"], label="MERRIES", label_source="ocr", label_confidence=0.9),
+        ProductGroup("group_002", ["d2"], label="group_002"),
+    ]
+    _drop_truncated_labels(groups)
+    assert groups[1].label == "group_002"

@@ -311,7 +311,6 @@ class SimilarityGrouper(ProductGrouper):
 
         groups: list[ProductGroup] = []
         assignments: dict[str, str] = {}
-        labels: dict[str, str] = {}
 
         for number, indices in enumerate(ordered, start=1):
             group_id = f"group_{number:03d}"
@@ -330,8 +329,14 @@ class SimilarityGrouper(ProductGrouper):
             )
             for detection_id in detection_ids:
                 assignments[detection_id] = group_id
-                labels[detection_id] = label
 
+        _drop_truncated_labels(groups)
+
+        labels = {
+            detection_id: group.label
+            for group in groups
+            for detection_id in group.detection_ids
+        }
         return GroupingResult(groups=groups, assignments=assignments, labels=labels)
 
     def _label_for(
@@ -357,6 +362,38 @@ class SimilarityGrouper(ProductGrouper):
                 if mean_conf >= self.settings.ocr_label_min_conf:
                     return token.upper(), "ocr", mean_conf
         return group_id, "cluster", 0.0
+
+
+def _drop_truncated_labels(groups: list[ProductGroup]) -> None:
+    """Un-name groups whose label is a clipped reading of a bigger group's.
+
+    A detection box that cuts off the left of a pack yields a *consistent*
+    partial read -- "RRIES" from MERRIES on every clipped facing -- so the
+    two-independent-readings rule cannot catch it. But a token that is a strict
+    substring of another group's label, on the same shelf, is a truncation
+    artefact rather than a second brand. The smaller group falls back to its
+    ``group_00N`` id; the larger, better-read group keeps the brand name.
+    """
+    named = [g for g in groups if g.label_source == "ocr"]
+    if len(named) < 2:
+        return
+
+    # Compare against longer labels first so the fullest reading wins.
+    by_length = sorted(named, key=lambda g: -len(g.label))
+    for index, group in enumerate(by_length):
+        token = group.label.lower()
+        for better in by_length[:index]:
+            other = better.label.lower()
+            if len(token) < len(other) and token in other:
+                logger.debug(
+                    "dropping truncated label %r in favour of %r",
+                    group.label,
+                    better.label,
+                )
+                group.label = group.group_id
+                group.label_source = "cluster"
+                group.label_confidence = 0.0
+                break
 
 
 def _mean_intra_similarity(similarity: np.ndarray, indices: list[int]) -> float:

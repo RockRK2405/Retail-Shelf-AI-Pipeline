@@ -1,13 +1,13 @@
 {
   "status": "success",
   "request_id": "4",
-  "processing_time_ms": 1813.42,
+  "processing_time_ms": 1824.31,
   "timings_ms": {
-    "preprocess_ms": 24.08,
-    "detection_ms": 393.26,
-    "grouping_ms": 1383.47,
-    "visualization_ms": 12.52,
-    "total_ms": 1813.42
+    "preprocess_ms": 24.0,
+    "detection_ms": 394.01,
+    "grouping_ms": 1394.11,
+    "visualization_ms": 12.09,
+    "total_ms": 1824.31
   },
   "image": {
     "width": 1125,
@@ -168,7 +168,7 @@
       "confidence": 0.0959,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "BOURN"
+      "label": "VITA"
     },
     {
       "detection_id": "det_012",
@@ -181,7 +181,7 @@
       "confidence": 0.1329,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "BOURN"
+      "label": "VITA"
     },
     {
       "detection_id": "det_013",
@@ -194,7 +194,7 @@
       "confidence": 0.1338,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "BOURN"
+      "label": "VITA"
     },
     {
       "detection_id": "det_014",
@@ -207,7 +207,7 @@
       "confidence": 0.1138,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "BOURN"
+      "label": "VITA"
     },
     {
       "detection_id": "det_015",
@@ -220,7 +220,7 @@
       "confidence": 0.1763,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "BOURN"
+      "label": "VITA"
     },
     {
       "detection_id": "det_016",
@@ -233,7 +233,7 @@
       "confidence": 0.0674,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "BOURN"
+      "label": "VITA"
     },
     {
       "detection_id": "det_017",
@@ -726,7 +726,7 @@
     },
     {
       "group_id": "group_002",
-      "label": "BOURN",
+      "label": "VITA",
       "label_source": "ocr",
       "label_confidence": 0.96,
       "member_count": 6,

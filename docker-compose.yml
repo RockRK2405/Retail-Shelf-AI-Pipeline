@@ -95,9 +95,14 @@ services:
       MAX_IMAGE_SIZE_MB: "15"
     ports: ["8000:8000"]
     volumes:
-      # Generated visualisations survive a container restart and are easy to
-      # inspect from the host. In production this would be object storage.
-      - ./outputs:/app/outputs
+      # A NAMED volume, not a host bind mount. The container runs as a non-root
+      # user (uid 10001); a bind mount would arrive owned by the host user and
+      # the app could not write into it. Docker initialises a named volume from
+      # the image, so ownership is correct everywhere.
+      # Copy the files out with:
+      #   docker compose cp gateway:/app/outputs ./outputs
+      # In production this would be object storage (S3/GCS) instead.
+      - outputs:/app/outputs
     depends_on:
       detector: {condition: service_healthy}
       grouping: {condition: service_healthy}
@@ -117,4 +122,9 @@ services:
       PIPELINE_MODE: inproc
     ports: ["8000:8000"]
     volumes:
-      - ./outputs:/app/outputs
+      - outputs:/app/outputs
+
+volumes:
+  # Generated visualisations. Survives `docker compose down`; remove it with
+  # `docker compose down -v`.
+  outputs:

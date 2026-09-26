@@ -66,11 +66,11 @@ Five real shelf photographs, 4 CPU cores, no GPU:
 
 | Image | Subject | Facings found | Groups | Brands named by OCR | Total |
 | --- | --- | --- | --- | --- | --- |
-| `1.jpg` | Japanese diaper brands | 47 | 12 | GOO.N (13), MERRIES (5), YOKOSUN (5) | 3297 ms |
-| `2.jpg` | Merries diapers | 36 | 8 | MERRIES | 1904 ms |
-| `3.jpg` | Seni adult incontinence | 46 | 8 | SENI | 1198 ms |
-| `4.jpg` | Cadbury Bournvita | 51 | 14 | VITA (19) | 1835 ms |
-| `5.jpg` | Salad dressings | 197 | 32 | KOOSHY, RANCH | 5091 ms |
+| `1.jpg` | Japanese diaper brands | 47 | 12 | GOO.N (13), MERRIES (5), YOKOSUN (5) | 3774 ms |
+| `2.jpg` | Merries diapers | 36 | 8 | MERRIES (20) | 1860 ms |
+| `3.jpg` | Seni adult incontinence | 46 | 8 | SENI | 1183 ms |
+| `4.jpg` | Cadbury Bournvita | 51 | 14 | VITA (19) | 1824 ms |
+| `5.jpg` | Salad dressings | 197 | 32 | KOOSHY, RANCH | 4396 ms |
 
 Annotated outputs are in [`sample_data/output/`](sample_data/output/) —
 `*_visualization.jpg` alongside the full `*_result.json`.
@@ -454,16 +454,16 @@ and run `make demo`. The script discovers them automatically.
 ## 11. Tests
 
 ```bash
-make test        # 113 tests, ~0.7 s, no models needed (blocks are stubbed)
+make test        # 116 tests, ~0.8 s, no models needed (blocks are stubbed)
 make test-all    # + 5 integration tests that load the real models
 ```
 
 ```
 $ make test
-113 passed, 5 skipped in 0.66s
+116 passed, 5 skipped in 0.75s
 
 $ make test-all
-118 passed in 7.1s
+121 passed in 7.2s
 ```
 
 Covered: health and readiness · the full `/predict` contract and its
@@ -483,13 +483,14 @@ stays green.
 
 | Image | Facings | Detection | Grouping | Visualise | **Total** |
 | --- | --- | --- | --- | --- | --- |
-| 1.jpg | 47 | 732 ms | 2477 ms | 41 ms | **3297 ms** |
-| 2.jpg | 36 | 717 ms | 1145 ms | 42 ms | **1904 ms** |
-| 3.jpg | 46 | 381 ms | 769 ms | 44 ms | **1198 ms** |
-| 4.jpg | 51 | 400 ms | 1399 ms | 36 ms | **1835 ms** |
-| 5.jpg | 197 | 1683 ms | 3382 ms | 55 ms | **5091 ms** |
+| 1.jpg | 47 | 1059 ms | 2626 ms | 41 ms | **3774 ms** |
+| 2.jpg | 36 | 713 ms | 1106 ms | 11 ms | **1860 ms** |
+| 3.jpg | 46 | 362 ms | 786 ms | 11 ms | **1183 ms** |
+| 4.jpg | 51 | 394 ms | 1394 ms | 12 ms | **1824 ms** |
+| 5.jpg | 197 | 1028 ms | 3341 ms | 18 ms | **4396 ms** |
 
-Mean **~2.7 s**. Model load (~3.6 s) happens once at startup, never per request.
+Mean **2607 ms**. These are the exact numbers in
+[`sample_data/output/summary.json`](sample_data/output/summary.json). Model load (~3.6 s) happens once at startup, never per request.
 
 ### Optimisations applied, with measurements
 

@@ -396,13 +396,13 @@ Measured on 4 CPU cores, no GPU, `PIPELINE_MODE=inproc`, images downscaled to a
 
 | image | facings | groups | detection | grouping | visualise | **total** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.jpg | 47 | 12 | 732 ms | 2477 ms | 41 ms | **3297 ms** |
-| 2.jpg | 36 | 8 | 717 ms | 1145 ms | 42 ms | **1904 ms** |
-| 3.jpg | 46 | 8 | 381 ms | 769 ms | 44 ms | **1198 ms** |
-| 4.jpg | 51 | 14 | 400 ms | 1399 ms | 36 ms | **1835 ms** |
-| 5.jpg | 197 | 32 | 1683 ms | 3382 ms | 55 ms | **5091 ms** |
+| 1.jpg | 47 | 12 | 1059 ms | 2626 ms | 41 ms | **3774 ms** |
+| 2.jpg | 36 | 8 | 713 ms | 1106 ms | 11 ms | **1860 ms** |
+| 3.jpg | 46 | 8 | 362 ms | 786 ms | 11 ms | **1183 ms** |
+| 4.jpg | 51 | 14 | 394 ms | 1394 ms | 12 ms | **1824 ms** |
+| 5.jpg | 197 | 32 | 1028 ms | 3341 ms | 18 ms | **4396 ms** |
 
-Mean end-to-end: **~2.7 s**. Model load (~3.6 s for all three) happens once at
+Mean end-to-end: **2607 ms**. Model load (~3.6 s for all three) happens once at
 startup and is not in the request path.
 
 ### What was optimised, with evidence

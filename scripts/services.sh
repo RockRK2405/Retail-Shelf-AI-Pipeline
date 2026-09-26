@@ -14,6 +14,18 @@ mkdir -p "${RUN_DIR}"
 
 [[ -x "${PY}" ]] || PY="$(command -v python3)"
 
+_port_in_use() {  # port
+  local port="$1"
+  if command -v ss >/dev/null 2>&1; then
+    ss -ltn 2>/dev/null | grep -qE "[:.]${port}\\b"
+  elif command -v lsof >/dev/null 2>&1; then
+    lsof -iTCP:"${port}" -sTCP:LISTEN >/dev/null 2>&1
+  else
+    # No inspection tool: fall back to asking the port directly.
+    curl -sf -m 2 "http://127.0.0.1:${port}/health" >/dev/null 2>&1
+  fi
+}
+
 _wait_for() {  # url, name, timeout
   local url="$1" name="$2" timeout="${3:-180}"
   for ((i = 1; i <= timeout; i++)); do
@@ -34,6 +46,20 @@ _spawn() {  # name, module, port, extra_env...
   if [[ -f "${pidfile}" ]] && kill -0 "$(cat "${pidfile}")" 2>/dev/null; then
     echo "  ${name} already running (pid $(cat "${pidfile}"))"
     return 0
+  fi
+
+  # A previous run may have left a process holding this port without a PID
+  # file (a crash, a manual kill, or a deleted .run/). Without this check the
+  # new process fails to bind and the caller silently talks to the old one --
+  # possibly in a different PIPELINE_MODE.
+  if _port_in_use "${port}"; then
+    echo "  port ${port} is already in use; stopping the previous pipeline first"
+    cmd_stop
+    sleep 1
+    if _port_in_use "${port}"; then
+      echo "  ERROR: port ${port} is still in use by another program." >&2
+      return 1
+    fi
   fi
 
   echo "  starting ${name} on :${port}"
