@@ -102,3 +102,69 @@ def test_api_backend_requires_a_key():
 
     with pytest.raises(SystemExit, match="api-key"):
         DriveApiBackend("https://drive.google.com/drive/folders/1AbC_defGHI-jkl", api_key=None)
+
+
+def test_only_successes_count_as_done(tmp_path: Path):
+    """A failed image must be retried on resume, not silently skipped."""
+    manifest = Manifest(tmp_path / "m.jsonl")
+    manifest.append({"image": "ok.jpg", "status": "success"})
+    manifest.append({"image": "bad.jpg", "status": "error", "error": "403"})
+
+    assert manifest.succeeded == {"ok.jpg"}
+    assert "bad.jpg" in manifest.done          # recorded for inspection
+    assert "bad.jpg" not in manifest.succeeded  # but still pending
+
+
+def test_resume_retries_failures_and_skips_successes(tmp_path: Path):
+    for name in ("ok.jpg", "bad.jpg", "new.jpg"):
+        (tmp_path / name).write_bytes(b"x")
+
+    manifest = Manifest(tmp_path / "m.jsonl")
+    manifest.append({"image": "ok.jpg", "status": "success"})
+    manifest.append({"image": "bad.jpg", "status": "error"})
+
+    images = LocalBackend(str(tmp_path)).list_images()
+    pending = [i.name for i in images if i.name not in manifest.succeeded]
+    assert sorted(pending) == ["bad.jpg", "new.jpg"]
+
+
+# ------------------------------------------------------------- secret safety
+def test_api_keys_are_redacted_from_error_text():
+    """A Drive error quotes the request URL, which carries the API key.
+
+    Without redaction a single 403 writes the caller's credential into the
+    manifest and the error log -- which are committed artefacts.
+    """
+    from evaluate_drive_dataset import redact
+
+    leaked = (
+        "HTTPError: 403 for url: https://www.googleapis.com/drive/v3/files/abc"
+        "?alt=media&key=AIzaSyFAKEKEY1234567890abcdefXYZ&supportsAllDrives=true"
+    )
+    cleaned = redact(leaked)
+    assert "AIzaSy" not in cleaned
+    assert "REDACTED" in cleaned
+    assert "googleapis.com" in cleaned  # the useful part survives
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "bare AIzaSyFAKEKEY1234567890abcdefXYZ inline",
+        "?key=AIzaSyFAKEKEY1234567890abcdefXYZ",
+        "&access_token=ya29.SOMETHINGSECRET",
+    ],
+)
+def test_credential_shapes_are_all_scrubbed(text):
+    from evaluate_drive_dataset import redact
+
+    cleaned = redact(text)
+    assert "AIzaSy" not in cleaned
+    assert "ya29.SOMETHINGSECRET" not in cleaned
+
+
+def test_redaction_leaves_ordinary_text_alone():
+    from evaluate_drive_dataset import redact
+
+    msg = "InvalidImageError: Image is corrupted or could not be decoded."
+    assert redact(msg) == msg

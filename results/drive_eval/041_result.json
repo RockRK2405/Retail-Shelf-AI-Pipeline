@@ -1,0 +1,659 @@
+{
+  "status": "success",
+  "request_id": "041",
+  "processing_time_ms": 2926.78,
+  "timings_ms": {
+    "preprocess_ms": 627.99,
+    "detection_ms": 601.1,
+    "grouping_ms": 1684.61,
+    "visualization_ms": 12.97,
+    "total_ms": 2926.78
+  },
+  "image": {
+    "width": 5580,
+    "height": 3720,
+    "processed_width": 1600,
+    "processed_height": 1067
+  },
+  "parameters": {
+    "confidence_threshold": 0.05,
+    "group_threshold": 0.72
+  },
+  "summary": {
+    "detection_count": 32,
+    "group_count": 17,
+    "largest_group_size": 5,
+    "ocr_used": true,
+    "embedding_used": true
+  },
+  "detections": [
+    {
+      "detection_id": "det_001",
+      "bbox": {
+        "x1": 2,
+        "y1": 0,
+        "x2": 1206,
+        "y2": 151
+      },
+      "confidence": 0.111,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "FUJIFILM"
+    },
+    {
+      "detection_id": "det_002",
+      "bbox": {
+        "x1": 1245,
+        "y1": 146,
+        "x2": 1317,
+        "y2": 177
+      },
+      "confidence": 0.1383,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_003",
+      "bbox": {
+        "x1": 4,
+        "y1": 166,
+        "x2": 1102,
+        "y2": 281
+      },
+      "confidence": 0.0545,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_004",
+      "bbox": {
+        "x1": 534,
+        "y1": 173,
+        "x2": 1599,
+        "y2": 293
+      },
+      "confidence": 0.0596,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_005",
+      "bbox": {
+        "x1": 26,
+        "y1": 279,
+        "x2": 811,
+        "y2": 438
+      },
+      "confidence": 0.2511,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_006",
+      "bbox": {
+        "x1": 808,
+        "y1": 284,
+        "x2": 1600,
+        "y2": 456
+      },
+      "confidence": 0.1038,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_007",
+      "bbox": {
+        "x1": 0,
+        "y1": 467,
+        "x2": 818,
+        "y2": 660
+      },
+      "confidence": 0.1825,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_008",
+      "bbox": {
+        "x1": 823,
+        "y1": 482,
+        "x2": 1480,
+        "y2": 634
+      },
+      "confidence": 0.1475,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_009",
+      "bbox": {
+        "x1": 1432,
+        "y1": 528,
+        "x2": 1600,
+        "y2": 629
+      },
+      "confidence": 0.0655,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_010",
+      "bbox": {
+        "x1": 1,
+        "y1": 762,
+        "x2": 79,
+        "y2": 805
+      },
+      "confidence": 0.0709,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_011",
+      "bbox": {
+        "x1": 79,
+        "y1": 710,
+        "x2": 184,
+        "y2": 806
+      },
+      "confidence": 0.0578,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_012",
+      "bbox": {
+        "x1": 620,
+        "y1": 705,
+        "x2": 665,
+        "y2": 752
+      },
+      "confidence": 0.1642,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_013",
+      "bbox": {
+        "x1": 1176,
+        "y1": 711,
+        "x2": 1240,
+        "y2": 750
+      },
+      "confidence": 0.068,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_014",
+      "bbox": {
+        "x1": 1208,
+        "y1": 705,
+        "x2": 1264,
+        "y2": 754
+      },
+      "confidence": 0.0923,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_015",
+      "bbox": {
+        "x1": 72,
+        "y1": 807,
+        "x2": 136,
+        "y2": 829
+      },
+      "confidence": 0.0723,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_016",
+      "bbox": {
+        "x1": 134,
+        "y1": 790,
+        "x2": 202,
+        "y2": 835
+      },
+      "confidence": 0.058,
+      "class_name": "product",
+      "group_id": "group_012",
+      "label": "group_012"
+    },
+    {
+      "detection_id": "det_017",
+      "bbox": {
+        "x1": 202,
+        "y1": 759,
+        "x2": 301,
+        "y2": 868
+      },
+      "confidence": 0.0608,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_018",
+      "bbox": {
+        "x1": 898,
+        "y1": 749,
+        "x2": 950,
+        "y2": 857
+      },
+      "confidence": 0.0785,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_019",
+      "bbox": {
+        "x1": 952,
+        "y1": 748,
+        "x2": 1004,
+        "y2": 855
+      },
+      "confidence": 0.0761,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_020",
+      "bbox": {
+        "x1": 1003,
+        "y1": 748,
+        "x2": 1057,
+        "y2": 854
+      },
+      "confidence": 0.0706,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_021",
+      "bbox": {
+        "x1": 1058,
+        "y1": 729,
+        "x2": 1121,
+        "y2": 854
+      },
+      "confidence": 0.0994,
+      "class_name": "product",
+      "group_id": "group_013",
+      "label": "group_013"
+    },
+    {
+      "detection_id": "det_022",
+      "bbox": {
+        "x1": 1179,
+        "y1": 754,
+        "x2": 1224,
+        "y2": 824
+      },
+      "confidence": 0.1809,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_023",
+      "bbox": {
+        "x1": 1232,
+        "y1": 781,
+        "x2": 1436,
+        "y2": 860
+      },
+      "confidence": 0.0541,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "FUJIFILM"
+    },
+    {
+      "detection_id": "det_024",
+      "bbox": {
+        "x1": 1525,
+        "y1": 778,
+        "x2": 1600,
+        "y2": 831
+      },
+      "confidence": 0.0773,
+      "class_name": "product",
+      "group_id": "group_014",
+      "label": "group_014"
+    },
+    {
+      "detection_id": "det_025",
+      "bbox": {
+        "x1": 1,
+        "y1": 840,
+        "x2": 60,
+        "y2": 864
+      },
+      "confidence": 0.0618,
+      "class_name": "product",
+      "group_id": "group_015",
+      "label": "group_015"
+    },
+    {
+      "detection_id": "det_026",
+      "bbox": {
+        "x1": 67,
+        "y1": 837,
+        "x2": 134,
+        "y2": 860
+      },
+      "confidence": 0.0779,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_027",
+      "bbox": {
+        "x1": 134,
+        "y1": 840,
+        "x2": 200,
+        "y2": 861
+      },
+      "confidence": 0.103,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_028",
+      "bbox": {
+        "x1": 7,
+        "y1": 905,
+        "x2": 1072,
+        "y2": 970
+      },
+      "confidence": 0.0517,
+      "class_name": "product",
+      "group_id": "group_016",
+      "label": "group_016"
+    },
+    {
+      "detection_id": "det_029",
+      "bbox": {
+        "x1": 837,
+        "y1": 904,
+        "x2": 974,
+        "y2": 1065
+      },
+      "confidence": 0.1964,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "FUJIFILM"
+    },
+    {
+      "detection_id": "det_030",
+      "bbox": {
+        "x1": 981,
+        "y1": 903,
+        "x2": 1106,
+        "y2": 1067
+      },
+      "confidence": 0.1833,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "FUJIFILM"
+    },
+    {
+      "detection_id": "det_031",
+      "bbox": {
+        "x1": 1114,
+        "y1": 895,
+        "x2": 1573,
+        "y2": 1067
+      },
+      "confidence": 0.057,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "FUJIFILM"
+    },
+    {
+      "detection_id": "det_032",
+      "bbox": {
+        "x1": 11,
+        "y1": 974,
+        "x2": 835,
+        "y2": 1067
+      },
+      "confidence": 0.0687,
+      "class_name": "product",
+      "group_id": "group_017",
+      "label": "group_017"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "group_001",
+      "label": "FUJIFILM",
+      "label_source": "ocr",
+      "label_confidence": 0.878,
+      "member_count": 5,
+      "detection_ids": [
+        "det_001",
+        "det_023",
+        "det_029",
+        "det_030",
+        "det_031"
+      ],
+      "cohesion": 0.808
+    },
+    {
+      "group_id": "group_002",
+      "label": "group_002",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 4,
+      "detection_ids": [
+        "det_005",
+        "det_006",
+        "det_007",
+        "det_008"
+      ],
+      "cohesion": 0.792
+    },
+    {
+      "group_id": "group_003",
+      "label": "group_003",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 3,
+      "detection_ids": [
+        "det_015",
+        "det_026",
+        "det_027"
+      ],
+      "cohesion": 0.875
+    },
+    {
+      "group_id": "group_004",
+      "label": "group_004",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 3,
+      "detection_ids": [
+        "det_018",
+        "det_019",
+        "det_020"
+      ],
+      "cohesion": 0.961
+    },
+    {
+      "group_id": "group_005",
+      "label": "group_005",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_003",
+        "det_004"
+      ],
+      "cohesion": 0.889
+    },
+    {
+      "group_id": "group_006",
+      "label": "group_006",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_010",
+        "det_022"
+      ],
+      "cohesion": 0.733
+    },
+    {
+      "group_id": "group_007",
+      "label": "group_007",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_011",
+        "det_017"
+      ],
+      "cohesion": 0.833
+    },
+    {
+      "group_id": "group_008",
+      "label": "group_008",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_013",
+        "det_014"
+      ],
+      "cohesion": 0.841
+    },
+    {
+      "group_id": "group_009",
+      "label": "group_009",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_002"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_010",
+      "label": "group_010",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_009"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_011",
+      "label": "group_011",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_012"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_012",
+      "label": "group_012",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_016"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_013",
+      "label": "group_013",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_021"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_014",
+      "label": "group_014",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_024"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_015",
+      "label": "group_015",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_025"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_016",
+      "label": "group_016",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_028"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_017",
+      "label": "group_017",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_032"
+      ],
+      "cohesion": 1.0
+    }
+  ],
+  "models": {
+    "detector": "yoloe-11s-seg-pf.pt",
+    "detector_backend": "ultralytics-yoloe"
+  },
+  "visualization": {
+    "available": true,
+    "url": "/outputs/041_visualization.jpg"
+  }
+}

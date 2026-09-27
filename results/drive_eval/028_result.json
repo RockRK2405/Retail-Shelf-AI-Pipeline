@@ -1,0 +1,3157 @@
+{
+  "status": "success",
+  "request_id": "028",
+  "processing_time_ms": 4221.97,
+  "timings_ms": {
+    "preprocess_ms": 205.85,
+    "detection_ms": 3119.12,
+    "grouping_ms": 876.23,
+    "visualization_ms": 20.66,
+    "total_ms": 4221.97
+  },
+  "image": {
+    "width": 2952,
+    "height": 3751,
+    "processed_width": 1259,
+    "processed_height": 1600
+  },
+  "parameters": {
+    "confidence_threshold": 0.05,
+    "group_threshold": 0.72
+  },
+  "summary": {
+    "detection_count": 219,
+    "group_count": 5,
+    "largest_group_size": 66,
+    "ocr_used": true,
+    "embedding_used": true
+  },
+  "detections": [
+    {
+      "detection_id": "det_001",
+      "bbox": {
+        "x1": 391,
+        "y1": 47,
+        "x2": 429,
+        "y2": 99
+      },
+      "confidence": 0.184,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_002",
+      "bbox": {
+        "x1": 468,
+        "y1": 30,
+        "x2": 510,
+        "y2": 100
+      },
+      "confidence": 0.1487,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_003",
+      "bbox": {
+        "x1": 716,
+        "y1": 0,
+        "x2": 756,
+        "y2": 80
+      },
+      "confidence": 0.0877,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_004",
+      "bbox": {
+        "x1": 888,
+        "y1": 0,
+        "x2": 947,
+        "y2": 77
+      },
+      "confidence": 0.0862,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_005",
+      "bbox": {
+        "x1": 994,
+        "y1": 41,
+        "x2": 1019,
+        "y2": 105
+      },
+      "confidence": 0.0972,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_006",
+      "bbox": {
+        "x1": 1,
+        "y1": 53,
+        "x2": 87,
+        "y2": 308
+      },
+      "confidence": 0.4157,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_007",
+      "bbox": {
+        "x1": 81,
+        "y1": 49,
+        "x2": 167,
+        "y2": 334
+      },
+      "confidence": 0.5289,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_008",
+      "bbox": {
+        "x1": 161,
+        "y1": 44,
+        "x2": 246,
+        "y2": 318
+      },
+      "confidence": 0.4638,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_009",
+      "bbox": {
+        "x1": 236,
+        "y1": 45,
+        "x2": 323,
+        "y2": 336
+      },
+      "confidence": 0.5643,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_010",
+      "bbox": {
+        "x1": 321,
+        "y1": 44,
+        "x2": 410,
+        "y2": 337
+      },
+      "confidence": 0.6185,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_011",
+      "bbox": {
+        "x1": 389,
+        "y1": 61,
+        "x2": 420,
+        "y2": 259
+      },
+      "confidence": 0.1265,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_012",
+      "bbox": {
+        "x1": 414,
+        "y1": 44,
+        "x2": 491,
+        "y2": 299
+      },
+      "confidence": 0.5981,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_013",
+      "bbox": {
+        "x1": 490,
+        "y1": 39,
+        "x2": 576,
+        "y2": 301
+      },
+      "confidence": 0.5512,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_014",
+      "bbox": {
+        "x1": 582,
+        "y1": 33,
+        "x2": 661,
+        "y2": 296
+      },
+      "confidence": 0.5916,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_015",
+      "bbox": {
+        "x1": 662,
+        "y1": 37,
+        "x2": 743,
+        "y2": 295
+      },
+      "confidence": 0.6675,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_016",
+      "bbox": {
+        "x1": 741,
+        "y1": 38,
+        "x2": 820,
+        "y2": 294
+      },
+      "confidence": 0.6159,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_017",
+      "bbox": {
+        "x1": 830,
+        "y1": 42,
+        "x2": 912,
+        "y2": 288
+      },
+      "confidence": 0.5055,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_018",
+      "bbox": {
+        "x1": 915,
+        "y1": 22,
+        "x2": 998,
+        "y2": 288
+      },
+      "confidence": 0.6079,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_019",
+      "bbox": {
+        "x1": 1005,
+        "y1": 1,
+        "x2": 1258,
+        "y2": 349
+      },
+      "confidence": 0.1011,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_020",
+      "bbox": {
+        "x1": 24,
+        "y1": 299,
+        "x2": 1257,
+        "y2": 379
+      },
+      "confidence": 0.1155,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_021",
+      "bbox": {
+        "x1": 123,
+        "y1": 491,
+        "x2": 154,
+        "y2": 573
+      },
+      "confidence": 0.1137,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_022",
+      "bbox": {
+        "x1": 187,
+        "y1": 487,
+        "x2": 225,
+        "y2": 579
+      },
+      "confidence": 0.1622,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_023",
+      "bbox": {
+        "x1": 269,
+        "y1": 494,
+        "x2": 305,
+        "y2": 576
+      },
+      "confidence": 0.1133,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_024",
+      "bbox": {
+        "x1": 347,
+        "y1": 490,
+        "x2": 396,
+        "y2": 565
+      },
+      "confidence": 0.1205,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_025",
+      "bbox": {
+        "x1": 402,
+        "y1": 492,
+        "x2": 458,
+        "y2": 558
+      },
+      "confidence": 0.1653,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_026",
+      "bbox": {
+        "x1": 491,
+        "y1": 490,
+        "x2": 529,
+        "y2": 560
+      },
+      "confidence": 0.1076,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_027",
+      "bbox": {
+        "x1": 562,
+        "y1": 486,
+        "x2": 606,
+        "y2": 565
+      },
+      "confidence": 0.084,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_028",
+      "bbox": {
+        "x1": 741,
+        "y1": 477,
+        "x2": 783,
+        "y2": 565
+      },
+      "confidence": 0.1657,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_029",
+      "bbox": {
+        "x1": 813,
+        "y1": 481,
+        "x2": 847,
+        "y2": 568
+      },
+      "confidence": 0.183,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_030",
+      "bbox": {
+        "x1": 886,
+        "y1": 478,
+        "x2": 929,
+        "y2": 578
+      },
+      "confidence": 0.1583,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_031",
+      "bbox": {
+        "x1": 957,
+        "y1": 476,
+        "x2": 988,
+        "y2": 549
+      },
+      "confidence": 0.1506,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_032",
+      "bbox": {
+        "x1": 1119,
+        "y1": 478,
+        "x2": 1164,
+        "y2": 626
+      },
+      "confidence": 0.188,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_033",
+      "bbox": {
+        "x1": 0,
+        "y1": 500,
+        "x2": 68,
+        "y2": 745
+      },
+      "confidence": 0.3923,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_034",
+      "bbox": {
+        "x1": 61,
+        "y1": 503,
+        "x2": 142,
+        "y2": 745
+      },
+      "confidence": 0.3791,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_035",
+      "bbox": {
+        "x1": 139,
+        "y1": 503,
+        "x2": 216,
+        "y2": 745
+      },
+      "confidence": 0.5789,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_036",
+      "bbox": {
+        "x1": 211,
+        "y1": 501,
+        "x2": 290,
+        "y2": 745
+      },
+      "confidence": 0.4486,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_037",
+      "bbox": {
+        "x1": 285,
+        "y1": 506,
+        "x2": 365,
+        "y2": 747
+      },
+      "confidence": 0.5723,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_038",
+      "bbox": {
+        "x1": 363,
+        "y1": 502,
+        "x2": 441,
+        "y2": 746
+      },
+      "confidence": 0.5298,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_039",
+      "bbox": {
+        "x1": 444,
+        "y1": 501,
+        "x2": 519,
+        "y2": 749
+      },
+      "confidence": 0.5027,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_040",
+      "bbox": {
+        "x1": 522,
+        "y1": 501,
+        "x2": 592,
+        "y2": 745
+      },
+      "confidence": 0.502,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_041",
+      "bbox": {
+        "x1": 595,
+        "y1": 494,
+        "x2": 669,
+        "y2": 742
+      },
+      "confidence": 0.3747,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_042",
+      "bbox": {
+        "x1": 671,
+        "y1": 489,
+        "x2": 746,
+        "y2": 751
+      },
+      "confidence": 0.5565,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_043",
+      "bbox": {
+        "x1": 748,
+        "y1": 493,
+        "x2": 825,
+        "y2": 740
+      },
+      "confidence": 0.4698,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_044",
+      "bbox": {
+        "x1": 825,
+        "y1": 491,
+        "x2": 903,
+        "y2": 747
+      },
+      "confidence": 0.4625,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_045",
+      "bbox": {
+        "x1": 902,
+        "y1": 493,
+        "x2": 981,
+        "y2": 740
+      },
+      "confidence": 0.4303,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_046",
+      "bbox": {
+        "x1": 980,
+        "y1": 492,
+        "x2": 1060,
+        "y2": 739
+      },
+      "confidence": 0.5073,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_047",
+      "bbox": {
+        "x1": 1059,
+        "y1": 490,
+        "x2": 1136,
+        "y2": 742
+      },
+      "confidence": 0.5374,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_048",
+      "bbox": {
+        "x1": 1132,
+        "y1": 483,
+        "x2": 1210,
+        "y2": 742
+      },
+      "confidence": 0.1405,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_049",
+      "bbox": {
+        "x1": 1167,
+        "y1": 486,
+        "x2": 1258,
+        "y2": 758
+      },
+      "confidence": 0.4947,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_050",
+      "bbox": {
+        "x1": 2,
+        "y1": 838,
+        "x2": 25,
+        "y2": 923
+      },
+      "confidence": 0.166,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_051",
+      "bbox": {
+        "x1": 15,
+        "y1": 854,
+        "x2": 61,
+        "y2": 944
+      },
+      "confidence": 0.2501,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_052",
+      "bbox": {
+        "x1": 22,
+        "y1": 822,
+        "x2": 53,
+        "y2": 876
+      },
+      "confidence": 0.114,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_053",
+      "bbox": {
+        "x1": 65,
+        "y1": 834,
+        "x2": 98,
+        "y2": 899
+      },
+      "confidence": 0.3865,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_054",
+      "bbox": {
+        "x1": 141,
+        "y1": 820,
+        "x2": 178,
+        "y2": 905
+      },
+      "confidence": 0.0591,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_055",
+      "bbox": {
+        "x1": 158,
+        "y1": 855,
+        "x2": 186,
+        "y2": 940
+      },
+      "confidence": 0.1433,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_056",
+      "bbox": {
+        "x1": 193,
+        "y1": 835,
+        "x2": 226,
+        "y2": 894
+      },
+      "confidence": 0.2341,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_057",
+      "bbox": {
+        "x1": 234,
+        "y1": 854,
+        "x2": 266,
+        "y2": 927
+      },
+      "confidence": 0.3565,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_058",
+      "bbox": {
+        "x1": 235,
+        "y1": 838,
+        "x2": 280,
+        "y2": 899
+      },
+      "confidence": 0.1876,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_059",
+      "bbox": {
+        "x1": 297,
+        "y1": 855,
+        "x2": 336,
+        "y2": 934
+      },
+      "confidence": 0.1989,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_060",
+      "bbox": {
+        "x1": 318,
+        "y1": 837,
+        "x2": 349,
+        "y2": 898
+      },
+      "confidence": 0.1795,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_061",
+      "bbox": {
+        "x1": 354,
+        "y1": 853,
+        "x2": 402,
+        "y2": 944
+      },
+      "confidence": 0.2784,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_062",
+      "bbox": {
+        "x1": 374,
+        "y1": 835,
+        "x2": 409,
+        "y2": 894
+      },
+      "confidence": 0.1879,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_063",
+      "bbox": {
+        "x1": 405,
+        "y1": 826,
+        "x2": 450,
+        "y2": 875
+      },
+      "confidence": 0.0585,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_064",
+      "bbox": {
+        "x1": 427,
+        "y1": 845,
+        "x2": 470,
+        "y2": 935
+      },
+      "confidence": 0.171,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_065",
+      "bbox": {
+        "x1": 467,
+        "y1": 843,
+        "x2": 529,
+        "y2": 944
+      },
+      "confidence": 0.1411,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_066",
+      "bbox": {
+        "x1": 517,
+        "y1": 821,
+        "x2": 553,
+        "y2": 922
+      },
+      "confidence": 0.0505,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_067",
+      "bbox": {
+        "x1": 563,
+        "y1": 837,
+        "x2": 612,
+        "y2": 916
+      },
+      "confidence": 0.224,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_068",
+      "bbox": {
+        "x1": 569,
+        "y1": 817,
+        "x2": 604,
+        "y2": 874
+      },
+      "confidence": 0.1621,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_069",
+      "bbox": {
+        "x1": 611,
+        "y1": 845,
+        "x2": 652,
+        "y2": 938
+      },
+      "confidence": 0.0641,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_070",
+      "bbox": {
+        "x1": 637,
+        "y1": 818,
+        "x2": 676,
+        "y2": 905
+      },
+      "confidence": 0.4782,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_071",
+      "bbox": {
+        "x1": 679,
+        "y1": 817,
+        "x2": 733,
+        "y2": 890
+      },
+      "confidence": 0.0537,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_072",
+      "bbox": {
+        "x1": 685,
+        "y1": 841,
+        "x2": 734,
+        "y2": 920
+      },
+      "confidence": 0.0715,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_073",
+      "bbox": {
+        "x1": 736,
+        "y1": 818,
+        "x2": 775,
+        "y2": 880
+      },
+      "confidence": 0.0943,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_074",
+      "bbox": {
+        "x1": 744,
+        "y1": 834,
+        "x2": 794,
+        "y2": 933
+      },
+      "confidence": 0.2841,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_075",
+      "bbox": {
+        "x1": 794,
+        "y1": 831,
+        "x2": 838,
+        "y2": 869
+      },
+      "confidence": 0.0873,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_076",
+      "bbox": {
+        "x1": 803,
+        "y1": 851,
+        "x2": 850,
+        "y2": 932
+      },
+      "confidence": 0.2118,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_077",
+      "bbox": {
+        "x1": 853,
+        "y1": 816,
+        "x2": 888,
+        "y2": 877
+      },
+      "confidence": 0.3396,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_078",
+      "bbox": {
+        "x1": 869,
+        "y1": 845,
+        "x2": 902,
+        "y2": 936
+      },
+      "confidence": 0.3983,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_079",
+      "bbox": {
+        "x1": 929,
+        "y1": 824,
+        "x2": 969,
+        "y2": 885
+      },
+      "confidence": 0.0952,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_080",
+      "bbox": {
+        "x1": 945,
+        "y1": 836,
+        "x2": 983,
+        "y2": 899
+      },
+      "confidence": 0.1764,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_081",
+      "bbox": {
+        "x1": 949,
+        "y1": 851,
+        "x2": 991,
+        "y2": 939
+      },
+      "confidence": 0.1574,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_082",
+      "bbox": {
+        "x1": 992,
+        "y1": 816,
+        "x2": 1023,
+        "y2": 870
+      },
+      "confidence": 0.3522,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_083",
+      "bbox": {
+        "x1": 1005,
+        "y1": 853,
+        "x2": 1042,
+        "y2": 923
+      },
+      "confidence": 0.073,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_084",
+      "bbox": {
+        "x1": 1023,
+        "y1": 851,
+        "x2": 1052,
+        "y2": 933
+      },
+      "confidence": 0.1193,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_085",
+      "bbox": {
+        "x1": 1070,
+        "y1": 816,
+        "x2": 1115,
+        "y2": 874
+      },
+      "confidence": 0.2149,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_086",
+      "bbox": {
+        "x1": 1082,
+        "y1": 832,
+        "x2": 1128,
+        "y2": 915
+      },
+      "confidence": 0.1036,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_087",
+      "bbox": {
+        "x1": 1185,
+        "y1": 853,
+        "x2": 1217,
+        "y2": 922
+      },
+      "confidence": 0.1778,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_088",
+      "bbox": {
+        "x1": 1210,
+        "y1": 823,
+        "x2": 1249,
+        "y2": 880
+      },
+      "confidence": 0.2025,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_089",
+      "bbox": {
+        "x1": 82,
+        "y1": 870,
+        "x2": 117,
+        "y2": 949
+      },
+      "confidence": 0.3963,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_090",
+      "bbox": {
+        "x1": 139,
+        "y1": 869,
+        "x2": 180,
+        "y2": 952
+      },
+      "confidence": 0.2212,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_091",
+      "bbox": {
+        "x1": 206,
+        "y1": 864,
+        "x2": 256,
+        "y2": 957
+      },
+      "confidence": 0.2559,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_092",
+      "bbox": {
+        "x1": 279,
+        "y1": 875,
+        "x2": 323,
+        "y2": 943
+      },
+      "confidence": 0.1588,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_093",
+      "bbox": {
+        "x1": 402,
+        "y1": 870,
+        "x2": 462,
+        "y2": 947
+      },
+      "confidence": 0.0515,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_094",
+      "bbox": {
+        "x1": 557,
+        "y1": 862,
+        "x2": 600,
+        "y2": 954
+      },
+      "confidence": 0.1188,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_095",
+      "bbox": {
+        "x1": 678,
+        "y1": 862,
+        "x2": 722,
+        "y2": 943
+      },
+      "confidence": 0.1367,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_096",
+      "bbox": {
+        "x1": 816,
+        "y1": 869,
+        "x2": 862,
+        "y2": 941
+      },
+      "confidence": 0.1685,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_097",
+      "bbox": {
+        "x1": 881,
+        "y1": 871,
+        "x2": 921,
+        "y2": 992
+      },
+      "confidence": 0.0538,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_098",
+      "bbox": {
+        "x1": 896,
+        "y1": 862,
+        "x2": 946,
+        "y2": 940
+      },
+      "confidence": 0.274,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_099",
+      "bbox": {
+        "x1": 961,
+        "y1": 870,
+        "x2": 1007,
+        "y2": 943
+      },
+      "confidence": 0.2448,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_100",
+      "bbox": {
+        "x1": 1035,
+        "y1": 869,
+        "x2": 1073,
+        "y2": 939
+      },
+      "confidence": 0.3848,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_101",
+      "bbox": {
+        "x1": 1100,
+        "y1": 858,
+        "x2": 1138,
+        "y2": 970
+      },
+      "confidence": 0.0753,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_102",
+      "bbox": {
+        "x1": 1110,
+        "y1": 864,
+        "x2": 1175,
+        "y2": 1030
+      },
+      "confidence": 0.0706,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_103",
+      "bbox": {
+        "x1": 1,
+        "y1": 912,
+        "x2": 37,
+        "y2": 1124
+      },
+      "confidence": 0.2633,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_104",
+      "bbox": {
+        "x1": 32,
+        "y1": 897,
+        "x2": 108,
+        "y2": 1132
+      },
+      "confidence": 0.5505,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_105",
+      "bbox": {
+        "x1": 106,
+        "y1": 896,
+        "x2": 174,
+        "y2": 1136
+      },
+      "confidence": 0.4523,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_106",
+      "bbox": {
+        "x1": 173,
+        "y1": 897,
+        "x2": 246,
+        "y2": 1130
+      },
+      "confidence": 0.3901,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_107",
+      "bbox": {
+        "x1": 247,
+        "y1": 899,
+        "x2": 319,
+        "y2": 1133
+      },
+      "confidence": 0.4561,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_108",
+      "bbox": {
+        "x1": 321,
+        "y1": 894,
+        "x2": 390,
+        "y2": 1132
+      },
+      "confidence": 0.4834,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_109",
+      "bbox": {
+        "x1": 389,
+        "y1": 897,
+        "x2": 457,
+        "y2": 1130
+      },
+      "confidence": 0.4768,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_110",
+      "bbox": {
+        "x1": 457,
+        "y1": 891,
+        "x2": 530,
+        "y2": 1132
+      },
+      "confidence": 0.4159,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_111",
+      "bbox": {
+        "x1": 530,
+        "y1": 893,
+        "x2": 598,
+        "y2": 1132
+      },
+      "confidence": 0.4376,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_112",
+      "bbox": {
+        "x1": 599,
+        "y1": 888,
+        "x2": 672,
+        "y2": 1132
+      },
+      "confidence": 0.358,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_113",
+      "bbox": {
+        "x1": 676,
+        "y1": 896,
+        "x2": 746,
+        "y2": 1133
+      },
+      "confidence": 0.4398,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_114",
+      "bbox": {
+        "x1": 748,
+        "y1": 893,
+        "x2": 819,
+        "y2": 1131
+      },
+      "confidence": 0.431,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_115",
+      "bbox": {
+        "x1": 821,
+        "y1": 899,
+        "x2": 892,
+        "y2": 1132
+      },
+      "confidence": 0.426,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_116",
+      "bbox": {
+        "x1": 894,
+        "y1": 894,
+        "x2": 966,
+        "y2": 1132
+      },
+      "confidence": 0.4969,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_117",
+      "bbox": {
+        "x1": 967,
+        "y1": 886,
+        "x2": 1041,
+        "y2": 1137
+      },
+      "confidence": 0.3576,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_118",
+      "bbox": {
+        "x1": 1038,
+        "y1": 896,
+        "x2": 1113,
+        "y2": 1134
+      },
+      "confidence": 0.5699,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_119",
+      "bbox": {
+        "x1": 1128,
+        "y1": 894,
+        "x2": 1204,
+        "y2": 1140
+      },
+      "confidence": 0.4487,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_120",
+      "bbox": {
+        "x1": 1201,
+        "y1": 867,
+        "x2": 1258,
+        "y2": 1143
+      },
+      "confidence": 0.1818,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_121",
+      "bbox": {
+        "x1": 18,
+        "y1": 1215,
+        "x2": 62,
+        "y2": 1288
+      },
+      "confidence": 0.2277,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_122",
+      "bbox": {
+        "x1": 52,
+        "y1": 1195,
+        "x2": 95,
+        "y2": 1252
+      },
+      "confidence": 0.2948,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_123",
+      "bbox": {
+        "x1": 94,
+        "y1": 1212,
+        "x2": 130,
+        "y2": 1290
+      },
+      "confidence": 0.4149,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_124",
+      "bbox": {
+        "x1": 157,
+        "y1": 1209,
+        "x2": 194,
+        "y2": 1284
+      },
+      "confidence": 0.4345,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_125",
+      "bbox": {
+        "x1": 184,
+        "y1": 1200,
+        "x2": 220,
+        "y2": 1245
+      },
+      "confidence": 0.0949,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_126",
+      "bbox": {
+        "x1": 220,
+        "y1": 1206,
+        "x2": 263,
+        "y2": 1289
+      },
+      "confidence": 0.4012,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_127",
+      "bbox": {
+        "x1": 280,
+        "y1": 1211,
+        "x2": 329,
+        "y2": 1290
+      },
+      "confidence": 0.4079,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_128",
+      "bbox": {
+        "x1": 307,
+        "y1": 1202,
+        "x2": 343,
+        "y2": 1262
+      },
+      "confidence": 0.1232,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_129",
+      "bbox": {
+        "x1": 346,
+        "y1": 1210,
+        "x2": 396,
+        "y2": 1296
+      },
+      "confidence": 0.3975,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_130",
+      "bbox": {
+        "x1": 370,
+        "y1": 1202,
+        "x2": 412,
+        "y2": 1287
+      },
+      "confidence": 0.187,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_131",
+      "bbox": {
+        "x1": 422,
+        "y1": 1202,
+        "x2": 468,
+        "y2": 1288
+      },
+      "confidence": 0.4565,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_132",
+      "bbox": {
+        "x1": 490,
+        "y1": 1215,
+        "x2": 539,
+        "y2": 1290
+      },
+      "confidence": 0.2395,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_133",
+      "bbox": {
+        "x1": 522,
+        "y1": 1203,
+        "x2": 550,
+        "y2": 1263
+      },
+      "confidence": 0.1183,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_134",
+      "bbox": {
+        "x1": 553,
+        "y1": 1204,
+        "x2": 602,
+        "y2": 1289
+      },
+      "confidence": 0.2814,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_135",
+      "bbox": {
+        "x1": 605,
+        "y1": 1206,
+        "x2": 639,
+        "y2": 1299
+      },
+      "confidence": 0.2721,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_136",
+      "bbox": {
+        "x1": 637,
+        "y1": 1207,
+        "x2": 678,
+        "y2": 1303
+      },
+      "confidence": 0.4258,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_137",
+      "bbox": {
+        "x1": 695,
+        "y1": 1212,
+        "x2": 743,
+        "y2": 1278
+      },
+      "confidence": 0.1474,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_138",
+      "bbox": {
+        "x1": 747,
+        "y1": 1213,
+        "x2": 792,
+        "y2": 1296
+      },
+      "confidence": 0.2854,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_139",
+      "bbox": {
+        "x1": 803,
+        "y1": 1211,
+        "x2": 852,
+        "y2": 1304
+      },
+      "confidence": 0.3659,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_140",
+      "bbox": {
+        "x1": 862,
+        "y1": 1208,
+        "x2": 910,
+        "y2": 1292
+      },
+      "confidence": 0.2764,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_141",
+      "bbox": {
+        "x1": 908,
+        "y1": 1207,
+        "x2": 948,
+        "y2": 1290
+      },
+      "confidence": 0.3621,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_142",
+      "bbox": {
+        "x1": 966,
+        "y1": 1208,
+        "x2": 1007,
+        "y2": 1276
+      },
+      "confidence": 0.3728,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_143",
+      "bbox": {
+        "x1": 1015,
+        "y1": 1211,
+        "x2": 1066,
+        "y2": 1301
+      },
+      "confidence": 0.4779,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_144",
+      "bbox": {
+        "x1": 1110,
+        "y1": 1214,
+        "x2": 1163,
+        "y2": 1303
+      },
+      "confidence": 0.2804,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_145",
+      "bbox": {
+        "x1": 1180,
+        "y1": 1212,
+        "x2": 1222,
+        "y2": 1296
+      },
+      "confidence": 0.5615,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_146",
+      "bbox": {
+        "x1": 1216,
+        "y1": 1212,
+        "x2": 1257,
+        "y2": 1303
+      },
+      "confidence": 0.0561,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_147",
+      "bbox": {
+        "x1": 5,
+        "y1": 1252,
+        "x2": 36,
+        "y2": 1339
+      },
+      "confidence": 0.1532,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_148",
+      "bbox": {
+        "x1": 35,
+        "y1": 1289,
+        "x2": 80,
+        "y2": 1380
+      },
+      "confidence": 0.3453,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_149",
+      "bbox": {
+        "x1": 59,
+        "y1": 1251,
+        "x2": 104,
+        "y2": 1331
+      },
+      "confidence": 0.3684,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_150",
+      "bbox": {
+        "x1": 107,
+        "y1": 1288,
+        "x2": 149,
+        "y2": 1384
+      },
+      "confidence": 0.3802,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_151",
+      "bbox": {
+        "x1": 126,
+        "y1": 1238,
+        "x2": 175,
+        "y2": 1327
+      },
+      "confidence": 0.4683,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_152",
+      "bbox": {
+        "x1": 173,
+        "y1": 1282,
+        "x2": 221,
+        "y2": 1383
+      },
+      "confidence": 0.5206,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_153",
+      "bbox": {
+        "x1": 192,
+        "y1": 1241,
+        "x2": 243,
+        "y2": 1332
+      },
+      "confidence": 0.3409,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_154",
+      "bbox": {
+        "x1": 245,
+        "y1": 1289,
+        "x2": 289,
+        "y2": 1378
+      },
+      "confidence": 0.4982,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_155",
+      "bbox": {
+        "x1": 266,
+        "y1": 1249,
+        "x2": 316,
+        "y2": 1334
+      },
+      "confidence": 0.4254,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_156",
+      "bbox": {
+        "x1": 333,
+        "y1": 1248,
+        "x2": 384,
+        "y2": 1331
+      },
+      "confidence": 0.3469,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_157",
+      "bbox": {
+        "x1": 413,
+        "y1": 1249,
+        "x2": 463,
+        "y2": 1355
+      },
+      "confidence": 0.2095,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_158",
+      "bbox": {
+        "x1": 440,
+        "y1": 1236,
+        "x2": 470,
+        "y2": 1332
+      },
+      "confidence": 0.1539,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_159",
+      "bbox": {
+        "x1": 483,
+        "y1": 1252,
+        "x2": 533,
+        "y2": 1351
+      },
+      "confidence": 0.2602,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_160",
+      "bbox": {
+        "x1": 541,
+        "y1": 1252,
+        "x2": 596,
+        "y2": 1342
+      },
+      "confidence": 0.1131,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_161",
+      "bbox": {
+        "x1": 609,
+        "y1": 1253,
+        "x2": 674,
+        "y2": 1338
+      },
+      "confidence": 0.1138,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_162",
+      "bbox": {
+        "x1": 681,
+        "y1": 1251,
+        "x2": 733,
+        "y2": 1341
+      },
+      "confidence": 0.1712,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_163",
+      "bbox": {
+        "x1": 752,
+        "y1": 1253,
+        "x2": 800,
+        "y2": 1342
+      },
+      "confidence": 0.3169,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_164",
+      "bbox": {
+        "x1": 820,
+        "y1": 1250,
+        "x2": 863,
+        "y2": 1328
+      },
+      "confidence": 0.2675,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_165",
+      "bbox": {
+        "x1": 865,
+        "y1": 1250,
+        "x2": 888,
+        "y2": 1328
+      },
+      "confidence": 0.0975,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_166",
+      "bbox": {
+        "x1": 880,
+        "y1": 1239,
+        "x2": 919,
+        "y2": 1321
+      },
+      "confidence": 0.3062,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_167",
+      "bbox": {
+        "x1": 892,
+        "y1": 1278,
+        "x2": 941,
+        "y2": 1383
+      },
+      "confidence": 0.398,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_168",
+      "bbox": {
+        "x1": 922,
+        "y1": 1255,
+        "x2": 954,
+        "y2": 1333
+      },
+      "confidence": 0.0563,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_169",
+      "bbox": {
+        "x1": 945,
+        "y1": 1237,
+        "x2": 970,
+        "y2": 1332
+      },
+      "confidence": 0.0866,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_170",
+      "bbox": {
+        "x1": 960,
+        "y1": 1250,
+        "x2": 1010,
+        "y2": 1346
+      },
+      "confidence": 0.3643,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_171",
+      "bbox": {
+        "x1": 978,
+        "y1": 1289,
+        "x2": 1030,
+        "y2": 1384
+      },
+      "confidence": 0.4761,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_172",
+      "bbox": {
+        "x1": 1036,
+        "y1": 1252,
+        "x2": 1086,
+        "y2": 1346
+      },
+      "confidence": 0.4458,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_173",
+      "bbox": {
+        "x1": 1132,
+        "y1": 1255,
+        "x2": 1188,
+        "y2": 1351
+      },
+      "confidence": 0.2571,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_174",
+      "bbox": {
+        "x1": 1208,
+        "y1": 1252,
+        "x2": 1257,
+        "y2": 1376
+      },
+      "confidence": 0.1248,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_175",
+      "bbox": {
+        "x1": 2,
+        "y1": 1336,
+        "x2": 52,
+        "y2": 1438
+      },
+      "confidence": 0.2796,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_176",
+      "bbox": {
+        "x1": 76,
+        "y1": 1328,
+        "x2": 129,
+        "y2": 1435
+      },
+      "confidence": 0.5353,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_177",
+      "bbox": {
+        "x1": 144,
+        "y1": 1330,
+        "x2": 197,
+        "y2": 1441
+      },
+      "confidence": 0.4067,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_178",
+      "bbox": {
+        "x1": 218,
+        "y1": 1336,
+        "x2": 275,
+        "y2": 1444
+      },
+      "confidence": 0.2592,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_179",
+      "bbox": {
+        "x1": 280,
+        "y1": 1341,
+        "x2": 348,
+        "y2": 1439
+      },
+      "confidence": 0.2539,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_180",
+      "bbox": {
+        "x1": 317,
+        "y1": 1290,
+        "x2": 371,
+        "y2": 1394
+      },
+      "confidence": 0.3583,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_181",
+      "bbox": {
+        "x1": 319,
+        "y1": 1324,
+        "x2": 377,
+        "y2": 1436
+      },
+      "confidence": 0.0783,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_182",
+      "bbox": {
+        "x1": 377,
+        "y1": 1341,
+        "x2": 433,
+        "y2": 1447
+      },
+      "confidence": 0.4244,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_183",
+      "bbox": {
+        "x1": 390,
+        "y1": 1293,
+        "x2": 441,
+        "y2": 1391
+      },
+      "confidence": 0.2747,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_184",
+      "bbox": {
+        "x1": 461,
+        "y1": 1340,
+        "x2": 514,
+        "y2": 1438
+      },
+      "confidence": 0.3542,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_185",
+      "bbox": {
+        "x1": 470,
+        "y1": 1293,
+        "x2": 521,
+        "y2": 1391
+      },
+      "confidence": 0.3126,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_186",
+      "bbox": {
+        "x1": 529,
+        "y1": 1340,
+        "x2": 588,
+        "y2": 1447
+      },
+      "confidence": 0.4063,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_187",
+      "bbox": {
+        "x1": 541,
+        "y1": 1291,
+        "x2": 595,
+        "y2": 1385
+      },
+      "confidence": 0.2964,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_188",
+      "bbox": {
+        "x1": 612,
+        "y1": 1292,
+        "x2": 674,
+        "y2": 1394
+      },
+      "confidence": 0.2623,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_189",
+      "bbox": {
+        "x1": 612,
+        "y1": 1340,
+        "x2": 668,
+        "y2": 1438
+      },
+      "confidence": 0.2988,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_190",
+      "bbox": {
+        "x1": 683,
+        "y1": 1290,
+        "x2": 741,
+        "y2": 1388
+      },
+      "confidence": 0.2174,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_191",
+      "bbox": {
+        "x1": 690,
+        "y1": 1338,
+        "x2": 755,
+        "y2": 1449
+      },
+      "confidence": 0.2471,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_192",
+      "bbox": {
+        "x1": 752,
+        "y1": 1292,
+        "x2": 810,
+        "y2": 1397
+      },
+      "confidence": 0.3245,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_193",
+      "bbox": {
+        "x1": 763,
+        "y1": 1339,
+        "x2": 823,
+        "y2": 1438
+      },
+      "confidence": 0.5667,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_194",
+      "bbox": {
+        "x1": 828,
+        "y1": 1294,
+        "x2": 874,
+        "y2": 1384
+      },
+      "confidence": 0.4987,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_195",
+      "bbox": {
+        "x1": 836,
+        "y1": 1340,
+        "x2": 887,
+        "y2": 1441
+      },
+      "confidence": 0.4059,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_196",
+      "bbox": {
+        "x1": 917,
+        "y1": 1337,
+        "x2": 972,
+        "y2": 1452
+      },
+      "confidence": 0.3313,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_197",
+      "bbox": {
+        "x1": 996,
+        "y1": 1338,
+        "x2": 1046,
+        "y2": 1448
+      },
+      "confidence": 0.3659,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_198",
+      "bbox": {
+        "x1": 1055,
+        "y1": 1297,
+        "x2": 1123,
+        "y2": 1455
+      },
+      "confidence": 0.29,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_199",
+      "bbox": {
+        "x1": 1147,
+        "y1": 1298,
+        "x2": 1220,
+        "y2": 1450
+      },
+      "confidence": 0.1653,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_200",
+      "bbox": {
+        "x1": 1,
+        "y1": 1413,
+        "x2": 28,
+        "y2": 1584
+      },
+      "confidence": 0.1486,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_201",
+      "bbox": {
+        "x1": 27,
+        "y1": 1386,
+        "x2": 107,
+        "y2": 1591
+      },
+      "confidence": 0.3483,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_202",
+      "bbox": {
+        "x1": 104,
+        "y1": 1405,
+        "x2": 188,
+        "y2": 1598
+      },
+      "confidence": 0.2249,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_203",
+      "bbox": {
+        "x1": 182,
+        "y1": 1403,
+        "x2": 268,
+        "y2": 1599
+      },
+      "confidence": 0.2446,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_204",
+      "bbox": {
+        "x1": 269,
+        "y1": 1402,
+        "x2": 347,
+        "y2": 1599
+      },
+      "confidence": 0.3043,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_205",
+      "bbox": {
+        "x1": 360,
+        "y1": 1396,
+        "x2": 421,
+        "y2": 1496
+      },
+      "confidence": 0.1512,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_206",
+      "bbox": {
+        "x1": 434,
+        "y1": 1392,
+        "x2": 512,
+        "y2": 1599
+      },
+      "confidence": 0.418,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_207",
+      "bbox": {
+        "x1": 514,
+        "y1": 1397,
+        "x2": 592,
+        "y2": 1600
+      },
+      "confidence": 0.3113,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_208",
+      "bbox": {
+        "x1": 595,
+        "y1": 1398,
+        "x2": 673,
+        "y2": 1599
+      },
+      "confidence": 0.351,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_209",
+      "bbox": {
+        "x1": 686,
+        "y1": 1393,
+        "x2": 754,
+        "y2": 1511
+      },
+      "confidence": 0.1444,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_210",
+      "bbox": {
+        "x1": 762,
+        "y1": 1390,
+        "x2": 839,
+        "y2": 1599
+      },
+      "confidence": 0.4112,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_211",
+      "bbox": {
+        "x1": 840,
+        "y1": 1392,
+        "x2": 920,
+        "y2": 1599
+      },
+      "confidence": 0.4451,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_212",
+      "bbox": {
+        "x1": 925,
+        "y1": 1392,
+        "x2": 1005,
+        "y2": 1599
+      },
+      "confidence": 0.3132,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_213",
+      "bbox": {
+        "x1": 1003,
+        "y1": 1389,
+        "x2": 1088,
+        "y2": 1600
+      },
+      "confidence": 0.5076,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_214",
+      "bbox": {
+        "x1": 1085,
+        "y1": 1384,
+        "x2": 1169,
+        "y2": 1600
+      },
+      "confidence": 0.5423,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_215",
+      "bbox": {
+        "x1": 1185,
+        "y1": 1387,
+        "x2": 1258,
+        "y2": 1599
+      },
+      "confidence": 0.493,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_216",
+      "bbox": {
+        "x1": 3,
+        "y1": 1542,
+        "x2": 35,
+        "y2": 1594
+      },
+      "confidence": 0.0733,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_217",
+      "bbox": {
+        "x1": 350,
+        "y1": 1442,
+        "x2": 430,
+        "y2": 1599
+      },
+      "confidence": 0.2684,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_218",
+      "bbox": {
+        "x1": 679,
+        "y1": 1436,
+        "x2": 758,
+        "y2": 1599
+      },
+      "confidence": 0.1839,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KLASIK"
+    },
+    {
+      "detection_id": "det_219",
+      "bbox": {
+        "x1": 1166,
+        "y1": 1524,
+        "x2": 1215,
+        "y2": 1600
+      },
+      "confidence": 0.094,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "group_001",
+      "label": "KLASIK",
+      "label_source": "ocr",
+      "label_confidence": 0.904,
+      "member_count": 66,
+      "detection_ids": [
+        "det_006",
+        "det_007",
+        "det_008",
+        "det_009",
+        "det_010",
+        "det_012",
+        "det_013",
+        "det_014",
+        "det_015",
+        "det_016",
+        "det_017",
+        "det_018",
+        "det_019",
+        "det_033",
+        "det_034",
+        "det_035",
+        "det_036",
+        "det_037",
+        "det_038",
+        "det_039",
+        "det_040",
+        "det_041",
+        "det_042",
+        "det_043",
+        "det_044",
+        "det_045",
+        "det_046",
+        "det_047",
+        "det_048",
+        "det_049",
+        "det_104",
+        "det_105",
+        "det_106",
+        "det_107",
+        "det_108",
+        "det_109",
+        "det_110",
+        "det_111",
+        "det_112",
+        "det_113",
+        "det_114",
+        "det_115",
+        "det_116",
+        "det_117",
+        "det_118",
+        "det_119",
+        "det_120",
+        "det_198",
+        "det_199",
+        "det_201",
+        "det_202",
+        "det_203",
+        "det_204",
+        "det_205",
+        "det_206",
+        "det_207",
+        "det_208",
+        "det_209",
+        "det_210",
+        "det_211",
+        "det_212",
+        "det_213",
+        "det_214",
+        "det_215",
+        "det_217",
+        "det_218"
+      ],
+      "cohesion": 0.83
+    },
+    {
+      "group_id": "group_002",
+      "label": "group_002",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 64,
+      "detection_ids": [
+        "det_089",
+        "det_121",
+        "det_123",
+        "det_124",
+        "det_126",
+        "det_127",
+        "det_129",
+        "det_131",
+        "det_132",
+        "det_134",
+        "det_136",
+        "det_137",
+        "det_138",
+        "det_139",
+        "det_140",
+        "det_142",
+        "det_143",
+        "det_144",
+        "det_148",
+        "det_149",
+        "det_150",
+        "det_151",
+        "det_152",
+        "det_153",
+        "det_154",
+        "det_155",
+        "det_156",
+        "det_157",
+        "det_159",
+        "det_160",
+        "det_161",
+        "det_162",
+        "det_163",
+        "det_164",
+        "det_166",
+        "det_167",
+        "det_170",
+        "det_171",
+        "det_172",
+        "det_173",
+        "det_174",
+        "det_175",
+        "det_176",
+        "det_177",
+        "det_178",
+        "det_179",
+        "det_180",
+        "det_181",
+        "det_182",
+        "det_183",
+        "det_184",
+        "det_185",
+        "det_186",
+        "det_187",
+        "det_188",
+        "det_189",
+        "det_190",
+        "det_191",
+        "det_192",
+        "det_193",
+        "det_194",
+        "det_195",
+        "det_196",
+        "det_197"
+      ],
+      "cohesion": 0.808
+    },
+    {
+      "group_id": "group_003",
+      "label": "group_003",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 63,
+      "detection_ids": [
+        "det_021",
+        "det_022",
+        "det_023",
+        "det_024",
+        "det_025",
+        "det_026",
+        "det_027",
+        "det_028",
+        "det_029",
+        "det_030",
+        "det_031",
+        "det_050",
+        "det_051",
+        "det_052",
+        "det_053",
+        "det_054",
+        "det_055",
+        "det_056",
+        "det_057",
+        "det_058",
+        "det_059",
+        "det_060",
+        "det_061",
+        "det_062",
+        "det_063",
+        "det_064",
+        "det_065",
+        "det_066",
+        "det_067",
+        "det_068",
+        "det_069",
+        "det_070",
+        "det_071",
+        "det_072",
+        "det_073",
+        "det_074",
+        "det_075",
+        "det_076",
+        "det_077",
+        "det_078",
+        "det_079",
+        "det_080",
+        "det_081",
+        "det_082",
+        "det_083",
+        "det_084",
+        "det_085",
+        "det_086",
+        "det_087",
+        "det_088",
+        "det_090",
+        "det_091",
+        "det_092",
+        "det_093",
+        "det_094",
+        "det_095",
+        "det_096",
+        "det_098",
+        "det_099",
+        "det_100",
+        "det_141",
+        "det_145",
+        "det_146"
+      ],
+      "cohesion": 0.785
+    },
+    {
+      "group_id": "group_004",
+      "label": "group_004",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 20,
+      "detection_ids": [
+        "det_011",
+        "det_032",
+        "det_097",
+        "det_101",
+        "det_102",
+        "det_103",
+        "det_122",
+        "det_125",
+        "det_128",
+        "det_130",
+        "det_133",
+        "det_135",
+        "det_147",
+        "det_158",
+        "det_165",
+        "det_168",
+        "det_169",
+        "det_200",
+        "det_216",
+        "det_219"
+      ],
+      "cohesion": 0.787
+    },
+    {
+      "group_id": "group_005",
+      "label": "group_005",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 6,
+      "detection_ids": [
+        "det_001",
+        "det_002",
+        "det_003",
+        "det_004",
+        "det_005",
+        "det_020"
+      ],
+      "cohesion": 0.785
+    }
+  ],
+  "models": {
+    "detector": "yoloe-11s-seg-pf.pt",
+    "detector_backend": "ultralytics-yoloe"
+  },
+  "visualization": {
+    "available": true,
+    "url": "/outputs/028_visualization.jpg"
+  }
+}

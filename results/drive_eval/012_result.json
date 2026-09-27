@@ -1,0 +1,4179 @@
+{
+  "status": "success",
+  "request_id": "012",
+  "processing_time_ms": 3820.7,
+  "timings_ms": {
+    "preprocess_ms": 357.15,
+    "detection_ms": 2262.36,
+    "grouping_ms": 1173.94,
+    "visualization_ms": 27.13,
+    "total_ms": 3820.7
+  },
+  "image": {
+    "width": 2909,
+    "height": 4032,
+    "processed_width": 1154,
+    "processed_height": 1600
+  },
+  "parameters": {
+    "confidence_threshold": 0.05,
+    "group_threshold": 0.72
+  },
+  "summary": {
+    "detection_count": 287,
+    "group_count": 12,
+    "largest_group_size": 65,
+    "ocr_used": true,
+    "embedding_used": true
+  },
+  "detections": [
+    {
+      "detection_id": "det_001",
+      "bbox": {
+        "x1": 327,
+        "y1": 0,
+        "x2": 396,
+        "y2": 50
+      },
+      "confidence": 0.052,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_002",
+      "bbox": {
+        "x1": 470,
+        "y1": 0,
+        "x2": 537,
+        "y2": 38
+      },
+      "confidence": 0.0552,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_003",
+      "bbox": {
+        "x1": 539,
+        "y1": 0,
+        "x2": 608,
+        "y2": 36
+      },
+      "confidence": 0.0611,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_004",
+      "bbox": {
+        "x1": 613,
+        "y1": 0,
+        "x2": 681,
+        "y2": 27
+      },
+      "confidence": 0.0675,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_005",
+      "bbox": {
+        "x1": 752,
+        "y1": 0,
+        "x2": 824,
+        "y2": 44
+      },
+      "confidence": 0.054,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_006",
+      "bbox": {
+        "x1": 816,
+        "y1": 0,
+        "x2": 896,
+        "y2": 47
+      },
+      "confidence": 0.0759,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_007",
+      "bbox": {
+        "x1": 117,
+        "y1": 50,
+        "x2": 184,
+        "y2": 116
+      },
+      "confidence": 0.0614,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_008",
+      "bbox": {
+        "x1": 188,
+        "y1": 46,
+        "x2": 257,
+        "y2": 114
+      },
+      "confidence": 0.0614,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_009",
+      "bbox": {
+        "x1": 470,
+        "y1": 44,
+        "x2": 537,
+        "y2": 113
+      },
+      "confidence": 0.0971,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_010",
+      "bbox": {
+        "x1": 539,
+        "y1": 41,
+        "x2": 608,
+        "y2": 109
+      },
+      "confidence": 0.0901,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_011",
+      "bbox": {
+        "x1": 682,
+        "y1": 40,
+        "x2": 750,
+        "y2": 104
+      },
+      "confidence": 0.1684,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_012",
+      "bbox": {
+        "x1": 753,
+        "y1": 37,
+        "x2": 823,
+        "y2": 108
+      },
+      "confidence": 0.0683,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_013",
+      "bbox": {
+        "x1": 826,
+        "y1": 37,
+        "x2": 895,
+        "y2": 102
+      },
+      "confidence": 0.0651,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_014",
+      "bbox": {
+        "x1": 900,
+        "y1": 30,
+        "x2": 970,
+        "y2": 95
+      },
+      "confidence": 0.0891,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_015",
+      "bbox": {
+        "x1": 973,
+        "y1": 31,
+        "x2": 1043,
+        "y2": 95
+      },
+      "confidence": 0.0861,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_016",
+      "bbox": {
+        "x1": 1,
+        "y1": 106,
+        "x2": 40,
+        "y2": 178
+      },
+      "confidence": 0.0602,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_017",
+      "bbox": {
+        "x1": 44,
+        "y1": 123,
+        "x2": 111,
+        "y2": 193
+      },
+      "confidence": 0.0795,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_018",
+      "bbox": {
+        "x1": 116,
+        "y1": 125,
+        "x2": 188,
+        "y2": 194
+      },
+      "confidence": 0.056,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_019",
+      "bbox": {
+        "x1": 260,
+        "y1": 109,
+        "x2": 325,
+        "y2": 187
+      },
+      "confidence": 0.0843,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_020",
+      "bbox": {
+        "x1": 328,
+        "y1": 126,
+        "x2": 397,
+        "y2": 199
+      },
+      "confidence": 0.0807,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_021",
+      "bbox": {
+        "x1": 471,
+        "y1": 121,
+        "x2": 537,
+        "y2": 187
+      },
+      "confidence": 0.0875,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_022",
+      "bbox": {
+        "x1": 539,
+        "y1": 100,
+        "x2": 608,
+        "y2": 190
+      },
+      "confidence": 0.0867,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_023",
+      "bbox": {
+        "x1": 614,
+        "y1": 121,
+        "x2": 680,
+        "y2": 185
+      },
+      "confidence": 0.0542,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_024",
+      "bbox": {
+        "x1": 682,
+        "y1": 121,
+        "x2": 750,
+        "y2": 183
+      },
+      "confidence": 0.153,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_025",
+      "bbox": {
+        "x1": 753,
+        "y1": 116,
+        "x2": 824,
+        "y2": 183
+      },
+      "confidence": 0.0881,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_026",
+      "bbox": {
+        "x1": 827,
+        "y1": 110,
+        "x2": 896,
+        "y2": 183
+      },
+      "confidence": 0.055,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_027",
+      "bbox": {
+        "x1": 898,
+        "y1": 111,
+        "x2": 971,
+        "y2": 175
+      },
+      "confidence": 0.0511,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_028",
+      "bbox": {
+        "x1": 973,
+        "y1": 88,
+        "x2": 1043,
+        "y2": 172
+      },
+      "confidence": 0.1558,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_029",
+      "bbox": {
+        "x1": 1044,
+        "y1": 87,
+        "x2": 1113,
+        "y2": 175
+      },
+      "confidence": 0.1493,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_030",
+      "bbox": {
+        "x1": 1117,
+        "y1": 83,
+        "x2": 1152,
+        "y2": 170
+      },
+      "confidence": 0.0641,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_031",
+      "bbox": {
+        "x1": 1,
+        "y1": 188,
+        "x2": 39,
+        "y2": 253
+      },
+      "confidence": 0.0649,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_032",
+      "bbox": {
+        "x1": 43,
+        "y1": 203,
+        "x2": 111,
+        "y2": 252
+      },
+      "confidence": 0.2208,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_033",
+      "bbox": {
+        "x1": 116,
+        "y1": 182,
+        "x2": 188,
+        "y2": 253
+      },
+      "confidence": 0.1918,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_034",
+      "bbox": {
+        "x1": 189,
+        "y1": 204,
+        "x2": 258,
+        "y2": 253
+      },
+      "confidence": 0.2568,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_035",
+      "bbox": {
+        "x1": 260,
+        "y1": 184,
+        "x2": 327,
+        "y2": 252
+      },
+      "confidence": 0.223,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_036",
+      "bbox": {
+        "x1": 330,
+        "y1": 203,
+        "x2": 396,
+        "y2": 250
+      },
+      "confidence": 0.1825,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_037",
+      "bbox": {
+        "x1": 401,
+        "y1": 183,
+        "x2": 468,
+        "y2": 251
+      },
+      "confidence": 0.1213,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_038",
+      "bbox": {
+        "x1": 470,
+        "y1": 181,
+        "x2": 537,
+        "y2": 250
+      },
+      "confidence": 0.2276,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_039",
+      "bbox": {
+        "x1": 539,
+        "y1": 177,
+        "x2": 609,
+        "y2": 248
+      },
+      "confidence": 0.2036,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_040",
+      "bbox": {
+        "x1": 612,
+        "y1": 178,
+        "x2": 680,
+        "y2": 248
+      },
+      "confidence": 0.2547,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_041",
+      "bbox": {
+        "x1": 683,
+        "y1": 201,
+        "x2": 752,
+        "y2": 247
+      },
+      "confidence": 0.399,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_042",
+      "bbox": {
+        "x1": 756,
+        "y1": 201,
+        "x2": 825,
+        "y2": 247
+      },
+      "confidence": 0.2454,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_043",
+      "bbox": {
+        "x1": 827,
+        "y1": 198,
+        "x2": 896,
+        "y2": 245
+      },
+      "confidence": 0.23,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_044",
+      "bbox": {
+        "x1": 898,
+        "y1": 192,
+        "x2": 970,
+        "y2": 244
+      },
+      "confidence": 0.198,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_045",
+      "bbox": {
+        "x1": 972,
+        "y1": 167,
+        "x2": 1043,
+        "y2": 242
+      },
+      "confidence": 0.2709,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_046",
+      "bbox": {
+        "x1": 1046,
+        "y1": 166,
+        "x2": 1116,
+        "y2": 241
+      },
+      "confidence": 0.2994,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_047",
+      "bbox": {
+        "x1": 1118,
+        "y1": 164,
+        "x2": 1152,
+        "y2": 240
+      },
+      "confidence": 0.1808,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_048",
+      "bbox": {
+        "x1": 1,
+        "y1": 295,
+        "x2": 44,
+        "y2": 374
+      },
+      "confidence": 0.0847,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_049",
+      "bbox": {
+        "x1": 48,
+        "y1": 301,
+        "x2": 118,
+        "y2": 384
+      },
+      "confidence": 0.0562,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_050",
+      "bbox": {
+        "x1": 121,
+        "y1": 306,
+        "x2": 189,
+        "y2": 387
+      },
+      "confidence": 0.1666,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_051",
+      "bbox": {
+        "x1": 190,
+        "y1": 301,
+        "x2": 258,
+        "y2": 386
+      },
+      "confidence": 0.1787,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_052",
+      "bbox": {
+        "x1": 261,
+        "y1": 302,
+        "x2": 325,
+        "y2": 385
+      },
+      "confidence": 0.17,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_053",
+      "bbox": {
+        "x1": 329,
+        "y1": 299,
+        "x2": 397,
+        "y2": 384
+      },
+      "confidence": 0.1558,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_054",
+      "bbox": {
+        "x1": 402,
+        "y1": 299,
+        "x2": 470,
+        "y2": 380
+      },
+      "confidence": 0.1438,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_055",
+      "bbox": {
+        "x1": 471,
+        "y1": 299,
+        "x2": 538,
+        "y2": 383
+      },
+      "confidence": 0.0881,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_056",
+      "bbox": {
+        "x1": 542,
+        "y1": 298,
+        "x2": 611,
+        "y2": 383
+      },
+      "confidence": 0.0938,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_057",
+      "bbox": {
+        "x1": 615,
+        "y1": 299,
+        "x2": 683,
+        "y2": 383
+      },
+      "confidence": 0.0865,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_058",
+      "bbox": {
+        "x1": 684,
+        "y1": 296,
+        "x2": 751,
+        "y2": 378
+      },
+      "confidence": 0.1131,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_059",
+      "bbox": {
+        "x1": 754,
+        "y1": 293,
+        "x2": 826,
+        "y2": 374
+      },
+      "confidence": 0.0544,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_060",
+      "bbox": {
+        "x1": 830,
+        "y1": 305,
+        "x2": 897,
+        "y2": 374
+      },
+      "confidence": 0.0669,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_061",
+      "bbox": {
+        "x1": 899,
+        "y1": 289,
+        "x2": 970,
+        "y2": 372
+      },
+      "confidence": 0.0791,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_062",
+      "bbox": {
+        "x1": 973,
+        "y1": 286,
+        "x2": 1045,
+        "y2": 372
+      },
+      "confidence": 0.1851,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_063",
+      "bbox": {
+        "x1": 1048,
+        "y1": 286,
+        "x2": 1121,
+        "y2": 371
+      },
+      "confidence": 0.1849,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_064",
+      "bbox": {
+        "x1": 1121,
+        "y1": 283,
+        "x2": 1153,
+        "y2": 370
+      },
+      "confidence": 0.0689,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_065",
+      "bbox": {
+        "x1": 1,
+        "y1": 386,
+        "x2": 43,
+        "y2": 451
+      },
+      "confidence": 0.0519,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_066",
+      "bbox": {
+        "x1": 47,
+        "y1": 404,
+        "x2": 117,
+        "y2": 461
+      },
+      "confidence": 0.0747,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_067",
+      "bbox": {
+        "x1": 121,
+        "y1": 407,
+        "x2": 188,
+        "y2": 462
+      },
+      "confidence": 0.0934,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_068",
+      "bbox": {
+        "x1": 190,
+        "y1": 386,
+        "x2": 258,
+        "y2": 463
+      },
+      "confidence": 0.1562,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_069",
+      "bbox": {
+        "x1": 261,
+        "y1": 399,
+        "x2": 326,
+        "y2": 462
+      },
+      "confidence": 0.0723,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_070",
+      "bbox": {
+        "x1": 331,
+        "y1": 398,
+        "x2": 398,
+        "y2": 461
+      },
+      "confidence": 0.0545,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_071",
+      "bbox": {
+        "x1": 402,
+        "y1": 380,
+        "x2": 469,
+        "y2": 459
+      },
+      "confidence": 0.07,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_072",
+      "bbox": {
+        "x1": 472,
+        "y1": 401,
+        "x2": 538,
+        "y2": 461
+      },
+      "confidence": 0.1206,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_073",
+      "bbox": {
+        "x1": 541,
+        "y1": 392,
+        "x2": 611,
+        "y2": 461
+      },
+      "confidence": 0.117,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_074",
+      "bbox": {
+        "x1": 614,
+        "y1": 377,
+        "x2": 683,
+        "y2": 462
+      },
+      "confidence": 0.0586,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_075",
+      "bbox": {
+        "x1": 685,
+        "y1": 394,
+        "x2": 751,
+        "y2": 458
+      },
+      "confidence": 0.1107,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_076",
+      "bbox": {
+        "x1": 754,
+        "y1": 393,
+        "x2": 828,
+        "y2": 452
+      },
+      "confidence": 0.106,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_077",
+      "bbox": {
+        "x1": 829,
+        "y1": 392,
+        "x2": 897,
+        "y2": 452
+      },
+      "confidence": 0.1163,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_078",
+      "bbox": {
+        "x1": 900,
+        "y1": 390,
+        "x2": 971,
+        "y2": 451
+      },
+      "confidence": 0.0988,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_079",
+      "bbox": {
+        "x1": 975,
+        "y1": 389,
+        "x2": 1043,
+        "y2": 451
+      },
+      "confidence": 0.0968,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_080",
+      "bbox": {
+        "x1": 1047,
+        "y1": 388,
+        "x2": 1120,
+        "y2": 449
+      },
+      "confidence": 0.0947,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_081",
+      "bbox": {
+        "x1": 0,
+        "y1": 469,
+        "x2": 44,
+        "y2": 530
+      },
+      "confidence": 0.0585,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_082",
+      "bbox": {
+        "x1": 47,
+        "y1": 482,
+        "x2": 117,
+        "y2": 539
+      },
+      "confidence": 0.093,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_083",
+      "bbox": {
+        "x1": 121,
+        "y1": 485,
+        "x2": 188,
+        "y2": 540
+      },
+      "confidence": 0.1695,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_084",
+      "bbox": {
+        "x1": 190,
+        "y1": 463,
+        "x2": 259,
+        "y2": 541
+      },
+      "confidence": 0.1815,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_085",
+      "bbox": {
+        "x1": 261,
+        "y1": 469,
+        "x2": 325,
+        "y2": 539
+      },
+      "confidence": 0.1601,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_086",
+      "bbox": {
+        "x1": 330,
+        "y1": 478,
+        "x2": 400,
+        "y2": 540
+      },
+      "confidence": 0.0803,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_087",
+      "bbox": {
+        "x1": 403,
+        "y1": 461,
+        "x2": 471,
+        "y2": 539
+      },
+      "confidence": 0.1389,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_088",
+      "bbox": {
+        "x1": 474,
+        "y1": 465,
+        "x2": 540,
+        "y2": 541
+      },
+      "confidence": 0.1809,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_089",
+      "bbox": {
+        "x1": 543,
+        "y1": 459,
+        "x2": 612,
+        "y2": 540
+      },
+      "confidence": 0.1295,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_090",
+      "bbox": {
+        "x1": 614,
+        "y1": 459,
+        "x2": 683,
+        "y2": 541
+      },
+      "confidence": 0.1089,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_091",
+      "bbox": {
+        "x1": 685,
+        "y1": 470,
+        "x2": 752,
+        "y2": 536
+      },
+      "confidence": 0.1772,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_092",
+      "bbox": {
+        "x1": 757,
+        "y1": 475,
+        "x2": 827,
+        "y2": 533
+      },
+      "confidence": 0.1368,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_093",
+      "bbox": {
+        "x1": 830,
+        "y1": 472,
+        "x2": 898,
+        "y2": 532
+      },
+      "confidence": 0.1517,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_094",
+      "bbox": {
+        "x1": 903,
+        "y1": 470,
+        "x2": 973,
+        "y2": 530
+      },
+      "confidence": 0.1281,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_095",
+      "bbox": {
+        "x1": 975,
+        "y1": 451,
+        "x2": 1043,
+        "y2": 530
+      },
+      "confidence": 0.1671,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_096",
+      "bbox": {
+        "x1": 1047,
+        "y1": 453,
+        "x2": 1120,
+        "y2": 530
+      },
+      "confidence": 0.185,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_097",
+      "bbox": {
+        "x1": 0,
+        "y1": 531,
+        "x2": 44,
+        "y2": 613
+      },
+      "confidence": 0.0637,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_098",
+      "bbox": {
+        "x1": 46,
+        "y1": 562,
+        "x2": 115,
+        "y2": 614
+      },
+      "confidence": 0.1589,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_099",
+      "bbox": {
+        "x1": 121,
+        "y1": 564,
+        "x2": 187,
+        "y2": 615
+      },
+      "confidence": 0.2244,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_100",
+      "bbox": {
+        "x1": 190,
+        "y1": 563,
+        "x2": 253,
+        "y2": 615
+      },
+      "confidence": 0.1406,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_101",
+      "bbox": {
+        "x1": 259,
+        "y1": 541,
+        "x2": 329,
+        "y2": 614
+      },
+      "confidence": 0.1925,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_102",
+      "bbox": {
+        "x1": 333,
+        "y1": 540,
+        "x2": 398,
+        "y2": 614
+      },
+      "confidence": 0.1548,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_103",
+      "bbox": {
+        "x1": 402,
+        "y1": 539,
+        "x2": 472,
+        "y2": 615
+      },
+      "confidence": 0.1917,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_104",
+      "bbox": {
+        "x1": 474,
+        "y1": 539,
+        "x2": 541,
+        "y2": 614
+      },
+      "confidence": 0.2037,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_105",
+      "bbox": {
+        "x1": 543,
+        "y1": 537,
+        "x2": 611,
+        "y2": 614
+      },
+      "confidence": 0.1433,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_106",
+      "bbox": {
+        "x1": 615,
+        "y1": 538,
+        "x2": 682,
+        "y2": 613
+      },
+      "confidence": 0.1485,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_107",
+      "bbox": {
+        "x1": 685,
+        "y1": 537,
+        "x2": 754,
+        "y2": 612
+      },
+      "confidence": 0.159,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_108",
+      "bbox": {
+        "x1": 757,
+        "y1": 558,
+        "x2": 828,
+        "y2": 610
+      },
+      "confidence": 0.2002,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_109",
+      "bbox": {
+        "x1": 830,
+        "y1": 550,
+        "x2": 897,
+        "y2": 609
+      },
+      "confidence": 0.2091,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_110",
+      "bbox": {
+        "x1": 903,
+        "y1": 550,
+        "x2": 973,
+        "y2": 608
+      },
+      "confidence": 0.1559,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_111",
+      "bbox": {
+        "x1": 976,
+        "y1": 551,
+        "x2": 1044,
+        "y2": 607
+      },
+      "confidence": 0.2547,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_112",
+      "bbox": {
+        "x1": 1048,
+        "y1": 550,
+        "x2": 1121,
+        "y2": 606
+      },
+      "confidence": 0.1979,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_113",
+      "bbox": {
+        "x1": 1123,
+        "y1": 550,
+        "x2": 1152,
+        "y2": 605
+      },
+      "confidence": 0.0799,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_114",
+      "bbox": {
+        "x1": 0,
+        "y1": 653,
+        "x2": 43,
+        "y2": 733
+      },
+      "confidence": 0.0952,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_115",
+      "bbox": {
+        "x1": 46,
+        "y1": 659,
+        "x2": 115,
+        "y2": 734
+      },
+      "confidence": 0.1707,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_116",
+      "bbox": {
+        "x1": 117,
+        "y1": 658,
+        "x2": 188,
+        "y2": 735
+      },
+      "confidence": 0.2429,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_117",
+      "bbox": {
+        "x1": 191,
+        "y1": 659,
+        "x2": 263,
+        "y2": 738
+      },
+      "confidence": 0.3506,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_118",
+      "bbox": {
+        "x1": 267,
+        "y1": 659,
+        "x2": 337,
+        "y2": 736
+      },
+      "confidence": 0.2399,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_119",
+      "bbox": {
+        "x1": 339,
+        "y1": 659,
+        "x2": 404,
+        "y2": 736
+      },
+      "confidence": 0.4245,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_120",
+      "bbox": {
+        "x1": 409,
+        "y1": 659,
+        "x2": 478,
+        "y2": 736
+      },
+      "confidence": 0.3322,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_121",
+      "bbox": {
+        "x1": 483,
+        "y1": 659,
+        "x2": 550,
+        "y2": 732
+      },
+      "confidence": 0.1788,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_122",
+      "bbox": {
+        "x1": 552,
+        "y1": 659,
+        "x2": 618,
+        "y2": 735
+      },
+      "confidence": 0.1742,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_123",
+      "bbox": {
+        "x1": 623,
+        "y1": 658,
+        "x2": 691,
+        "y2": 733
+      },
+      "confidence": 0.1274,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_124",
+      "bbox": {
+        "x1": 694,
+        "y1": 659,
+        "x2": 758,
+        "y2": 736
+      },
+      "confidence": 0.1876,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_125",
+      "bbox": {
+        "x1": 761,
+        "y1": 657,
+        "x2": 831,
+        "y2": 734
+      },
+      "confidence": 0.2142,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_126",
+      "bbox": {
+        "x1": 836,
+        "y1": 656,
+        "x2": 908,
+        "y2": 734
+      },
+      "confidence": 0.2799,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_127",
+      "bbox": {
+        "x1": 910,
+        "y1": 656,
+        "x2": 983,
+        "y2": 735
+      },
+      "confidence": 0.2455,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_128",
+      "bbox": {
+        "x1": 987,
+        "y1": 653,
+        "x2": 1057,
+        "y2": 732
+      },
+      "confidence": 0.1949,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_129",
+      "bbox": {
+        "x1": 1060,
+        "y1": 651,
+        "x2": 1132,
+        "y2": 731
+      },
+      "confidence": 0.2106,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_130",
+      "bbox": {
+        "x1": 0,
+        "y1": 733,
+        "x2": 44,
+        "y2": 812
+      },
+      "confidence": 0.0765,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_131",
+      "bbox": {
+        "x1": 48,
+        "y1": 760,
+        "x2": 112,
+        "y2": 813
+      },
+      "confidence": 0.0733,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_132",
+      "bbox": {
+        "x1": 118,
+        "y1": 761,
+        "x2": 189,
+        "y2": 813
+      },
+      "confidence": 0.1173,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_133",
+      "bbox": {
+        "x1": 193,
+        "y1": 741,
+        "x2": 262,
+        "y2": 816
+      },
+      "confidence": 0.2887,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_134",
+      "bbox": {
+        "x1": 266,
+        "y1": 739,
+        "x2": 336,
+        "y2": 818
+      },
+      "confidence": 0.2307,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_135",
+      "bbox": {
+        "x1": 339,
+        "y1": 741,
+        "x2": 404,
+        "y2": 815
+      },
+      "confidence": 0.3175,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_136",
+      "bbox": {
+        "x1": 410,
+        "y1": 755,
+        "x2": 478,
+        "y2": 814
+      },
+      "confidence": 0.1825,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_137",
+      "bbox": {
+        "x1": 482,
+        "y1": 736,
+        "x2": 550,
+        "y2": 810
+      },
+      "confidence": 0.1738,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_138",
+      "bbox": {
+        "x1": 552,
+        "y1": 738,
+        "x2": 617,
+        "y2": 811
+      },
+      "confidence": 0.1692,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_139",
+      "bbox": {
+        "x1": 622,
+        "y1": 737,
+        "x2": 693,
+        "y2": 811
+      },
+      "confidence": 0.1355,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_140",
+      "bbox": {
+        "x1": 694,
+        "y1": 760,
+        "x2": 761,
+        "y2": 813
+      },
+      "confidence": 0.161,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_141",
+      "bbox": {
+        "x1": 764,
+        "y1": 741,
+        "x2": 836,
+        "y2": 812
+      },
+      "confidence": 0.0887,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_142",
+      "bbox": {
+        "x1": 839,
+        "y1": 742,
+        "x2": 909,
+        "y2": 812
+      },
+      "confidence": 0.117,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_143",
+      "bbox": {
+        "x1": 911,
+        "y1": 742,
+        "x2": 984,
+        "y2": 812
+      },
+      "confidence": 0.1375,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_144",
+      "bbox": {
+        "x1": 987,
+        "y1": 748,
+        "x2": 1057,
+        "y2": 812
+      },
+      "confidence": 0.1815,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_145",
+      "bbox": {
+        "x1": 1061,
+        "y1": 755,
+        "x2": 1133,
+        "y2": 809
+      },
+      "confidence": 0.1581,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_146",
+      "bbox": {
+        "x1": 1,
+        "y1": 827,
+        "x2": 45,
+        "y2": 891
+      },
+      "confidence": 0.0634,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_147",
+      "bbox": {
+        "x1": 48,
+        "y1": 840,
+        "x2": 113,
+        "y2": 893
+      },
+      "confidence": 0.1227,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_148",
+      "bbox": {
+        "x1": 118,
+        "y1": 839,
+        "x2": 188,
+        "y2": 893
+      },
+      "confidence": 0.1207,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_149",
+      "bbox": {
+        "x1": 193,
+        "y1": 819,
+        "x2": 261,
+        "y2": 896
+      },
+      "confidence": 0.1642,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_150",
+      "bbox": {
+        "x1": 264,
+        "y1": 839,
+        "x2": 337,
+        "y2": 895
+      },
+      "confidence": 0.1048,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_151",
+      "bbox": {
+        "x1": 339,
+        "y1": 819,
+        "x2": 404,
+        "y2": 891
+      },
+      "confidence": 0.2513,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_152",
+      "bbox": {
+        "x1": 410,
+        "y1": 817,
+        "x2": 478,
+        "y2": 890
+      },
+      "confidence": 0.2631,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_153",
+      "bbox": {
+        "x1": 482,
+        "y1": 815,
+        "x2": 549,
+        "y2": 889
+      },
+      "confidence": 0.2099,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_154",
+      "bbox": {
+        "x1": 553,
+        "y1": 815,
+        "x2": 617,
+        "y2": 890
+      },
+      "confidence": 0.1891,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_155",
+      "bbox": {
+        "x1": 623,
+        "y1": 821,
+        "x2": 692,
+        "y2": 888
+      },
+      "confidence": 0.1467,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_156",
+      "bbox": {
+        "x1": 695,
+        "y1": 818,
+        "x2": 763,
+        "y2": 890
+      },
+      "confidence": 0.168,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_157",
+      "bbox": {
+        "x1": 767,
+        "y1": 837,
+        "x2": 837,
+        "y2": 891
+      },
+      "confidence": 0.1106,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_158",
+      "bbox": {
+        "x1": 840,
+        "y1": 827,
+        "x2": 910,
+        "y2": 890
+      },
+      "confidence": 0.1521,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_159",
+      "bbox": {
+        "x1": 915,
+        "y1": 837,
+        "x2": 985,
+        "y2": 894
+      },
+      "confidence": 0.1406,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_160",
+      "bbox": {
+        "x1": 987,
+        "y1": 835,
+        "x2": 1057,
+        "y2": 894
+      },
+      "confidence": 0.1115,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_161",
+      "bbox": {
+        "x1": 1062,
+        "y1": 834,
+        "x2": 1135,
+        "y2": 890
+      },
+      "confidence": 0.1236,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_162",
+      "bbox": {
+        "x1": 1,
+        "y1": 892,
+        "x2": 45,
+        "y2": 972
+      },
+      "confidence": 0.0937,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_163",
+      "bbox": {
+        "x1": 48,
+        "y1": 916,
+        "x2": 115,
+        "y2": 973
+      },
+      "confidence": 0.0882,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_164",
+      "bbox": {
+        "x1": 119,
+        "y1": 913,
+        "x2": 189,
+        "y2": 973
+      },
+      "confidence": 0.2205,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_165",
+      "bbox": {
+        "x1": 193,
+        "y1": 903,
+        "x2": 259,
+        "y2": 973
+      },
+      "confidence": 0.305,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_166",
+      "bbox": {
+        "x1": 262,
+        "y1": 916,
+        "x2": 337,
+        "y2": 973
+      },
+      "confidence": 0.0752,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_167",
+      "bbox": {
+        "x1": 340,
+        "y1": 904,
+        "x2": 404,
+        "y2": 973
+      },
+      "confidence": 0.2042,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_168",
+      "bbox": {
+        "x1": 410,
+        "y1": 897,
+        "x2": 479,
+        "y2": 973
+      },
+      "confidence": 0.3227,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_169",
+      "bbox": {
+        "x1": 481,
+        "y1": 908,
+        "x2": 550,
+        "y2": 972
+      },
+      "confidence": 0.1304,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_170",
+      "bbox": {
+        "x1": 553,
+        "y1": 892,
+        "x2": 620,
+        "y2": 970
+      },
+      "confidence": 0.224,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_171",
+      "bbox": {
+        "x1": 625,
+        "y1": 902,
+        "x2": 693,
+        "y2": 970
+      },
+      "confidence": 0.1581,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_172",
+      "bbox": {
+        "x1": 696,
+        "y1": 915,
+        "x2": 763,
+        "y2": 971
+      },
+      "confidence": 0.2724,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_173",
+      "bbox": {
+        "x1": 767,
+        "y1": 915,
+        "x2": 838,
+        "y2": 972
+      },
+      "confidence": 0.2336,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_174",
+      "bbox": {
+        "x1": 841,
+        "y1": 915,
+        "x2": 910,
+        "y2": 971
+      },
+      "confidence": 0.1993,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_175",
+      "bbox": {
+        "x1": 914,
+        "y1": 912,
+        "x2": 986,
+        "y2": 973
+      },
+      "confidence": 0.1736,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_176",
+      "bbox": {
+        "x1": 989,
+        "y1": 912,
+        "x2": 1057,
+        "y2": 972
+      },
+      "confidence": 0.4775,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_177",
+      "bbox": {
+        "x1": 1063,
+        "y1": 912,
+        "x2": 1134,
+        "y2": 973
+      },
+      "confidence": 0.3328,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_178",
+      "bbox": {
+        "x1": 1,
+        "y1": 1016,
+        "x2": 46,
+        "y2": 1097
+      },
+      "confidence": 0.1053,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_179",
+      "bbox": {
+        "x1": 49,
+        "y1": 1017,
+        "x2": 120,
+        "y2": 1097
+      },
+      "confidence": 0.1964,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_180",
+      "bbox": {
+        "x1": 122,
+        "y1": 1018,
+        "x2": 189,
+        "y2": 1096
+      },
+      "confidence": 0.234,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_181",
+      "bbox": {
+        "x1": 193,
+        "y1": 1018,
+        "x2": 260,
+        "y2": 1098
+      },
+      "confidence": 0.2857,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_182",
+      "bbox": {
+        "x1": 264,
+        "y1": 1017,
+        "x2": 333,
+        "y2": 1097
+      },
+      "confidence": 0.216,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_183",
+      "bbox": {
+        "x1": 337,
+        "y1": 1017,
+        "x2": 404,
+        "y2": 1099
+      },
+      "confidence": 0.3303,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_184",
+      "bbox": {
+        "x1": 408,
+        "y1": 1017,
+        "x2": 477,
+        "y2": 1100
+      },
+      "confidence": 0.1817,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_185",
+      "bbox": {
+        "x1": 480,
+        "y1": 1019,
+        "x2": 550,
+        "y2": 1100
+      },
+      "confidence": 0.1489,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_186",
+      "bbox": {
+        "x1": 552,
+        "y1": 1018,
+        "x2": 619,
+        "y2": 1098
+      },
+      "confidence": 0.3162,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_187",
+      "bbox": {
+        "x1": 623,
+        "y1": 1019,
+        "x2": 693,
+        "y2": 1098
+      },
+      "confidence": 0.1578,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_188",
+      "bbox": {
+        "x1": 695,
+        "y1": 1018,
+        "x2": 765,
+        "y2": 1100
+      },
+      "confidence": 0.1438,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_189",
+      "bbox": {
+        "x1": 767,
+        "y1": 1018,
+        "x2": 838,
+        "y2": 1100
+      },
+      "confidence": 0.1454,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_190",
+      "bbox": {
+        "x1": 841,
+        "y1": 1019,
+        "x2": 912,
+        "y2": 1100
+      },
+      "confidence": 0.2363,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_191",
+      "bbox": {
+        "x1": 915,
+        "y1": 1018,
+        "x2": 988,
+        "y2": 1101
+      },
+      "confidence": 0.1546,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_192",
+      "bbox": {
+        "x1": 990,
+        "y1": 1018,
+        "x2": 1059,
+        "y2": 1099
+      },
+      "confidence": 0.3698,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_193",
+      "bbox": {
+        "x1": 1064,
+        "y1": 1019,
+        "x2": 1135,
+        "y2": 1105
+      },
+      "confidence": 0.2406,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_194",
+      "bbox": {
+        "x1": 50,
+        "y1": 1118,
+        "x2": 119,
+        "y2": 1176
+      },
+      "confidence": 0.0803,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_195",
+      "bbox": {
+        "x1": 121,
+        "y1": 1095,
+        "x2": 188,
+        "y2": 1174
+      },
+      "confidence": 0.0754,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_196",
+      "bbox": {
+        "x1": 193,
+        "y1": 1099,
+        "x2": 260,
+        "y2": 1180
+      },
+      "confidence": 0.2179,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_197",
+      "bbox": {
+        "x1": 264,
+        "y1": 1100,
+        "x2": 334,
+        "y2": 1180
+      },
+      "confidence": 0.1562,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_198",
+      "bbox": {
+        "x1": 337,
+        "y1": 1103,
+        "x2": 403,
+        "y2": 1178
+      },
+      "confidence": 0.1052,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_199",
+      "bbox": {
+        "x1": 406,
+        "y1": 1101,
+        "x2": 478,
+        "y2": 1179
+      },
+      "confidence": 0.1075,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_200",
+      "bbox": {
+        "x1": 480,
+        "y1": 1117,
+        "x2": 551,
+        "y2": 1181
+      },
+      "confidence": 0.116,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_201",
+      "bbox": {
+        "x1": 553,
+        "y1": 1098,
+        "x2": 619,
+        "y2": 1178
+      },
+      "confidence": 0.1402,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_202",
+      "bbox": {
+        "x1": 623,
+        "y1": 1103,
+        "x2": 694,
+        "y2": 1180
+      },
+      "confidence": 0.08,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_203",
+      "bbox": {
+        "x1": 695,
+        "y1": 1118,
+        "x2": 765,
+        "y2": 1180
+      },
+      "confidence": 0.1439,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_204",
+      "bbox": {
+        "x1": 768,
+        "y1": 1114,
+        "x2": 838,
+        "y2": 1179
+      },
+      "confidence": 0.0965,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_205",
+      "bbox": {
+        "x1": 840,
+        "y1": 1118,
+        "x2": 911,
+        "y2": 1182
+      },
+      "confidence": 0.0956,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_206",
+      "bbox": {
+        "x1": 841,
+        "y1": 1098,
+        "x2": 913,
+        "y2": 1120
+      },
+      "confidence": 0.0502,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_207",
+      "bbox": {
+        "x1": 916,
+        "y1": 1121,
+        "x2": 988,
+        "y2": 1181
+      },
+      "confidence": 0.1213,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_208",
+      "bbox": {
+        "x1": 990,
+        "y1": 1099,
+        "x2": 1058,
+        "y2": 1184
+      },
+      "confidence": 0.296,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_209",
+      "bbox": {
+        "x1": 1063,
+        "y1": 1110,
+        "x2": 1138,
+        "y2": 1184
+      },
+      "confidence": 0.079,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_210",
+      "bbox": {
+        "x1": 50,
+        "y1": 1196,
+        "x2": 119,
+        "y2": 1256
+      },
+      "confidence": 0.0655,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_211",
+      "bbox": {
+        "x1": 121,
+        "y1": 1188,
+        "x2": 190,
+        "y2": 1257
+      },
+      "confidence": 0.0688,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "TAPENADE"
+    },
+    {
+      "detection_id": "det_212",
+      "bbox": {
+        "x1": 193,
+        "y1": 1178,
+        "x2": 263,
+        "y2": 1257
+      },
+      "confidence": 0.0866,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_213",
+      "bbox": {
+        "x1": 266,
+        "y1": 1178,
+        "x2": 334,
+        "y2": 1262
+      },
+      "confidence": 0.1221,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_214",
+      "bbox": {
+        "x1": 337,
+        "y1": 1178,
+        "x2": 403,
+        "y2": 1260
+      },
+      "confidence": 0.1591,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_215",
+      "bbox": {
+        "x1": 552,
+        "y1": 1179,
+        "x2": 620,
+        "y2": 1260
+      },
+      "confidence": 0.167,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_216",
+      "bbox": {
+        "x1": 623,
+        "y1": 1178,
+        "x2": 694,
+        "y2": 1261
+      },
+      "confidence": 0.0652,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_217",
+      "bbox": {
+        "x1": 695,
+        "y1": 1196,
+        "x2": 765,
+        "y2": 1262
+      },
+      "confidence": 0.0682,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_218",
+      "bbox": {
+        "x1": 768,
+        "y1": 1193,
+        "x2": 839,
+        "y2": 1258
+      },
+      "confidence": 0.0757,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_219",
+      "bbox": {
+        "x1": 840,
+        "y1": 1198,
+        "x2": 911,
+        "y2": 1262
+      },
+      "confidence": 0.1043,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_220",
+      "bbox": {
+        "x1": 915,
+        "y1": 1201,
+        "x2": 989,
+        "y2": 1260
+      },
+      "confidence": 0.0854,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_221",
+      "bbox": {
+        "x1": 916,
+        "y1": 1176,
+        "x2": 988,
+        "y2": 1204
+      },
+      "confidence": 0.0577,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_222",
+      "bbox": {
+        "x1": 990,
+        "y1": 1181,
+        "x2": 1060,
+        "y2": 1263
+      },
+      "confidence": 0.1026,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_223",
+      "bbox": {
+        "x1": 408,
+        "y1": 1194,
+        "x2": 478,
+        "y2": 1282
+      },
+      "confidence": 0.0922,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_224",
+      "bbox": {
+        "x1": 480,
+        "y1": 1201,
+        "x2": 549,
+        "y2": 1280
+      },
+      "confidence": 0.0857,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_225",
+      "bbox": {
+        "x1": 1064,
+        "y1": 1200,
+        "x2": 1138,
+        "y2": 1287
+      },
+      "confidence": 0.0993,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_226",
+      "bbox": {
+        "x1": 1,
+        "y1": 1251,
+        "x2": 47,
+        "y2": 1372
+      },
+      "confidence": 0.0626,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_227",
+      "bbox": {
+        "x1": 47,
+        "y1": 1253,
+        "x2": 118,
+        "y2": 1336
+      },
+      "confidence": 0.0548,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_228",
+      "bbox": {
+        "x1": 121,
+        "y1": 1249,
+        "x2": 193,
+        "y2": 1359
+      },
+      "confidence": 0.0924,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_229",
+      "bbox": {
+        "x1": 193,
+        "y1": 1252,
+        "x2": 263,
+        "y2": 1342
+      },
+      "confidence": 0.1868,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_230",
+      "bbox": {
+        "x1": 265,
+        "y1": 1255,
+        "x2": 333,
+        "y2": 1335
+      },
+      "confidence": 0.1262,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_231",
+      "bbox": {
+        "x1": 333,
+        "y1": 1256,
+        "x2": 403,
+        "y2": 1339
+      },
+      "confidence": 0.1684,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_232",
+      "bbox": {
+        "x1": 408,
+        "y1": 1277,
+        "x2": 479,
+        "y2": 1342
+      },
+      "confidence": 0.1104,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_233",
+      "bbox": {
+        "x1": 479,
+        "y1": 1264,
+        "x2": 550,
+        "y2": 1359
+      },
+      "confidence": 0.1022,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_234",
+      "bbox": {
+        "x1": 552,
+        "y1": 1256,
+        "x2": 620,
+        "y2": 1343
+      },
+      "confidence": 0.0947,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_235",
+      "bbox": {
+        "x1": 623,
+        "y1": 1254,
+        "x2": 694,
+        "y2": 1340
+      },
+      "confidence": 0.1662,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_236",
+      "bbox": {
+        "x1": 695,
+        "y1": 1275,
+        "x2": 765,
+        "y2": 1339
+      },
+      "confidence": 0.1243,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_237",
+      "bbox": {
+        "x1": 766,
+        "y1": 1255,
+        "x2": 840,
+        "y2": 1337
+      },
+      "confidence": 0.1359,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_238",
+      "bbox": {
+        "x1": 841,
+        "y1": 1260,
+        "x2": 913,
+        "y2": 1340
+      },
+      "confidence": 0.0969,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_239",
+      "bbox": {
+        "x1": 915,
+        "y1": 1258,
+        "x2": 989,
+        "y2": 1349
+      },
+      "confidence": 0.0724,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_240",
+      "bbox": {
+        "x1": 991,
+        "y1": 1257,
+        "x2": 1064,
+        "y2": 1344
+      },
+      "confidence": 0.1461,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_241",
+      "bbox": {
+        "x1": 1064,
+        "y1": 1284,
+        "x2": 1141,
+        "y2": 1348
+      },
+      "confidence": 0.0527,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_242",
+      "bbox": {
+        "x1": 821,
+        "y1": 1329,
+        "x2": 859,
+        "y2": 1419
+      },
+      "confidence": 0.0943,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_243",
+      "bbox": {
+        "x1": 857,
+        "y1": 1336,
+        "x2": 935,
+        "y2": 1418
+      },
+      "confidence": 0.0564,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_244",
+      "bbox": {
+        "x1": 936,
+        "y1": 1351,
+        "x2": 1014,
+        "y2": 1426
+      },
+      "confidence": 0.0799,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_245",
+      "bbox": {
+        "x1": 8,
+        "y1": 1364,
+        "x2": 69,
+        "y2": 1477
+      },
+      "confidence": 0.147,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_246",
+      "bbox": {
+        "x1": 73,
+        "y1": 1359,
+        "x2": 146,
+        "y2": 1488
+      },
+      "confidence": 0.0513,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_247",
+      "bbox": {
+        "x1": 149,
+        "y1": 1379,
+        "x2": 222,
+        "y2": 1478
+      },
+      "confidence": 0.2101,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_248",
+      "bbox": {
+        "x1": 228,
+        "y1": 1376,
+        "x2": 297,
+        "y2": 1482
+      },
+      "confidence": 0.2375,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_249",
+      "bbox": {
+        "x1": 303,
+        "y1": 1375,
+        "x2": 378,
+        "y2": 1496
+      },
+      "confidence": 0.1775,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_250",
+      "bbox": {
+        "x1": 384,
+        "y1": 1363,
+        "x2": 458,
+        "y2": 1499
+      },
+      "confidence": 0.1502,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "AUBERCINES"
+    },
+    {
+      "detection_id": "det_251",
+      "bbox": {
+        "x1": 467,
+        "y1": 1372,
+        "x2": 536,
+        "y2": 1474
+      },
+      "confidence": 0.2112,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_252",
+      "bbox": {
+        "x1": 539,
+        "y1": 1367,
+        "x2": 616,
+        "y2": 1487
+      },
+      "confidence": 0.2035,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_253",
+      "bbox": {
+        "x1": 620,
+        "y1": 1372,
+        "x2": 696,
+        "y2": 1480
+      },
+      "confidence": 0.1047,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_254",
+      "bbox": {
+        "x1": 704,
+        "y1": 1390,
+        "x2": 777,
+        "y2": 1491
+      },
+      "confidence": 0.192,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_255",
+      "bbox": {
+        "x1": 782,
+        "y1": 1413,
+        "x2": 853,
+        "y2": 1502
+      },
+      "confidence": 0.1196,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_256",
+      "bbox": {
+        "x1": 858,
+        "y1": 1400,
+        "x2": 936,
+        "y2": 1507
+      },
+      "confidence": 0.1123,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_257",
+      "bbox": {
+        "x1": 939,
+        "y1": 1413,
+        "x2": 1013,
+        "y2": 1482
+      },
+      "confidence": 0.0906,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "SARDINADE"
+    },
+    {
+      "detection_id": "det_258",
+      "bbox": {
+        "x1": 1026,
+        "y1": 1392,
+        "x2": 1104,
+        "y2": 1490
+      },
+      "confidence": 0.3493,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_259",
+      "bbox": {
+        "x1": 1116,
+        "y1": 1391,
+        "x2": 1154,
+        "y2": 1484
+      },
+      "confidence": 0.0763,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_260",
+      "bbox": {
+        "x1": 1,
+        "y1": 1479,
+        "x2": 71,
+        "y2": 1558
+      },
+      "confidence": 0.1112,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_261",
+      "bbox": {
+        "x1": 74,
+        "y1": 1486,
+        "x2": 142,
+        "y2": 1557
+      },
+      "confidence": 0.0892,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_262",
+      "bbox": {
+        "x1": 148,
+        "y1": 1489,
+        "x2": 221,
+        "y2": 1560
+      },
+      "confidence": 0.0976,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_263",
+      "bbox": {
+        "x1": 229,
+        "y1": 1494,
+        "x2": 297,
+        "y2": 1561
+      },
+      "confidence": 0.1074,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_264",
+      "bbox": {
+        "x1": 303,
+        "y1": 1490,
+        "x2": 380,
+        "y2": 1574
+      },
+      "confidence": 0.0603,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_265",
+      "bbox": {
+        "x1": 384,
+        "y1": 1494,
+        "x2": 458,
+        "y2": 1566
+      },
+      "confidence": 0.0831,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_266",
+      "bbox": {
+        "x1": 464,
+        "y1": 1474,
+        "x2": 536,
+        "y2": 1559
+      },
+      "confidence": 0.1111,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_267",
+      "bbox": {
+        "x1": 541,
+        "y1": 1491,
+        "x2": 616,
+        "y2": 1564
+      },
+      "confidence": 0.0772,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_268",
+      "bbox": {
+        "x1": 622,
+        "y1": 1491,
+        "x2": 694,
+        "y2": 1557
+      },
+      "confidence": 0.1181,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_269",
+      "bbox": {
+        "x1": 702,
+        "y1": 1488,
+        "x2": 778,
+        "y2": 1574
+      },
+      "confidence": 0.1075,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_270",
+      "bbox": {
+        "x1": 782,
+        "y1": 1495,
+        "x2": 852,
+        "y2": 1559
+      },
+      "confidence": 0.1002,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_271",
+      "bbox": {
+        "x1": 856,
+        "y1": 1492,
+        "x2": 935,
+        "y2": 1572
+      },
+      "confidence": 0.1276,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_272",
+      "bbox": {
+        "x1": 940,
+        "y1": 1485,
+        "x2": 1011,
+        "y2": 1562
+      },
+      "confidence": 0.1881,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_273",
+      "bbox": {
+        "x1": 1021,
+        "y1": 1485,
+        "x2": 1102,
+        "y2": 1571
+      },
+      "confidence": 0.0756,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "TOMATES"
+    },
+    {
+      "detection_id": "det_274",
+      "bbox": {
+        "x1": 1110,
+        "y1": 1472,
+        "x2": 1153,
+        "y2": 1567
+      },
+      "confidence": 0.0569,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_275",
+      "bbox": {
+        "x1": 16,
+        "y1": 1569,
+        "x2": 71,
+        "y2": 1600
+      },
+      "confidence": 0.0609,
+      "class_name": "product",
+      "group_id": "group_012",
+      "label": "group_012"
+    },
+    {
+      "detection_id": "det_276",
+      "bbox": {
+        "x1": 74,
+        "y1": 1548,
+        "x2": 145,
+        "y2": 1600
+      },
+      "confidence": 0.051,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_277",
+      "bbox": {
+        "x1": 230,
+        "y1": 1551,
+        "x2": 300,
+        "y2": 1600
+      },
+      "confidence": 0.1221,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_278",
+      "bbox": {
+        "x1": 305,
+        "y1": 1566,
+        "x2": 373,
+        "y2": 1600
+      },
+      "confidence": 0.1101,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_279",
+      "bbox": {
+        "x1": 468,
+        "y1": 1547,
+        "x2": 537,
+        "y2": 1600
+      },
+      "confidence": 0.0649,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_280",
+      "bbox": {
+        "x1": 541,
+        "y1": 1552,
+        "x2": 617,
+        "y2": 1600
+      },
+      "confidence": 0.0733,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_281",
+      "bbox": {
+        "x1": 627,
+        "y1": 1549,
+        "x2": 696,
+        "y2": 1600
+      },
+      "confidence": 0.1521,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_282",
+      "bbox": {
+        "x1": 705,
+        "y1": 1564,
+        "x2": 778,
+        "y2": 1600
+      },
+      "confidence": 0.0602,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_283",
+      "bbox": {
+        "x1": 779,
+        "y1": 1552,
+        "x2": 852,
+        "y2": 1600
+      },
+      "confidence": 0.11,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_284",
+      "bbox": {
+        "x1": 856,
+        "y1": 1557,
+        "x2": 924,
+        "y2": 1600
+      },
+      "confidence": 0.1142,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_285",
+      "bbox": {
+        "x1": 937,
+        "y1": 1553,
+        "x2": 1012,
+        "y2": 1600
+      },
+      "confidence": 0.0774,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_286",
+      "bbox": {
+        "x1": 1026,
+        "y1": 1562,
+        "x2": 1099,
+        "y2": 1600
+      },
+      "confidence": 0.089,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_287",
+      "bbox": {
+        "x1": 1101,
+        "y1": 1554,
+        "x2": 1153,
+        "y2": 1600
+      },
+      "confidence": 0.0801,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "group_001",
+      "label": "SARDINADE",
+      "label_source": "ocr",
+      "label_confidence": 0.971,
+      "member_count": 65,
+      "detection_ids": [
+        "det_011",
+        "det_012",
+        "det_013",
+        "det_014",
+        "det_024",
+        "det_025",
+        "det_026",
+        "det_027",
+        "det_041",
+        "det_042",
+        "det_043",
+        "det_044",
+        "det_058",
+        "det_059",
+        "det_060",
+        "det_061",
+        "det_075",
+        "det_076",
+        "det_077",
+        "det_078",
+        "det_091",
+        "det_092",
+        "det_093",
+        "det_094",
+        "det_107",
+        "det_108",
+        "det_109",
+        "det_110",
+        "det_124",
+        "det_125",
+        "det_126",
+        "det_127",
+        "det_140",
+        "det_141",
+        "det_142",
+        "det_143",
+        "det_156",
+        "det_157",
+        "det_158",
+        "det_159",
+        "det_172",
+        "det_173",
+        "det_174",
+        "det_175",
+        "det_188",
+        "det_189",
+        "det_190",
+        "det_191",
+        "det_203",
+        "det_204",
+        "det_205",
+        "det_207",
+        "det_217",
+        "det_218",
+        "det_219",
+        "det_220",
+        "det_236",
+        "det_237",
+        "det_238",
+        "det_239",
+        "det_246",
+        "det_254",
+        "det_255",
+        "det_256",
+        "det_257"
+      ],
+      "cohesion": 0.754
+    },
+    {
+      "group_id": "group_002",
+      "label": "AUBERCINES",
+      "label_source": "ocr",
+      "label_confidence": 0.878,
+      "member_count": 40,
+      "detection_ids": [
+        "det_117",
+        "det_118",
+        "det_119",
+        "det_120",
+        "det_133",
+        "det_134",
+        "det_135",
+        "det_136",
+        "det_149",
+        "det_150",
+        "det_151",
+        "det_152",
+        "det_165",
+        "det_166",
+        "det_167",
+        "det_168",
+        "det_181",
+        "det_182",
+        "det_183",
+        "det_184",
+        "det_196",
+        "det_197",
+        "det_198",
+        "det_199",
+        "det_212",
+        "det_213",
+        "det_214",
+        "det_223",
+        "det_229",
+        "det_230",
+        "det_231",
+        "det_240",
+        "det_242",
+        "det_243",
+        "det_244",
+        "det_245",
+        "det_247",
+        "det_248",
+        "det_249",
+        "det_250"
+      ],
+      "cohesion": 0.773
+    },
+    {
+      "group_id": "group_003",
+      "label": "group_003",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 30,
+      "detection_ids": [
+        "det_001",
+        "det_002",
+        "det_003",
+        "det_004",
+        "det_005",
+        "det_006",
+        "det_008",
+        "det_019",
+        "det_020",
+        "det_034",
+        "det_035",
+        "det_036",
+        "det_037",
+        "det_051",
+        "det_052",
+        "det_053",
+        "det_054",
+        "det_068",
+        "det_069",
+        "det_070",
+        "det_071",
+        "det_084",
+        "det_085",
+        "det_086",
+        "det_087",
+        "det_100",
+        "det_101",
+        "det_102",
+        "det_103",
+        "det_232"
+      ],
+      "cohesion": 0.765
+    },
+    {
+      "group_id": "group_004",
+      "label": "group_004",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 29,
+      "detection_ids": [
+        "det_007",
+        "det_009",
+        "det_010",
+        "det_017",
+        "det_018",
+        "det_021",
+        "det_022",
+        "det_023",
+        "det_033",
+        "det_038",
+        "det_039",
+        "det_040",
+        "det_049",
+        "det_050",
+        "det_055",
+        "det_056",
+        "det_057",
+        "det_072",
+        "det_073",
+        "det_074",
+        "det_088",
+        "det_089",
+        "det_090",
+        "det_104",
+        "det_105",
+        "det_106",
+        "det_121",
+        "det_122",
+        "det_123"
+      ],
+      "cohesion": 0.833
+    },
+    {
+      "group_id": "group_005",
+      "label": "TAPENADE",
+      "label_source": "ocr",
+      "label_confidence": 0.946,
+      "member_count": 27,
+      "detection_ids": [
+        "det_016",
+        "det_031",
+        "det_032",
+        "det_048",
+        "det_065",
+        "det_066",
+        "det_067",
+        "det_081",
+        "det_082",
+        "det_083",
+        "det_097",
+        "det_098",
+        "det_099",
+        "det_114",
+        "det_130",
+        "det_131",
+        "det_132",
+        "det_146",
+        "det_147",
+        "det_148",
+        "det_162",
+        "det_163",
+        "det_164",
+        "det_178",
+        "det_194",
+        "det_210",
+        "det_211"
+      ],
+      "cohesion": 0.801
+    },
+    {
+      "group_id": "group_006",
+      "label": "group_006",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 24,
+      "detection_ids": [
+        "det_137",
+        "det_138",
+        "det_139",
+        "det_153",
+        "det_154",
+        "det_155",
+        "det_169",
+        "det_170",
+        "det_171",
+        "det_185",
+        "det_186",
+        "det_187",
+        "det_200",
+        "det_201",
+        "det_202",
+        "det_215",
+        "det_216",
+        "det_224",
+        "det_233",
+        "det_234",
+        "det_235",
+        "det_251",
+        "det_252",
+        "det_253"
+      ],
+      "cohesion": 0.841
+    },
+    {
+      "group_id": "group_007",
+      "label": "group_007",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 22,
+      "detection_ids": [
+        "det_015",
+        "det_028",
+        "det_029",
+        "det_045",
+        "det_046",
+        "det_062",
+        "det_063",
+        "det_079",
+        "det_080",
+        "det_095",
+        "det_096",
+        "det_111",
+        "det_112",
+        "det_128",
+        "det_129",
+        "det_144",
+        "det_145",
+        "det_160",
+        "det_161",
+        "det_176",
+        "det_177",
+        "det_241"
+      ],
+      "cohesion": 0.803
+    },
+    {
+      "group_id": "group_008",
+      "label": "TOMATES",
+      "label_source": "ocr",
+      "label_confidence": 0.925,
+      "member_count": 21,
+      "detection_ids": [
+        "det_192",
+        "det_193",
+        "det_208",
+        "det_209",
+        "det_222",
+        "det_225",
+        "det_258",
+        "det_260",
+        "det_261",
+        "det_262",
+        "det_263",
+        "det_264",
+        "det_265",
+        "det_266",
+        "det_267",
+        "det_268",
+        "det_269",
+        "det_270",
+        "det_271",
+        "det_272",
+        "det_273"
+      ],
+      "cohesion": 0.809
+    },
+    {
+      "group_id": "group_009",
+      "label": "group_009",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 14,
+      "detection_ids": [
+        "det_206",
+        "det_221",
+        "det_276",
+        "det_277",
+        "det_278",
+        "det_279",
+        "det_280",
+        "det_281",
+        "det_282",
+        "det_283",
+        "det_284",
+        "det_285",
+        "det_286",
+        "det_287"
+      ],
+      "cohesion": 0.828
+    },
+    {
+      "group_id": "group_010",
+      "label": "group_010",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 8,
+      "detection_ids": [
+        "det_115",
+        "det_116",
+        "det_179",
+        "det_180",
+        "det_195",
+        "det_226",
+        "det_227",
+        "det_228"
+      ],
+      "cohesion": 0.794
+    },
+    {
+      "group_id": "group_011",
+      "label": "group_011",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 6,
+      "detection_ids": [
+        "det_030",
+        "det_047",
+        "det_064",
+        "det_113",
+        "det_259",
+        "det_274"
+      ],
+      "cohesion": 0.843
+    },
+    {
+      "group_id": "group_012",
+      "label": "group_012",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_275"
+      ],
+      "cohesion": 1.0
+    }
+  ],
+  "models": {
+    "detector": "yoloe-11s-seg-pf.pt",
+    "detector_backend": "ultralytics-yoloe"
+  },
+  "visualization": {
+    "available": true,
+    "url": "/outputs/012_visualization.jpg"
+  }
+}

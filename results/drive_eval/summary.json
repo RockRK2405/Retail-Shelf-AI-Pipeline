@@ -1,0 +1,809 @@
+{
+  "images": 45,
+  "succeeded": 45,
+  "failed": 0,
+  "total_detections": 4297,
+  "total_groups": 788,
+  "mean_detections": 95.5,
+  "mean_total_ms": 3539.8,
+  "images_with_ocr_brand": 23,
+  "results": [
+    {
+      "image": "001.jpg",
+      "status": "success",
+      "detections": 168,
+      "groups": 24,
+      "brands": [],
+      "processing_time_ms": 6873.61,
+      "timings_ms": {
+        "preprocess_ms": 1221.15,
+        "detection_ms": 2800.06,
+        "grouping_ms": 2803.54,
+        "visualization_ms": 48.75,
+        "total_ms": 6873.61
+      },
+      "wall_ms": 8868.4
+    },
+    {
+      "image": "002.jpg",
+      "status": "success",
+      "detections": 159,
+      "groups": 4,
+      "brands": [
+        "CALVO",
+        "PRONTO"
+      ],
+      "processing_time_ms": 5043.07,
+      "timings_ms": {
+        "preprocess_ms": 604.6,
+        "detection_ms": 2371.35,
+        "grouping_ms": 2049.5,
+        "visualization_ms": 17.47,
+        "total_ms": 5043.07
+      },
+      "wall_ms": 6663.6
+    },
+    {
+      "image": "003.jpg",
+      "status": "success",
+      "detections": 129,
+      "groups": 33,
+      "brands": [
+        "KAGOME",
+        "ESPRESSO",
+        "GREENS",
+        "ACAI",
+        "ORGANIC"
+      ],
+      "processing_time_ms": 7161.33,
+      "timings_ms": {
+        "preprocess_ms": 597.63,
+        "detection_ms": 2904.12,
+        "grouping_ms": 3614.78,
+        "visualization_ms": 44.69,
+        "total_ms": 7161.33
+      },
+      "wall_ms": 8733.4
+    },
+    {
+      "image": "004.jpg",
+      "status": "success",
+      "detections": 195,
+      "groups": 37,
+      "brands": [
+        "ALMOND",
+        "LIFEWOY",
+        "COCONUTMIL",
+        "FLAXMILK",
+        "SIGGIS",
+        "DREAM",
+        "ALMDND",
+        "WALLABY"
+      ],
+      "processing_time_ms": 5627.88,
+      "timings_ms": {
+        "preprocess_ms": 251.58,
+        "detection_ms": 2052.38,
+        "grouping_ms": 3308.61,
+        "visualization_ms": 15.21,
+        "total_ms": 5627.88
+      },
+      "wall_ms": 7178.1
+    },
+    {
+      "image": "005.jpg",
+      "status": "success",
+      "detections": 29,
+      "groups": 13,
+      "brands": [],
+      "processing_time_ms": 3768.59,
+      "timings_ms": {
+        "preprocess_ms": 96.61,
+        "detection_ms": 2991.01,
+        "grouping_ms": 664.67,
+        "visualization_ms": 16.19,
+        "total_ms": 3768.59
+      },
+      "wall_ms": 4786.4
+    },
+    {
+      "image": "006.jpg",
+      "status": "success",
+      "detections": 47,
+      "groups": 11,
+      "brands": [],
+      "processing_time_ms": 2269.77,
+      "timings_ms": {
+        "preprocess_ms": 979.62,
+        "detection_ms": 584.62,
+        "grouping_ms": 689.26,
+        "visualization_ms": 16.17,
+        "total_ms": 2269.77
+      },
+      "wall_ms": 4060.3
+    },
+    {
+      "image": "007.jpg",
+      "status": "success",
+      "detections": 62,
+      "groups": 12,
+      "brands": [],
+      "processing_time_ms": 3717.03,
+      "timings_ms": {
+        "preprocess_ms": 250.09,
+        "detection_ms": 2876.24,
+        "grouping_ms": 572.85,
+        "visualization_ms": 17.75,
+        "total_ms": 3717.03
+      },
+      "wall_ms": 5041.4
+    },
+    {
+      "image": "008.jpg",
+      "status": "success",
+      "detections": 55,
+      "groups": 21,
+      "brands": [],
+      "processing_time_ms": 2024.35,
+      "timings_ms": {
+        "preprocess_ms": 9.85,
+        "detection_ms": 814.99,
+        "grouping_ms": 1189.84,
+        "visualization_ms": 9.57,
+        "total_ms": 2024.35
+      },
+      "wall_ms": 3241.6
+    },
+    {
+      "image": "009.jpg",
+      "status": "success",
+      "detections": 86,
+      "groups": 28,
+      "brands": [
+        "ORONO"
+      ],
+      "processing_time_ms": 4111.56,
+      "timings_ms": {
+        "preprocess_ms": 224.92,
+        "detection_ms": 1193.75,
+        "grouping_ms": 2677.11,
+        "visualization_ms": 15.66,
+        "total_ms": 4111.56
+      },
+      "wall_ms": 5173.3
+    },
+    {
+      "image": "010.jpg",
+      "status": "success",
+      "detections": 56,
+      "groups": 18,
+      "brands": [
+        "RICE",
+        "NIRAPARA"
+      ],
+      "processing_time_ms": 2818.83,
+      "timings_ms": {
+        "preprocess_ms": 473.35,
+        "detection_ms": 713.84,
+        "grouping_ms": 1616.64,
+        "visualization_ms": 14.88,
+        "total_ms": 2818.83
+      },
+      "wall_ms": 4256.7
+    },
+    {
+      "image": "011.jpg",
+      "status": "success",
+      "detections": 36,
+      "groups": 16,
+      "brands": [
+        "HUBERT"
+      ],
+      "processing_time_ms": 1465.44,
+      "timings_ms": {
+        "preprocess_ms": 139.83,
+        "detection_ms": 415.95,
+        "grouping_ms": 897.12,
+        "visualization_ms": 12.39,
+        "total_ms": 1465.44
+      },
+      "wall_ms": 2756.3
+    },
+    {
+      "image": "012.jpg",
+      "status": "success",
+      "detections": 287,
+      "groups": 12,
+      "brands": [
+        "SARDINADE",
+        "AUBERCINES",
+        "TAPENADE",
+        "TOMATES"
+      ],
+      "processing_time_ms": 3820.7,
+      "timings_ms": {
+        "preprocess_ms": 357.15,
+        "detection_ms": 2262.36,
+        "grouping_ms": 1173.94,
+        "visualization_ms": 27.13,
+        "total_ms": 3820.7
+      },
+      "wall_ms": 5370.1
+    },
+    {
+      "image": "013.jpg",
+      "status": "success",
+      "detections": 131,
+      "groups": 42,
+      "brands": [
+        "SAVESO",
+        "LAGUNITAS",
+        "DESCHUTES",
+        "SHOCK",
+        "CITRADELIC",
+        "GUINNESS"
+      ],
+      "processing_time_ms": 4320.91,
+      "timings_ms": {
+        "preprocess_ms": 352.17,
+        "detection_ms": 1218.17,
+        "grouping_ms": 2730.39,
+        "visualization_ms": 20.07,
+        "total_ms": 4320.91
+      },
+      "wall_ms": 4989.9
+    },
+    {
+      "image": "014.jpg",
+      "status": "success",
+      "detections": 59,
+      "groups": 24,
+      "brands": [],
+      "processing_time_ms": 2344.03,
+      "timings_ms": {
+        "preprocess_ms": 338.8,
+        "detection_ms": 1017.69,
+        "grouping_ms": 970.66,
+        "visualization_ms": 16.79,
+        "total_ms": 2344.03
+      },
+      "wall_ms": 3958.9
+    },
+    {
+      "image": "015.jpg",
+      "status": "success",
+      "detections": 43,
+      "groups": 17,
+      "brands": [
+        "FRESH",
+        "GREENFIELDS"
+      ],
+      "processing_time_ms": 3825.71,
+      "timings_ms": {
+        "preprocess_ms": 607.32,
+        "detection_ms": 1806.9,
+        "grouping_ms": 1398.13,
+        "visualization_ms": 13.26,
+        "total_ms": 3825.71
+      },
+      "wall_ms": 5346.5
+    },
+    {
+      "image": "016.jpg",
+      "status": "success",
+      "detections": 186,
+      "groups": 25,
+      "brands": [
+        "AYAM"
+      ],
+      "processing_time_ms": 3543.85,
+      "timings_ms": {
+        "preprocess_ms": 370.37,
+        "detection_ms": 1259.34,
+        "grouping_ms": 1894.11,
+        "visualization_ms": 19.91,
+        "total_ms": 3543.85
+      },
+      "wall_ms": 4671.5
+    },
+    {
+      "image": "017.jpg",
+      "status": "success",
+      "detections": 44,
+      "groups": 12,
+      "brands": [
+        "COCOA"
+      ],
+      "processing_time_ms": 3722.41,
+      "timings_ms": {
+        "preprocess_ms": 207.71,
+        "detection_ms": 1288.54,
+        "grouping_ms": 2211.6,
+        "visualization_ms": 14.47,
+        "total_ms": 3722.41
+      },
+      "wall_ms": 4701.1
+    },
+    {
+      "image": "018.jpg",
+      "status": "success",
+      "detections": 47,
+      "groups": 8,
+      "brands": [
+        "SAINT"
+      ],
+      "processing_time_ms": 3293.35,
+      "timings_ms": {
+        "preprocess_ms": 155.75,
+        "detection_ms": 2442.48,
+        "grouping_ms": 676.8,
+        "visualization_ms": 18.22,
+        "total_ms": 3293.35
+      },
+      "wall_ms": 4769.1
+    },
+    {
+      "image": "019.jpg",
+      "status": "success",
+      "detections": 141,
+      "groups": 32,
+      "brands": [
+        "DURST"
+      ],
+      "processing_time_ms": 4683.34,
+      "timings_ms": {
+        "preprocess_ms": 431.4,
+        "detection_ms": 877.72,
+        "grouping_ms": 3360.08,
+        "visualization_ms": 14.02,
+        "total_ms": 4683.34
+      },
+      "wall_ms": 6140.4
+    },
+    {
+      "image": "020.jpg",
+      "status": "success",
+      "detections": 13,
+      "groups": 10,
+      "brands": [
+        "LOGURTE"
+      ],
+      "processing_time_ms": 2566.47,
+      "timings_ms": {
+        "preprocess_ms": 348.34,
+        "detection_ms": 1682.07,
+        "grouping_ms": 523.62,
+        "visualization_ms": 12.35,
+        "total_ms": 2566.47
+      },
+      "wall_ms": 4202.0
+    },
+    {
+      "image": "021.jpg",
+      "status": "success",
+      "detections": 29,
+      "groups": 6,
+      "brands": [],
+      "processing_time_ms": 3335.31,
+      "timings_ms": {
+        "preprocess_ms": 270.11,
+        "detection_ms": 1311.11,
+        "grouping_ms": 1736.97,
+        "visualization_ms": 17.01,
+        "total_ms": 3335.31
+      },
+      "wall_ms": 4799.6
+    },
+    {
+      "image": "022.jpg",
+      "status": "success",
+      "detections": 119,
+      "groups": 17,
+      "brands": [],
+      "processing_time_ms": 4575.42,
+      "timings_ms": {
+        "preprocess_ms": 267.95,
+        "detection_ms": 2480.71,
+        "grouping_ms": 1809.23,
+        "visualization_ms": 17.42,
+        "total_ms": 4575.42
+      },
+      "wall_ms": 5898.4
+    },
+    {
+      "image": "023.jpg",
+      "status": "success",
+      "detections": 51,
+      "groups": 15,
+      "brands": [],
+      "processing_time_ms": 3865.65,
+      "timings_ms": {
+        "preprocess_ms": 189.46,
+        "detection_ms": 3052.63,
+        "grouping_ms": 602.34,
+        "visualization_ms": 21.12,
+        "total_ms": 3865.65
+      },
+      "wall_ms": 4696.9
+    },
+    {
+      "image": "024.jpg",
+      "status": "success",
+      "detections": 58,
+      "groups": 11,
+      "brands": [],
+      "processing_time_ms": 2348.26,
+      "timings_ms": {
+        "preprocess_ms": 195.36,
+        "detection_ms": 906.4,
+        "grouping_ms": 1230.45,
+        "visualization_ms": 15.95,
+        "total_ms": 2348.26
+      },
+      "wall_ms": 3224.3
+    },
+    {
+      "image": "025.jpg",
+      "status": "success",
+      "detections": 167,
+      "groups": 13,
+      "brands": [],
+      "processing_time_ms": 3055.4,
+      "timings_ms": {
+        "preprocess_ms": 279.55,
+        "detection_ms": 1073.0,
+        "grouping_ms": 1684.61,
+        "visualization_ms": 18.14,
+        "total_ms": 3055.4
+      },
+      "wall_ms": 4514.7
+    },
+    {
+      "image": "026.jpg",
+      "status": "success",
+      "detections": 93,
+      "groups": 3,
+      "brands": [
+        "JARRITOS"
+      ],
+      "processing_time_ms": 1783.07,
+      "timings_ms": {
+        "preprocess_ms": 294.77,
+        "detection_ms": 474.58,
+        "grouping_ms": 997.42,
+        "visualization_ms": 16.19,
+        "total_ms": 1783.07
+      },
+      "wall_ms": 3321.5
+    },
+    {
+      "image": "027.jpg",
+      "status": "success",
+      "detections": 53,
+      "groups": 9,
+      "brands": [
+        "GOYA"
+      ],
+      "processing_time_ms": 2905.91,
+      "timings_ms": {
+        "preprocess_ms": 469.91,
+        "detection_ms": 803.46,
+        "grouping_ms": 1617.54,
+        "visualization_ms": 14.9,
+        "total_ms": 2905.91
+      },
+      "wall_ms": 4340.7
+    },
+    {
+      "image": "028.jpg",
+      "status": "success",
+      "detections": 219,
+      "groups": 5,
+      "brands": [
+        "KLASIK"
+      ],
+      "processing_time_ms": 4221.97,
+      "timings_ms": {
+        "preprocess_ms": 205.85,
+        "detection_ms": 3119.12,
+        "grouping_ms": 876.23,
+        "visualization_ms": 20.66,
+        "total_ms": 4221.97
+      },
+      "wall_ms": 5759.7
+    },
+    {
+      "image": "029.jpg",
+      "status": "success",
+      "detections": 35,
+      "groups": 16,
+      "brands": [
+        "SALEMON"
+      ],
+      "processing_time_ms": 2173.77,
+      "timings_ms": {
+        "preprocess_ms": 251.82,
+        "detection_ms": 1118.42,
+        "grouping_ms": 788.43,
+        "visualization_ms": 15.01,
+        "total_ms": 2173.77
+      },
+      "wall_ms": 2915.3
+    },
+    {
+      "image": "030.jpg",
+      "status": "success",
+      "detections": 60,
+      "groups": 22,
+      "brands": [],
+      "processing_time_ms": 3533.52,
+      "timings_ms": {
+        "preprocess_ms": 196.62,
+        "detection_ms": 1712.95,
+        "grouping_ms": 1609.27,
+        "visualization_ms": 14.57,
+        "total_ms": 3533.52
+      },
+      "wall_ms": 4562.3
+    },
+    {
+      "image": "031.jpg",
+      "status": "success",
+      "detections": 154,
+      "groups": 14,
+      "brands": [],
+      "processing_time_ms": 3906.4,
+      "timings_ms": {
+        "preprocess_ms": 477.22,
+        "detection_ms": 1511.34,
+        "grouping_ms": 1902.62,
+        "visualization_ms": 15.11,
+        "total_ms": 3906.4
+      },
+      "wall_ms": 5700.4
+    },
+    {
+      "image": "032.jpg",
+      "status": "success",
+      "detections": 153,
+      "groups": 17,
+      "brands": [],
+      "processing_time_ms": 4201.23,
+      "timings_ms": {
+        "preprocess_ms": 446.24,
+        "detection_ms": 1844.9,
+        "grouping_ms": 1894.03,
+        "visualization_ms": 15.95,
+        "total_ms": 4201.23
+      },
+      "wall_ms": 5200.8
+    },
+    {
+      "image": "033.jpg",
+      "status": "success",
+      "detections": 121,
+      "groups": 24,
+      "brands": [],
+      "processing_time_ms": 3835.12,
+      "timings_ms": {
+        "preprocess_ms": 163.73,
+        "detection_ms": 2218.07,
+        "grouping_ms": 1435.65,
+        "visualization_ms": 17.56,
+        "total_ms": 3835.12
+      },
+      "wall_ms": 5296.7
+    },
+    {
+      "image": "034.jpg",
+      "status": "success",
+      "detections": 34,
+      "groups": 10,
+      "brands": [],
+      "processing_time_ms": 1838.86,
+      "timings_ms": {
+        "preprocess_ms": 177.63,
+        "detection_ms": 1090.12,
+        "grouping_ms": 556.83,
+        "visualization_ms": 14.19,
+        "total_ms": 1838.86
+      },
+      "wall_ms": 3343.4
+    },
+    {
+      "image": "035.jpg",
+      "status": "success",
+      "detections": 195,
+      "groups": 37,
+      "brands": [
+        "ALMOND",
+        "LIFEWOY",
+        "COCONUTMIL",
+        "FLAXMILK",
+        "SIGGIS",
+        "DREAM",
+        "ALMDND",
+        "WALLABY"
+      ],
+      "processing_time_ms": 4791.26,
+      "timings_ms": {
+        "preprocess_ms": 245.64,
+        "detection_ms": 1184.96,
+        "grouping_ms": 3344.69,
+        "visualization_ms": 15.86,
+        "total_ms": 4791.26
+      },
+      "wall_ms": 6396.9
+    },
+    {
+      "image": "036.jpg",
+      "status": "success",
+      "detections": 92,
+      "groups": 19,
+      "brands": [],
+      "processing_time_ms": 1949.82,
+      "timings_ms": {
+        "preprocess_ms": 13.32,
+        "detection_ms": 1113.67,
+        "grouping_ms": 803.71,
+        "visualization_ms": 19.03,
+        "total_ms": 1949.82
+      },
+      "wall_ms": 2601.1
+    },
+    {
+      "image": "037.jpg",
+      "status": "success",
+      "detections": 88,
+      "groups": 20,
+      "brands": [],
+      "processing_time_ms": 2054.11,
+      "timings_ms": {
+        "preprocess_ms": 204.56,
+        "detection_ms": 873.16,
+        "grouping_ms": 961.44,
+        "visualization_ms": 14.83,
+        "total_ms": 2054.11
+      },
+      "wall_ms": 3652.9
+    },
+    {
+      "image": "038.jpg",
+      "status": "success",
+      "detections": 150,
+      "groups": 15,
+      "brands": [
+        "TRICANA",
+        "MINOR",
+        "CATARINA"
+      ],
+      "processing_time_ms": 4545.37,
+      "timings_ms": {
+        "preprocess_ms": 595.89,
+        "detection_ms": 1310.54,
+        "grouping_ms": 2619.66,
+        "visualization_ms": 19.17,
+        "total_ms": 4545.37
+      },
+      "wall_ms": 5488.9
+    },
+    {
+      "image": "039.jpg",
+      "status": "success",
+      "detections": 63,
+      "groups": 29,
+      "brands": [
+        "BLAGER"
+      ],
+      "processing_time_ms": 4102.85,
+      "timings_ms": {
+        "preprocess_ms": 434.5,
+        "detection_ms": 550.02,
+        "grouping_ms": 3077.65,
+        "visualization_ms": 40.56,
+        "total_ms": 4102.85
+      },
+      "wall_ms": 5294.5
+    },
+    {
+      "image": "040.jpg",
+      "status": "success",
+      "detections": 59,
+      "groups": 27,
+      "brands": [],
+      "processing_time_ms": 3179.95,
+      "timings_ms": {
+        "preprocess_ms": 338.57,
+        "detection_ms": 667.02,
+        "grouping_ms": 2154.57,
+        "visualization_ms": 19.66,
+        "total_ms": 3179.95
+      },
+      "wall_ms": 4996.2
+    },
+    {
+      "image": "041.jpg",
+      "status": "success",
+      "detections": 32,
+      "groups": 17,
+      "brands": [
+        "FUJIFILM"
+      ],
+      "processing_time_ms": 2926.78,
+      "timings_ms": {
+        "preprocess_ms": 627.99,
+        "detection_ms": 601.1,
+        "grouping_ms": 1684.61,
+        "visualization_ms": 12.97,
+        "total_ms": 2926.78
+      },
+      "wall_ms": 4683.9
+    },
+    {
+      "image": "042.jpg",
+      "status": "success",
+      "detections": 46,
+      "groups": 4,
+      "brands": [],
+      "processing_time_ms": 3658.26,
+      "timings_ms": {
+        "preprocess_ms": 218.31,
+        "detection_ms": 669.36,
+        "grouping_ms": 2756.0,
+        "visualization_ms": 14.49,
+        "total_ms": 3658.26
+      },
+      "wall_ms": 5202.6
+    },
+    {
+      "image": "043.jpg",
+      "status": "success",
+      "detections": 67,
+      "groups": 13,
+      "brands": [],
+      "processing_time_ms": 5597.69,
+      "timings_ms": {
+        "preprocess_ms": 212.53,
+        "detection_ms": 1579.45,
+        "grouping_ms": 3785.9,
+        "visualization_ms": 19.67,
+        "total_ms": 5597.69
+      },
+      "wall_ms": 6577.5
+    },
+    {
+      "image": "044.jpg",
+      "status": "success",
+      "detections": 100,
+      "groups": 5,
+      "brands": [
+        "EESTIST"
+      ],
+      "processing_time_ms": 1433.47,
+      "timings_ms": {
+        "preprocess_ms": 173.89,
+        "detection_ms": 657.01,
+        "grouping_ms": 588.6,
+        "visualization_ms": 13.88,
+        "total_ms": 1433.47
+      },
+      "wall_ms": 3040.8
+    },
+    {
+      "image": "045.jpg",
+      "status": "success",
+      "detections": 86,
+      "groups": 21,
+      "brands": [],
+      "processing_time_ms": 2467.87,
+      "timings_ms": {
+        "preprocess_ms": 115.61,
+        "detection_ms": 527.48,
+        "grouping_ms": 1810.04,
+        "visualization_ms": 14.64,
+        "total_ms": 2467.87
+      },
+      "wall_ms": 3432.2
+    }
+  ]
+}
