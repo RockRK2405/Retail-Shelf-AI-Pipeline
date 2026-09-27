@@ -234,3 +234,38 @@ def test_suppression_leaves_unnamed_groups_alone():
     ]
     _drop_truncated_labels(groups)
     assert groups[1].label == "group_002"
+
+
+# ------------------------------------------------ promotional-text handling
+@pytest.mark.parametrize(
+    "shelf_text",
+    ["Sale! 4.99", "SAVE 45", "Buy 2 For 9.95", "Special Offer", "GRATIS", "5% OFF MRP"],
+)
+def test_price_tag_text_never_becomes_a_brand(shelf_text):
+    """Shelf-edge price tags land inside product crops.
+
+    On a promotional shelf every crop reads the same word, so "SALE" would
+    corroborate itself across twenty facings and be promoted to a brand name --
+    observed on a US bacon aisle before these words were added to the stoplist.
+    """
+    assert normalise_text(shelf_text) == [] or all(
+        not is_brandlike(t) for t in normalise_text(shelf_text)
+    )
+
+
+def test_real_brands_survive_the_promotional_stoplist():
+    for text, expected in [
+        ("GOO.N", "goo.n"),
+        ("Merries", "merries"),
+        ("PANTENE Rambut Rontok", "pantene"),
+        ("Smithfield Thick Cut", "smithfield"),
+        ("Dove Hair Boost", "dove"),
+        ("KOTEX Soft & Smooth", "kotex"),
+    ]:
+        assert expected in normalise_text(text), f"{expected!r} lost from {text!r}"
+
+
+def test_a_shelf_where_every_crop_reads_sale_yields_no_brand():
+    """End-to-end of the rule: corroboration must not rescue a stopword."""
+    records = [OcrRecord(tokens=normalise_text("Sale! 5.99"), confidence=0.95) for _ in range(6)]
+    assert dominant_token(records, list(range(6)), min_support=2) is None

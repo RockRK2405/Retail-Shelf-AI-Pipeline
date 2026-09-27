@@ -27,14 +27,32 @@ from app.common.logging import get_logger
 
 logger = get_logger(__name__)
 
-# Words that appear on packaging everywhere and carry no brand signal.
+# Words that appear on packaging and shelf furniture everywhere and carry no
+# brand signal. Three kinds:
+#
+#  * generic packaging copy ("premium", "quality", "net wt")
+#  * units and pack descriptors ("kg", "ml", "pack", "size")
+#  * PROMOTIONAL AND PRICE-TAG TEXT ("sale", "offer", "gratis")
+#
+# The third group matters more than it looks. Shelf-edge price tags land inside
+# product crops, and on a promotional shelf *every* crop reads the same word.
+# Left in, "SALE" corroborates itself across twenty facings and gets promoted to
+# a brand name -- observed on a US bacon aisle where 21 packs were labelled
+# "SALE". These words are dropped before any matching or naming happens.
 _STOPWORDS = frozenset(
     {
-        "new", "pcs", "pack", "size", "free", "extra", "kg", "ml", "gm", "gr", "mg",
-        "japan", "quality", "made", "in", "of", "the", "and", "for", "with", "save",
-        "off", "rs", "mrp", "price", "our", "buy", "get", "big", "large", "small",
-        "medium", "xl", "xxl", "baby", "diapers", "diaper", "pants", "tape", "super",
-        "value", "best", "premium", "net", "wt", "no", "up", "to", "per", "each",
+        # packaging copy / units / pack descriptors
+        "new", "pcs", "pack", "packs", "size", "extra", "kg", "ml", "gm", "gr", "mg",
+        "ltr", "litre", "liter", "oz", "lb", "count", "ct", "japan", "quality",
+        "made", "in", "of", "the", "and", "for", "with", "rs", "our", "big",
+        "large", "small", "medium", "xl", "xxl", "baby", "diapers", "diaper",
+        "pants", "tape", "super", "value", "best", "premium", "net", "wt", "no",
+        "up", "to", "per", "each", "original", "natural", "classic", "regular",
+        # promotional / price-tag text
+        "sale", "sales", "save", "saver", "offer", "offers", "special", "deal",
+        "deals", "discount", "promo", "free", "gratis", "off", "mrp", "price",
+        "prices", "buy", "get", "any", "now", "only", "was", "bonus", "combo",
+        "limited", "low", "more", "less", "than", "than", "shop", "local",
     }
 )
 
