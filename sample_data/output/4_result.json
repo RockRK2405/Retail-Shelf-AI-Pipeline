@@ -1,13 +1,13 @@
 {
   "status": "success",
   "request_id": "4",
-  "processing_time_ms": 1793.6,
+  "processing_time_ms": 1739.87,
   "timings_ms": {
-    "preprocess_ms": 23.99,
-    "detection_ms": 410.14,
-    "grouping_ms": 1347.84,
-    "visualization_ms": 11.53,
-    "total_ms": 1793.6
+    "preprocess_ms": 23.4,
+    "detection_ms": 371.29,
+    "grouping_ms": 1333.37,
+    "visualization_ms": 11.71,
+    "total_ms": 1739.87
   },
   "image": {
     "width": 1125,

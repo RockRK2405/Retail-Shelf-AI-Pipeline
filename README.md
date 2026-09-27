@@ -531,6 +531,7 @@ or used.**
 | `W_EMBEDDING` / `W_COLOR` / `W_OCR` | `0.55` / `0.45` / `0.60` | Signal weights |
 | `OCR_ENABLED` | `true` | `false` is ~10× faster, loses brand names |
 | `OCR_SAMPLES_PER_GROUP` | `3` | Crops OCR'd per cluster |
+| `OCR_MERGE_MAX_CLUSTER_SHARE` | `0.75` | How far a shared brand token may reach when merging groups |
 | `DEVICE` | `cpu` | `cuda` or `0` for GPU |
 | `MAX_IMAGE_SIZE_MB` | `15` | Upload limit |
 | `MAX_IMAGE_DIM` | `1600` | Long side before inference |
@@ -556,7 +557,10 @@ Stated plainly, because they matter more than the numbers:
    probabilities.
 3. **Groups are *visually similar product groups*,** promoted to brand names
    only where OCR corroborates. Similar packaging across brands can merge; a
-   redesigned variant can split.
+   redesigned variant can split. On a **single-brand aisle** the brand can also
+   fragment by packaging colour — `OCR_MERGE_MAX_CLUSTER_SHARE` trades that
+   against the opposite risk of a flavour word (`ranch`, `italian`) fusing
+   different brands. See `docs/technical_report.md` §4.7.
 4. **OCR depends on image quality and script.** Latin packaging reads well;
    the Japanese and Cyrillic packaging in the sample set reads poorly, so brand
    naming is uneven. `VITA` rather than `BOURNVITA` is a word-segmentation

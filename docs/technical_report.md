@@ -289,7 +289,41 @@ On image 1 the three named groups are the three real brands on that shelf, and
 GOO.N is correctly collected across four different shelf rows and several pack
 sizes.
 
-### 4.7 Honest limitations
+### 4.7 What broke on unseen shelves
+
+The pipeline was tuned on five images and then run unchanged on eight more from
+five countries. Two real defects surfaced that the original set could not have
+exposed.
+
+**Price-tag text promoted to a brand.** A US bacon aisle returned a group of 21
+facings labelled `SALE`. The boxes were right; the name came from the yellow
+"Sale!" tags sitting inside the crops. The corroboration rule could not catch
+it, because that rule assumes a misreading is random -- here every crop read
+the same word *correctly*, so `SALE` cleared every bar: alphabetic, four
+letters, high confidence, unanimous. Fixed upstream of naming: promotional and
+price vocabulary now joins the stoplist, so those tokens are dropped before
+either matching or naming sees them. Shared "Sale!" text was also inflating
+similarity between unrelated packs.
+
+**A single-brand aisle defeats the merge guard.** A Hong Kong sanitary-pad bay
+returned Kotex as *four* groups, split by packaging colour. The text-merge step
+should have consolidated them, and the diagnostic showed exactly why it did
+not: `kotex` spanned 12 of the 20 text-bearing clusters, over the guard that
+refuses to merge on a token spanning more than half of them.
+
+That guard is not wrong. On the dressing aisles, `ranch`, `italian` and
+`balsamic` each span a dozen *different* brands, and merging on them would fuse
+the aisle into one group. The guard protects against exactly that. But its cost
+is the mirror case: on a bay stocked by one brand, the real brand legitimately
+appears everywhere and is refused.
+
+Rather than pick a side, the share became a setting
+(`OCR_MERGE_MAX_CLUSTER_SHARE`) and the value was chosen by sweeping all 13
+unique images. At 0.75 the Kotex bay consolidates (27 groups -> 17, with
+PLAYTEX also surfacing) and the other twelve images are unchanged in both group
+count and brand names. That is the default.
+
+### 4.8 Honest limitations
 
 - Grouping is **visual-similarity-first**. Two brands with similar packaging
   can merge; one brand with a redesigned variant can split.

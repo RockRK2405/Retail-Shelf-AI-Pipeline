@@ -217,7 +217,20 @@ class SimilarityGrouper(ProductGrouper):
                 x = parent[x]
             return x
 
-        limit = max(2, int(0.5 * len(tokens_by_cluster)))
+        # A token common to most clusters is a category word, not a brand.
+        # "ranch", "italian" and "balsamic" each span a dozen dressing brands;
+        # merging on them would fuse the whole aisle into one group.
+        #
+        # The cost of this guard is the opposite case: on a SINGLE-BRAND aisle
+        # the real brand legitimately spans most clusters and is blocked. On a
+        # Hong Kong sanitary-pad bay, "kotex" spanned 12 of 20 text-bearing
+        # clusters and was refused, leaving Kotex split across four groups by
+        # packaging colour. Raise OCR_MERGE_MAX_CLUSTER_SHARE towards 1.0 when
+        # you know the image is a single-brand bay.
+        limit = max(
+            2,
+            int(self.settings.ocr_merge_max_cluster_share * len(tokens_by_cluster)),
+        )
         for token, clusters in occurrences.items():
             if len(clusters) < 2 or len(clusters) > limit:
                 continue

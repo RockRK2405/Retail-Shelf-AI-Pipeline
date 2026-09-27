@@ -87,6 +87,13 @@ class Settings:
     ocr_max_crops: int = field(default_factory=lambda: _env_int("OCR_MAX_CROPS", 120))
     ocr_label_min_support: int = field(default_factory=lambda: _env_int("OCR_LABEL_MIN_SUPPORT", 2))
     ocr_samples_per_group: int = field(default_factory=lambda: _env_int("OCR_SAMPLES_PER_GROUP", 3))
+    # Largest share of text-bearing clusters a single token may span and still
+    # be allowed to merge them. Guards against a word common to the whole
+    # category (a flavour like "ranch" or "italian") fusing unrelated brands.
+    # Raise it towards 1.0 on single-brand aisles; see docs/technical_report.md.
+    ocr_merge_max_cluster_share: float = field(
+        default_factory=lambda: _env_float("OCR_MERGE_MAX_CLUSTER_SHARE", 0.75)
+    )
 
     # --- runtime -----------------------------------------------------------
     device: str = field(default_factory=lambda: _env_str("DEVICE", "cpu").lower())
