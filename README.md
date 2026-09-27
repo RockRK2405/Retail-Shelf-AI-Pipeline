@@ -778,6 +778,8 @@ Infilect_Assignment/
 │   ├── input/             18 real shelf photographs
 │   └── output/            annotated visualisations + JSON results
 ├── docs/
+│   ├── Research_Paper_Retail_Shelf_AI.docx   formal paper (Word)
+│   ├── figures/             paper figures (regenerable)
 │   ├── research_document.md  abstract · gaps · papers & patents · datasets ·
 │   │                         methodology · algorithms · flowcharts · results
 │   ├── architecture.md    services, data flow, module layout, failure modes
@@ -796,6 +798,11 @@ Infilect_Assignment/
 
 ## Further reading
 
+- **[`docs/Research_Paper_Retail_Shelf_AI.docx`](docs/Research_Paper_Retail_Shelf_AI.docx)**
+  — the formal research paper (Word): abstract, prior-art analysis of patents
+  and literature, system architecture, methodology, experimental evaluation
+  with figures, and industrial applicability. Figures are regenerable with
+  `python scripts/make_paper_figures.py`.
 - **[`docs/research_document.md`](docs/research_document.md)** — the research
   write-up: abstract, research gaps, related papers and patents, datasets,
   methodology, algorithms, flowcharts, the full 18-image results with
