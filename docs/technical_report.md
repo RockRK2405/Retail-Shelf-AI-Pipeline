@@ -305,6 +305,16 @@ price vocabulary now joins the stoplist, so those tokens are dropped before
 either matching or naming sees them. Shared "Sale!" text was also inflating
 similarity between unrelated packs.
 
+**Shelf tags survive concatenation.** A US whiskey aisle returned a group
+labelled `PRICECUT`, from the green "Price Cut" tags. The stoplist already held
+`price` and `cut` separately, but OCR emits tag phrases as a single token when
+the words are set tight or stacked on two lines. Enumerating every
+concatenation is hopeless, so a token is now *segmented* instead: if it splits
+end to end into stopwords (`temporary` + `price` + `cut`), it is dropped. The
+segmenter is bounded to three parts and was checked against thirteen real
+brands -- `bournville`, `johnsonville`, `smithfield`, `fitvine` -- to confirm it
+never decomposes a genuine name.
+
 **A single-brand aisle defeats the merge guard.** A Hong Kong sanitary-pad bay
 returned Kotex as *four* groups, split by packaging colour. The text-merge step
 should have consolidated them, and the diagnostic showed exactly why it did
@@ -534,15 +544,32 @@ all three services.
    Japanese and Cyrillic packaging in the sample set reads poorly, so brand
    naming is uneven. `VITA` rather than `BOURNVITA` is a word-segmentation
    artefact.
-5. **No quantitative accuracy numbers.** The sample images have no ground-truth
+5. **Brand names still carry OCR noise.** Across eighteen shelves the
+   remaining bad labels are all misreadings rather than logic errors: `HIVEA`
+   for NIVEA, `JENNESSEE` for Tennessee, `DETTO` for Dettol, `VITA` for
+   Bournvita. The corroboration rule cannot catch these because the misreading
+   is *systematic* -- the same glyph confusion or the same crop truncation
+   happens on every facing, so two independent reads agree on the same wrong
+   answer. Fuzzy matching against a brand lexicon would fix most of them.
+6. **Category and aisle headers can be mistaken for brands.** A "Whiskey"
+   shelf header sits inside the crops beneath it. Unlike promotional words,
+   category nouns are an open-ended set, so no stoplist closes this properly;
+   a brand lexicon or a check that the text sits on the pack rather than the
+   shelf edge is the real fix.
+7. **Visually identical packaging across brands still merges.** On the whiskey
+   aisle, twelve bottles from five different bourbon makers landed in one
+   group: brown glass, dark liquid, similar label geometry. This is the
+   fundamental ceiling of appearance-based grouping and is what a
+   metric-learning embedding trained on retail crops would address.
+8. **No quantitative accuracy numbers.** The sample images have no ground-truth
    boxes or group labels, so every figure here is a count or a latency, never a
    precision/recall claim. Reporting mAP without annotations would be
    fabrication.
-6. **Single-host demo.** Docker Compose is not a cluster (§7).
-7. **Thresholds are global,** tuned on five images. A different retail category
+9. **Single-host demo.** Docker Compose is not a cluster (§7).
+10. **Thresholds are global,** tuned on five images. A different retail category
    may need different values; they are all environment variables for that
    reason.
-8. **Grouping is per-image.** Group ids are not stable across requests; the
+11. **Grouping is per-image.** Group ids are not stable across requests; the
    same brand is `group_001` in one image and `group_003` in another. A
    persistent catalogue with stable brand ids would be the production design.
 

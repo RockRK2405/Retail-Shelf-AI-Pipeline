@@ -269,3 +269,31 @@ def test_a_shelf_where_every_crop_reads_sale_yields_no_brand():
     """End-to-end of the rule: corroboration must not rescue a stopword."""
     records = [OcrRecord(tokens=normalise_text("Sale! 5.99"), confidence=0.95) for _ in range(6)]
     assert dominant_token(records, list(range(6)), min_support=2) is None
+
+
+# ------------------------------------------- concatenated shelf-tag text
+@pytest.mark.parametrize(
+    "compound",
+    ["pricecut", "lowprice", "temporarypricecut", "specialoffer",
+     "freegift", "buyone", "saveprice", "buyoneget"],
+)
+def test_concatenated_shelf_tag_text_is_not_a_brand(compound):
+    """OCR runs tag phrases together when they are set tight or stacked.
+
+    A US whiskey aisle produced a group labelled "PRICECUT" from the green
+    "Price Cut" tags. Listing every concatenation is hopeless, so the token is
+    segmented instead and rejected when it is stopwords end to end.
+    """
+    assert not is_brandlike(compound)
+    assert normalise_text(compound) == []
+
+
+@pytest.mark.parametrize(
+    "brand",
+    ["kotex", "pantene", "fitvine", "apothic", "tempo", "vinda", "zenses",
+     "ponds", "lakme", "bournville", "smithfield", "johnsonville", "playtex"],
+)
+def test_segmentation_does_not_swallow_real_brands(brand):
+    """The segmenter must not decompose a genuine brand into stopwords."""
+    assert is_brandlike(brand)
+    assert normalise_text(brand) == [brand]

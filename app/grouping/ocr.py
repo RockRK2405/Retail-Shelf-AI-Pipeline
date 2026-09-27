@@ -52,7 +52,8 @@ _STOPWORDS = frozenset(
         "sale", "sales", "save", "saver", "offer", "offers", "special", "deal",
         "deals", "discount", "promo", "free", "gratis", "off", "mrp", "price",
         "prices", "buy", "get", "any", "now", "only", "was", "bonus", "combo",
-        "limited", "low", "more", "less", "than", "than", "shop", "local",
+        "limited", "low", "more", "less", "than", "shop", "local", "cut", "temporary",
+        "member", "purchase", "every", "upon", "stamp", "reg", "gift", "one", "two",
     }
 )
 
@@ -88,6 +89,7 @@ def normalise_text(raw: str) -> list[str]:
         for t in tokens
         if len(t) >= 3
         and t not in _STOPWORDS
+        and not _is_stopword_compound(t)
         and not t.replace(".", "").replace("&", "").isdigit()
     ]
 
@@ -275,6 +277,35 @@ def text_similarity(a: list[str], b: list[str]) -> float:
     return len(intersection) / float(min(len(set_a), len(set_b)))
 
 
+def _is_stopword_compound(token: str) -> bool:
+    """Is this token two stopwords run together?
+
+    OCR frequently emits shelf-tag phrases as a single token because the words
+    are set tight or on separate lines: "Price Cut" comes back as ``pricecut``,
+    "Low Price" as ``lowprice``. Listing every concatenation is hopeless, so
+    split the token instead and reject it when both halves are stopwords.
+    """
+    if len(token) < 6:
+        return False
+    return _segments_into_stopwords(token, depth=0)
+
+
+def _segments_into_stopwords(token: str, depth: int) -> bool:
+    """Can ``token`` be split end-to-end into stopwords (at least two)?
+
+    Recursive so multi-word tags survive concatenation:
+    ``temporarypricecut`` -> temporary + price + cut.
+    """
+    if depth > 0 and token in _STOPWORDS:
+        return True
+    if depth >= 3:  # bound the search; real tags are two or three words
+        return False
+    for cut in range(3, len(token) - 2):
+        if token[:cut] in _STOPWORDS and _segments_into_stopwords(token[cut:], depth + 1):
+            return True
+    return False
+
+
 def is_brandlike(token: str) -> bool:
     """Is this token plausibly a brand name rather than a pack code?
 
@@ -285,7 +316,9 @@ def is_brandlike(token: str) -> bool:
     least four letters long.
     """
     letters = token.replace(".", "").replace("&", "")
-    return letters.isalpha() and len(letters) >= 4
+    if not letters.isalpha() or len(letters) < 4:
+        return False
+    return not _is_stopword_compound(letters)
 
 
 def dominant_token(records: list[OcrRecord], indices: list[int], min_support: int) -> str | None:
