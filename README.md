@@ -507,19 +507,65 @@ and run `make demo`. The script discovers them automatically.
 
 ---
 
+## 10B. Evaluating a dataset from Google Drive
+
+`scripts/evaluate_drive_dataset.py` streams a link-shared Drive folder and runs
+each image through the pipeline **one at a time** — download, evaluate, write,
+delete, next. Peak disk stays at one image no matter how large the dataset.
+
+The run is **resumable**: a JSONL manifest is appended after every image, so an
+interrupted run continues where it stopped. A corrupt or unreadable image is
+recorded as a failure and the run carries on.
+
+### Three backends
+
+| Backend | Needs | Use when |
+| --- | --- | --- |
+| `api` | a free Google API key | `drive.google.com` is blocked but `googleapis.com` is reachable |
+| `gdown` | `pip install gdown` | normal machine, no key wanted |
+| `local` | nothing | the folder is already on disk (dry run) |
+
+```bash
+# Link-shared Drive folder, via the Drive API
+python scripts/evaluate_drive_dataset.py \
+  --source "https://drive.google.com/drive/folders/<FOLDER_ID>?usp=sharing" \
+  --backend api --api-key "$GOOGLE_API_KEY"
+
+# Same folder on a laptop, no API key
+pip install gdown
+python scripts/evaluate_drive_dataset.py --source "<folder link>" --backend gdown
+
+# Drive the running server instead of importing the pipeline
+python scripts/evaluate_drive_dataset.py --source "<link>" --backend api \
+  --api-key KEY --predict-url http://localhost:8000
+
+# Dry run against a local folder
+python scripts/evaluate_drive_dataset.py --source sample_data/input --backend local
+```
+
+Useful flags: `--limit N` (stop after N), `--restart` (ignore the manifest),
+`--keep-images` (retain downloads), `--confidence` / `--threshold`.
+
+Output per run: `<stem>_result.json` and `<stem>_visualization.jpg` per image,
+plus `manifest.jsonl` and `summary.json`.
+
+**Getting an API key** (only for `--backend api`): Google Cloud Console →
+enable the Drive API → Credentials → Create API key. The folder itself just
+needs to be shared *anyone with the link*; no OAuth, no account access.
+
 ## 11. Tests
 
 ```bash
-make test        # 159 tests, ~2 s, no models needed (blocks are stubbed)
+make test        # 174 tests, ~1 s, no models needed (blocks are stubbed)
 make test-all    # + 5 integration tests that load the real models
 ```
 
 ```
 $ make test
-159 passed, 5 skipped in 2.10s
+174 passed, 5 skipped in 0.96s
 
 $ make test-all
-164 passed in 8s
+179 passed in 8s
 ```
 
 Covered: health and readiness · the full `/predict` contract and its
@@ -723,6 +769,7 @@ Infilect_Assignment/
 ├── tests/                 118 tests (113 fast + 5 integration)
 ├── scripts/
 │   ├── evaluate_sku110k.py  zero-shot mAP/precision/recall vs SKU-110K
+│   ├── evaluate_drive_dataset.py  stream a Drive folder, one image at a time
 │   ├── download_models.py fetch weights from GitHub release assets
 │   ├── run_demo.py        batch demo, in-process or via the API
 │   ├── services.sh        start/stop/status for local services
