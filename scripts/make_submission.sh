@@ -14,7 +14,14 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 NAME="$(basename "${ROOT}")"
 STAMP="$(date +%Y%m%d)"
-ARCHIVE="${ROOT}/../${NAME}_${STAMP}.zip"
+
+# --lite drops the evaluation-run outputs so the archive fits an email
+# attachment limit. The code, docs, sample images and the 18 reference
+# visualisations are all still included.
+LITE=0
+[[ "${1:-}" == "--lite" ]] && LITE=1
+SUFFIX=""; [[ "${LITE}" -eq 1 ]] && SUFFIX="_lite"
+ARCHIVE="${ROOT}/../${NAME}_${STAMP}${SUFFIX}.zip"
 
 cd "${ROOT}"
 
@@ -54,6 +61,10 @@ zip -r -q "${ARCHIVE}" "${NAME}" \
   -x "${NAME}/models/*.pt" \
   -x "${NAME}/models/*.onnx" \
   -x "${NAME}/outputs/*.jpg" \
+  -x "${NAME}/results/drive_eval/images/*" \
+  $( [[ "${LITE}" -eq 1 ]] && echo -x "${NAME}/results/drive_eval/*" ) \
+  $( [[ "${LITE}" -eq 1 ]] && echo -x "${NAME}/results/*_visualization.jpg" ) \
+  $( [[ "${LITE}" -eq 0 ]] && echo -x "${NAME}/results/preview/*" ) \
   -x "${NAME}/.env" \
   -x "${NAME}/*.zip" \
   -x "${NAME}/*.log" \
@@ -93,7 +104,7 @@ for required in README.md SUBMISSION_CHECKLIST.md requirements.txt Dockerfile \
 done
 
 echo
-echo "  annotated sample images: $(grep -c 'sample_data/output/.*_visualization\.jpg' "${ARCHIVE_LIST}" || true)"
+echo "  reference visualisations: $(grep -c '^results/.*_visualization\.jpg' "${ARCHIVE_LIST}" || true)"
 echo "  total files:             $(wc -l < "${ARCHIVE_LIST}" | tr -d ' ')"
 
 echo
