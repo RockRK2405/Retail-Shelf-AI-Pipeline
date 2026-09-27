@@ -6,8 +6,8 @@ Two modes:
 * default -- import the pipeline directly (no server needed)
 * ``--api URL`` -- drive a running gateway over HTTP, exercising the real API
 
-Outputs land in ``sample_data/output``: one annotated JPEG and one JSON file
-per input, plus ``summary.json`` with the timing table.
+Outputs land in ``results/``: one annotated JPEG and one JSON file per input,
+plus ``summary.json`` with the timing table.
 """
 from __future__ import annotations
 
@@ -160,7 +160,7 @@ def _print_row(row: dict[str, Any], grouping: Any) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=ROOT / "sample_data" / "input")
-    parser.add_argument("--output", type=Path, default=ROOT / "sample_data" / "output")
+    parser.add_argument("--output", type=Path, default=ROOT / "results")
     parser.add_argument("--api", type=str, default=None, help="Gateway base URL, e.g. http://localhost:8000")
     parser.add_argument("--confidence", type=float, default=None)
     parser.add_argument("--threshold", type=float, default=None)

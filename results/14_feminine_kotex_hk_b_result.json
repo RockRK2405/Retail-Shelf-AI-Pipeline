@@ -1,0 +1,1371 @@
+{
+  "status": "success",
+  "request_id": "14_feminine_kotex_hk_b",
+  "processing_time_ms": 2129.88,
+  "timings_ms": {
+    "preprocess_ms": 47.79,
+    "detection_ms": 548.5,
+    "grouping_ms": 1520.98,
+    "visualization_ms": 12.51,
+    "total_ms": 2129.88
+  },
+  "image": {
+    "width": 1080,
+    "height": 1920,
+    "processed_width": 900,
+    "processed_height": 1600
+  },
+  "parameters": {
+    "confidence_threshold": 0.05,
+    "group_threshold": 0.72
+  },
+  "summary": {
+    "detection_count": 85,
+    "group_count": 14,
+    "largest_group_size": 55,
+    "ocr_used": true,
+    "embedding_used": true
+  },
+  "detections": [
+    {
+      "detection_id": "det_001",
+      "bbox": {
+        "x1": 3,
+        "y1": 58,
+        "x2": 98,
+        "y2": 116
+      },
+      "confidence": 0.1158,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_002",
+      "bbox": {
+        "x1": 95,
+        "y1": 0,
+        "x2": 211,
+        "y2": 245
+      },
+      "confidence": 0.0705,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_003",
+      "bbox": {
+        "x1": 187,
+        "y1": 0,
+        "x2": 519,
+        "y2": 257
+      },
+      "confidence": 0.0611,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_004",
+      "bbox": {
+        "x1": 501,
+        "y1": 0,
+        "x2": 865,
+        "y2": 274
+      },
+      "confidence": 0.0863,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_005",
+      "bbox": {
+        "x1": 2,
+        "y1": 145,
+        "x2": 102,
+        "y2": 238
+      },
+      "confidence": 0.0763,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_006",
+      "bbox": {
+        "x1": 860,
+        "y1": 166,
+        "x2": 900,
+        "y2": 278
+      },
+      "confidence": 0.066,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_007",
+      "bbox": {
+        "x1": 0,
+        "y1": 330,
+        "x2": 34,
+        "y2": 427
+      },
+      "confidence": 0.0907,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_008",
+      "bbox": {
+        "x1": 34,
+        "y1": 317,
+        "x2": 133,
+        "y2": 427
+      },
+      "confidence": 0.1116,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_009",
+      "bbox": {
+        "x1": 136,
+        "y1": 318,
+        "x2": 223,
+        "y2": 428
+      },
+      "confidence": 0.1456,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_010",
+      "bbox": {
+        "x1": 220,
+        "y1": 287,
+        "x2": 325,
+        "y2": 434
+      },
+      "confidence": 0.0577,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_011",
+      "bbox": {
+        "x1": 327,
+        "y1": 333,
+        "x2": 425,
+        "y2": 436
+      },
+      "confidence": 0.1132,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_012",
+      "bbox": {
+        "x1": 427,
+        "y1": 320,
+        "x2": 510,
+        "y2": 439
+      },
+      "confidence": 0.1263,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_013",
+      "bbox": {
+        "x1": 511,
+        "y1": 338,
+        "x2": 582,
+        "y2": 445
+      },
+      "confidence": 0.1478,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_014",
+      "bbox": {
+        "x1": 583,
+        "y1": 334,
+        "x2": 655,
+        "y2": 445
+      },
+      "confidence": 0.1164,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_015",
+      "bbox": {
+        "x1": 658,
+        "y1": 339,
+        "x2": 749,
+        "y2": 451
+      },
+      "confidence": 0.1536,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_016",
+      "bbox": {
+        "x1": 751,
+        "y1": 351,
+        "x2": 835,
+        "y2": 450
+      },
+      "confidence": 0.1386,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_017",
+      "bbox": {
+        "x1": 836,
+        "y1": 353,
+        "x2": 900,
+        "y2": 454
+      },
+      "confidence": 0.0675,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_018",
+      "bbox": {
+        "x1": 39,
+        "y1": 480,
+        "x2": 129,
+        "y2": 555
+      },
+      "confidence": 0.0951,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_019",
+      "bbox": {
+        "x1": 131,
+        "y1": 476,
+        "x2": 225,
+        "y2": 541
+      },
+      "confidence": 0.0598,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_020",
+      "bbox": {
+        "x1": 228,
+        "y1": 493,
+        "x2": 315,
+        "y2": 581
+      },
+      "confidence": 0.0983,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_021",
+      "bbox": {
+        "x1": 318,
+        "y1": 484,
+        "x2": 410,
+        "y2": 549
+      },
+      "confidence": 0.1952,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_022",
+      "bbox": {
+        "x1": 412,
+        "y1": 506,
+        "x2": 494,
+        "y2": 579
+      },
+      "confidence": 0.0827,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_023",
+      "bbox": {
+        "x1": 490,
+        "y1": 519,
+        "x2": 573,
+        "y2": 589
+      },
+      "confidence": 0.2561,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_024",
+      "bbox": {
+        "x1": 574,
+        "y1": 514,
+        "x2": 653,
+        "y2": 583
+      },
+      "confidence": 0.15,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_025",
+      "bbox": {
+        "x1": 651,
+        "y1": 482,
+        "x2": 744,
+        "y2": 591
+      },
+      "confidence": 0.1374,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_026",
+      "bbox": {
+        "x1": 744,
+        "y1": 508,
+        "x2": 823,
+        "y2": 590
+      },
+      "confidence": 0.1347,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_027",
+      "bbox": {
+        "x1": 45,
+        "y1": 554,
+        "x2": 131,
+        "y2": 578
+      },
+      "confidence": 0.0558,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_028",
+      "bbox": {
+        "x1": 316,
+        "y1": 548,
+        "x2": 408,
+        "y2": 586
+      },
+      "confidence": 0.1178,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_029",
+      "bbox": {
+        "x1": 821,
+        "y1": 528,
+        "x2": 899,
+        "y2": 594
+      },
+      "confidence": 0.1235,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_030",
+      "bbox": {
+        "x1": 1,
+        "y1": 651,
+        "x2": 49,
+        "y2": 757
+      },
+      "confidence": 0.1212,
+      "class_name": "product",
+      "group_id": "group_011",
+      "label": "group_011"
+    },
+    {
+      "detection_id": "det_031",
+      "bbox": {
+        "x1": 55,
+        "y1": 655,
+        "x2": 125,
+        "y2": 719
+      },
+      "confidence": 0.2891,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_032",
+      "bbox": {
+        "x1": 126,
+        "y1": 651,
+        "x2": 198,
+        "y2": 709
+      },
+      "confidence": 0.2892,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_033",
+      "bbox": {
+        "x1": 202,
+        "y1": 652,
+        "x2": 281,
+        "y2": 711
+      },
+      "confidence": 0.1891,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_034",
+      "bbox": {
+        "x1": 284,
+        "y1": 660,
+        "x2": 356,
+        "y2": 723
+      },
+      "confidence": 0.2104,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_035",
+      "bbox": {
+        "x1": 358,
+        "y1": 665,
+        "x2": 424,
+        "y2": 737
+      },
+      "confidence": 0.2278,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_036",
+      "bbox": {
+        "x1": 426,
+        "y1": 671,
+        "x2": 489,
+        "y2": 740
+      },
+      "confidence": 0.1372,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_037",
+      "bbox": {
+        "x1": 491,
+        "y1": 665,
+        "x2": 574,
+        "y2": 792
+      },
+      "confidence": 0.1578,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_038",
+      "bbox": {
+        "x1": 575,
+        "y1": 664,
+        "x2": 664,
+        "y2": 792
+      },
+      "confidence": 0.1938,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_039",
+      "bbox": {
+        "x1": 664,
+        "y1": 655,
+        "x2": 753,
+        "y2": 725
+      },
+      "confidence": 0.0768,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_040",
+      "bbox": {
+        "x1": 753,
+        "y1": 656,
+        "x2": 847,
+        "y2": 727
+      },
+      "confidence": 0.086,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_041",
+      "bbox": {
+        "x1": 56,
+        "y1": 721,
+        "x2": 126,
+        "y2": 778
+      },
+      "confidence": 0.0513,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_042",
+      "bbox": {
+        "x1": 129,
+        "y1": 712,
+        "x2": 203,
+        "y2": 788
+      },
+      "confidence": 0.1073,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_043",
+      "bbox": {
+        "x1": 204,
+        "y1": 712,
+        "x2": 277,
+        "y2": 790
+      },
+      "confidence": 0.1192,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_044",
+      "bbox": {
+        "x1": 278,
+        "y1": 723,
+        "x2": 348,
+        "y2": 790
+      },
+      "confidence": 0.2233,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_045",
+      "bbox": {
+        "x1": 349,
+        "y1": 732,
+        "x2": 415,
+        "y2": 789
+      },
+      "confidence": 0.0787,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_046",
+      "bbox": {
+        "x1": 667,
+        "y1": 724,
+        "x2": 757,
+        "y2": 796
+      },
+      "confidence": 0.1138,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_047",
+      "bbox": {
+        "x1": 1,
+        "y1": 793,
+        "x2": 51,
+        "y2": 849
+      },
+      "confidence": 0.0769,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_048",
+      "bbox": {
+        "x1": 57,
+        "y1": 828,
+        "x2": 140,
+        "y2": 901
+      },
+      "confidence": 0.0988,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_049",
+      "bbox": {
+        "x1": 236,
+        "y1": 826,
+        "x2": 329,
+        "y2": 886
+      },
+      "confidence": 0.1463,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_050",
+      "bbox": {
+        "x1": 332,
+        "y1": 822,
+        "x2": 419,
+        "y2": 890
+      },
+      "confidence": 0.0603,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_051",
+      "bbox": {
+        "x1": 510,
+        "y1": 828,
+        "x2": 595,
+        "y2": 909
+      },
+      "confidence": 0.1138,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_052",
+      "bbox": {
+        "x1": 586,
+        "y1": 824,
+        "x2": 684,
+        "y2": 892
+      },
+      "confidence": 0.0561,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_053",
+      "bbox": {
+        "x1": 5,
+        "y1": 847,
+        "x2": 56,
+        "y2": 896
+      },
+      "confidence": 0.0683,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_054",
+      "bbox": {
+        "x1": 140,
+        "y1": 822,
+        "x2": 234,
+        "y2": 951
+      },
+      "confidence": 0.1454,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_055",
+      "bbox": {
+        "x1": 237,
+        "y1": 886,
+        "x2": 331,
+        "y2": 954
+      },
+      "confidence": 0.0758,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_056",
+      "bbox": {
+        "x1": 422,
+        "y1": 819,
+        "x2": 511,
+        "y2": 951
+      },
+      "confidence": 0.1511,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_057",
+      "bbox": {
+        "x1": 58,
+        "y1": 900,
+        "x2": 139,
+        "y2": 954
+      },
+      "confidence": 0.0871,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_058",
+      "bbox": {
+        "x1": 334,
+        "y1": 889,
+        "x2": 424,
+        "y2": 952
+      },
+      "confidence": 0.0964,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_059",
+      "bbox": {
+        "x1": 600,
+        "y1": 889,
+        "x2": 681,
+        "y2": 955
+      },
+      "confidence": 0.0677,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_060",
+      "bbox": {
+        "x1": 514,
+        "y1": 958,
+        "x2": 604,
+        "y2": 986
+      },
+      "confidence": 0.0536,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_061",
+      "bbox": {
+        "x1": 8,
+        "y1": 1018,
+        "x2": 61,
+        "y2": 1063
+      },
+      "confidence": 0.0989,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_062",
+      "bbox": {
+        "x1": 63,
+        "y1": 995,
+        "x2": 147,
+        "y2": 1118
+      },
+      "confidence": 0.142,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_063",
+      "bbox": {
+        "x1": 149,
+        "y1": 993,
+        "x2": 233,
+        "y2": 1062
+      },
+      "confidence": 0.058,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_064",
+      "bbox": {
+        "x1": 238,
+        "y1": 993,
+        "x2": 323,
+        "y2": 1116
+      },
+      "confidence": 0.2013,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_065",
+      "bbox": {
+        "x1": 328,
+        "y1": 990,
+        "x2": 415,
+        "y2": 1114
+      },
+      "confidence": 0.213,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_066",
+      "bbox": {
+        "x1": 416,
+        "y1": 990,
+        "x2": 501,
+        "y2": 1113
+      },
+      "confidence": 0.1549,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_067",
+      "bbox": {
+        "x1": 505,
+        "y1": 992,
+        "x2": 587,
+        "y2": 1112
+      },
+      "confidence": 0.1379,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_068",
+      "bbox": {
+        "x1": 584,
+        "y1": 1000,
+        "x2": 668,
+        "y2": 1111
+      },
+      "confidence": 0.0851,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_069",
+      "bbox": {
+        "x1": 665,
+        "y1": 989,
+        "x2": 733,
+        "y2": 1112
+      },
+      "confidence": 0.0907,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_070",
+      "bbox": {
+        "x1": 732,
+        "y1": 991,
+        "x2": 783,
+        "y2": 1111
+      },
+      "confidence": 0.0939,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_071",
+      "bbox": {
+        "x1": 1,
+        "y1": 1067,
+        "x2": 61,
+        "y2": 1121
+      },
+      "confidence": 0.1088,
+      "class_name": "product",
+      "group_id": "group_012",
+      "label": "group_012"
+    },
+    {
+      "detection_id": "det_072",
+      "bbox": {
+        "x1": 6,
+        "y1": 1120,
+        "x2": 55,
+        "y2": 1153
+      },
+      "confidence": 0.0979,
+      "class_name": "product",
+      "group_id": "group_013",
+      "label": "group_013"
+    },
+    {
+      "detection_id": "det_073",
+      "bbox": {
+        "x1": 149,
+        "y1": 1067,
+        "x2": 229,
+        "y2": 1117
+      },
+      "confidence": 0.0858,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "group_002"
+    },
+    {
+      "detection_id": "det_074",
+      "bbox": {
+        "x1": 61,
+        "y1": 1105,
+        "x2": 900,
+        "y2": 1304
+      },
+      "confidence": 0.0753,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "KOTEX"
+    },
+    {
+      "detection_id": "det_075",
+      "bbox": {
+        "x1": 0,
+        "y1": 1189,
+        "x2": 60,
+        "y2": 1520
+      },
+      "confidence": 0.0794,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_076",
+      "bbox": {
+        "x1": 391,
+        "y1": 1312,
+        "x2": 472,
+        "y2": 1467
+      },
+      "confidence": 0.1145,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "PLAYTEX"
+    },
+    {
+      "detection_id": "det_077",
+      "bbox": {
+        "x1": 461,
+        "y1": 1310,
+        "x2": 537,
+        "y2": 1372
+      },
+      "confidence": 0.0538,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_078",
+      "bbox": {
+        "x1": 682,
+        "y1": 1300,
+        "x2": 783,
+        "y2": 1449
+      },
+      "confidence": 0.1364,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_079",
+      "bbox": {
+        "x1": 781,
+        "y1": 1297,
+        "x2": 872,
+        "y2": 1453
+      },
+      "confidence": 0.1321,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    },
+    {
+      "detection_id": "det_080",
+      "bbox": {
+        "x1": 871,
+        "y1": 1299,
+        "x2": 900,
+        "y2": 1440
+      },
+      "confidence": 0.0843,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_081",
+      "bbox": {
+        "x1": 64,
+        "y1": 1351,
+        "x2": 152,
+        "y2": 1483
+      },
+      "confidence": 0.1294,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "PLAYTEX"
+    },
+    {
+      "detection_id": "det_082",
+      "bbox": {
+        "x1": 149,
+        "y1": 1330,
+        "x2": 233,
+        "y2": 1478
+      },
+      "confidence": 0.165,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "PLAYTEX"
+    },
+    {
+      "detection_id": "det_083",
+      "bbox": {
+        "x1": 231,
+        "y1": 1346,
+        "x2": 312,
+        "y2": 1475
+      },
+      "confidence": 0.1569,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "PLAYTEX"
+    },
+    {
+      "detection_id": "det_084",
+      "bbox": {
+        "x1": 315,
+        "y1": 1318,
+        "x2": 396,
+        "y2": 1471
+      },
+      "confidence": 0.1563,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "PLAYTEX"
+    },
+    {
+      "detection_id": "det_085",
+      "bbox": {
+        "x1": 51,
+        "y1": 1521,
+        "x2": 81,
+        "y2": 1565
+      },
+      "confidence": 0.0709,
+      "class_name": "product",
+      "group_id": "group_014",
+      "label": "group_014"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "group_001",
+      "label": "KOTEX",
+      "label_source": "ocr",
+      "label_confidence": 0.897,
+      "member_count": 55,
+      "detection_ids": [
+        "det_001",
+        "det_003",
+        "det_004",
+        "det_005",
+        "det_008",
+        "det_009",
+        "det_010",
+        "det_011",
+        "det_012",
+        "det_013",
+        "det_014",
+        "det_015",
+        "det_016",
+        "det_017",
+        "det_018",
+        "det_019",
+        "det_020",
+        "det_022",
+        "det_024",
+        "det_025",
+        "det_026",
+        "det_027",
+        "det_031",
+        "det_032",
+        "det_033",
+        "det_034",
+        "det_035",
+        "det_036",
+        "det_037",
+        "det_038",
+        "det_039",
+        "det_040",
+        "det_041",
+        "det_042",
+        "det_043",
+        "det_044",
+        "det_045",
+        "det_046",
+        "det_048",
+        "det_049",
+        "det_050",
+        "det_051",
+        "det_052",
+        "det_054",
+        "det_055",
+        "det_056",
+        "det_057",
+        "det_058",
+        "det_059",
+        "det_066",
+        "det_067",
+        "det_068",
+        "det_069",
+        "det_070",
+        "det_074"
+      ],
+      "cohesion": 0.61
+    },
+    {
+      "group_id": "group_002",
+      "label": "group_002",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 5,
+      "detection_ids": [
+        "det_062",
+        "det_063",
+        "det_064",
+        "det_065",
+        "det_073"
+      ],
+      "cohesion": 0.805
+    },
+    {
+      "group_id": "group_003",
+      "label": "PLAYTEX",
+      "label_source": "ocr",
+      "label_confidence": 0.942,
+      "member_count": 5,
+      "detection_ids": [
+        "det_076",
+        "det_081",
+        "det_082",
+        "det_083",
+        "det_084"
+      ],
+      "cohesion": 0.853
+    },
+    {
+      "group_id": "group_004",
+      "label": "group_004",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 4,
+      "detection_ids": [
+        "det_021",
+        "det_023",
+        "det_028",
+        "det_029"
+      ],
+      "cohesion": 0.788
+    },
+    {
+      "group_id": "group_005",
+      "label": "group_005",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_002",
+        "det_075"
+      ],
+      "cohesion": 0.865
+    },
+    {
+      "group_id": "group_006",
+      "label": "group_006",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_006",
+        "det_077"
+      ],
+      "cohesion": 0.748
+    },
+    {
+      "group_id": "group_007",
+      "label": "group_007",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_007",
+        "det_080"
+      ],
+      "cohesion": 0.771
+    },
+    {
+      "group_id": "group_008",
+      "label": "group_008",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_047",
+        "det_053"
+      ],
+      "cohesion": 0.921
+    },
+    {
+      "group_id": "group_009",
+      "label": "group_009",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_060",
+        "det_061"
+      ],
+      "cohesion": 0.839
+    },
+    {
+      "group_id": "group_010",
+      "label": "group_010",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 2,
+      "detection_ids": [
+        "det_078",
+        "det_079"
+      ],
+      "cohesion": 0.876
+    },
+    {
+      "group_id": "group_011",
+      "label": "group_011",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_030"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_012",
+      "label": "group_012",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_071"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_013",
+      "label": "group_013",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_072"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_014",
+      "label": "group_014",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_085"
+      ],
+      "cohesion": 1.0
+    }
+  ],
+  "models": {
+    "detector": "yoloe-11s-seg-pf.pt",
+    "detector_backend": "ultralytics-yoloe"
+  },
+  "visualization": {
+    "available": true,
+    "url": "/outputs/14_feminine_kotex_hk_b_visualization.jpg"
+  }
+}

@@ -1,0 +1,1107 @@
+{
+  "status": "success",
+  "request_id": "09_haircare_pantene_id",
+  "processing_time_ms": 1202.96,
+  "timings_ms": {
+    "preprocess_ms": 24.16,
+    "detection_ms": 382.32,
+    "grouping_ms": 785.23,
+    "visualization_ms": 11.16,
+    "total_ms": 1202.96
+  },
+  "image": {
+    "width": 2000,
+    "height": 1125,
+    "processed_width": 1600,
+    "processed_height": 900
+  },
+  "parameters": {
+    "confidence_threshold": 0.05,
+    "group_threshold": 0.72
+  },
+  "summary": {
+    "detection_count": 69,
+    "group_count": 10,
+    "largest_group_size": 26,
+    "ocr_used": true,
+    "embedding_used": true
+  },
+  "detections": [
+    {
+      "detection_id": "det_001",
+      "bbox": {
+        "x1": 19,
+        "y1": 0,
+        "x2": 157,
+        "y2": 89
+      },
+      "confidence": 0.267,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_002",
+      "bbox": {
+        "x1": 160,
+        "y1": 0,
+        "x2": 280,
+        "y2": 85
+      },
+      "confidence": 0.2238,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_003",
+      "bbox": {
+        "x1": 286,
+        "y1": 0,
+        "x2": 399,
+        "y2": 83
+      },
+      "confidence": 0.2344,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_004",
+      "bbox": {
+        "x1": 319,
+        "y1": 0,
+        "x2": 1588,
+        "y2": 81
+      },
+      "confidence": 0.1199,
+      "class_name": "product",
+      "group_id": "group_006",
+      "label": "group_006"
+    },
+    {
+      "detection_id": "det_005",
+      "bbox": {
+        "x1": 0,
+        "y1": 154,
+        "x2": 17,
+        "y2": 408
+      },
+      "confidence": 0.0873,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_006",
+      "bbox": {
+        "x1": 9,
+        "y1": 163,
+        "x2": 91,
+        "y2": 411
+      },
+      "confidence": 0.3439,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_007",
+      "bbox": {
+        "x1": 88,
+        "y1": 160,
+        "x2": 170,
+        "y2": 412
+      },
+      "confidence": 0.4117,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_008",
+      "bbox": {
+        "x1": 164,
+        "y1": 159,
+        "x2": 248,
+        "y2": 410
+      },
+      "confidence": 0.3803,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_009",
+      "bbox": {
+        "x1": 244,
+        "y1": 159,
+        "x2": 327,
+        "y2": 410
+      },
+      "confidence": 0.4238,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_010",
+      "bbox": {
+        "x1": 323,
+        "y1": 159,
+        "x2": 403,
+        "y2": 410
+      },
+      "confidence": 0.4891,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_011",
+      "bbox": {
+        "x1": 401,
+        "y1": 159,
+        "x2": 482,
+        "y2": 408
+      },
+      "confidence": 0.3566,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_012",
+      "bbox": {
+        "x1": 481,
+        "y1": 160,
+        "x2": 562,
+        "y2": 408
+      },
+      "confidence": 0.3371,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_013",
+      "bbox": {
+        "x1": 561,
+        "y1": 161,
+        "x2": 644,
+        "y2": 407
+      },
+      "confidence": 0.378,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_014",
+      "bbox": {
+        "x1": 646,
+        "y1": 196,
+        "x2": 724,
+        "y2": 406
+      },
+      "confidence": 0.54,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_015",
+      "bbox": {
+        "x1": 725,
+        "y1": 196,
+        "x2": 801,
+        "y2": 407
+      },
+      "confidence": 0.4932,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_016",
+      "bbox": {
+        "x1": 802,
+        "y1": 196,
+        "x2": 877,
+        "y2": 406
+      },
+      "confidence": 0.4807,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_017",
+      "bbox": {
+        "x1": 878,
+        "y1": 129,
+        "x2": 962,
+        "y2": 408
+      },
+      "confidence": 0.5841,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_018",
+      "bbox": {
+        "x1": 962,
+        "y1": 130,
+        "x2": 1046,
+        "y2": 408
+      },
+      "confidence": 0.5281,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_019",
+      "bbox": {
+        "x1": 1072,
+        "y1": 193,
+        "x2": 1153,
+        "y2": 402
+      },
+      "confidence": 0.2497,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_020",
+      "bbox": {
+        "x1": 1179,
+        "y1": 189,
+        "x2": 1262,
+        "y2": 403
+      },
+      "confidence": 0.2516,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_021",
+      "bbox": {
+        "x1": 1277,
+        "y1": 185,
+        "x2": 1364,
+        "y2": 402
+      },
+      "confidence": 0.2777,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_022",
+      "bbox": {
+        "x1": 1372,
+        "y1": 187,
+        "x2": 1462,
+        "y2": 401
+      },
+      "confidence": 0.334,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_023",
+      "bbox": {
+        "x1": 1471,
+        "y1": 189,
+        "x2": 1565,
+        "y2": 402
+      },
+      "confidence": 0.3455,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_024",
+      "bbox": {
+        "x1": 1567,
+        "y1": 259,
+        "x2": 1600,
+        "y2": 403
+      },
+      "confidence": 0.1622,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_025",
+      "bbox": {
+        "x1": 503,
+        "y1": 412,
+        "x2": 583,
+        "y2": 460
+      },
+      "confidence": 0.0612,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_026",
+      "bbox": {
+        "x1": 708,
+        "y1": 414,
+        "x2": 787,
+        "y2": 459
+      },
+      "confidence": 0.1208,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_027",
+      "bbox": {
+        "x1": 788,
+        "y1": 410,
+        "x2": 873,
+        "y2": 458
+      },
+      "confidence": 0.0949,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_028",
+      "bbox": {
+        "x1": 938,
+        "y1": 471,
+        "x2": 980,
+        "y2": 517
+      },
+      "confidence": 0.1178,
+      "class_name": "product",
+      "group_id": "group_009",
+      "label": "group_009"
+    },
+    {
+      "detection_id": "det_029",
+      "bbox": {
+        "x1": 989,
+        "y1": 410,
+        "x2": 1070,
+        "y2": 458
+      },
+      "confidence": 0.1161,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_030",
+      "bbox": {
+        "x1": 1123,
+        "y1": 410,
+        "x2": 1205,
+        "y2": 457
+      },
+      "confidence": 0.0802,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_031",
+      "bbox": {
+        "x1": 14,
+        "y1": 501,
+        "x2": 93,
+        "y2": 757
+      },
+      "confidence": 0.2544,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_032",
+      "bbox": {
+        "x1": 91,
+        "y1": 505,
+        "x2": 170,
+        "y2": 757
+      },
+      "confidence": 0.2815,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_033",
+      "bbox": {
+        "x1": 166,
+        "y1": 506,
+        "x2": 248,
+        "y2": 757
+      },
+      "confidence": 0.2567,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_034",
+      "bbox": {
+        "x1": 247,
+        "y1": 502,
+        "x2": 324,
+        "y2": 757
+      },
+      "confidence": 0.2405,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_035",
+      "bbox": {
+        "x1": 321,
+        "y1": 501,
+        "x2": 402,
+        "y2": 756
+      },
+      "confidence": 0.2443,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_036",
+      "bbox": {
+        "x1": 400,
+        "y1": 500,
+        "x2": 482,
+        "y2": 761
+      },
+      "confidence": 0.328,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_037",
+      "bbox": {
+        "x1": 482,
+        "y1": 501,
+        "x2": 562,
+        "y2": 751
+      },
+      "confidence": 0.3534,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_038",
+      "bbox": {
+        "x1": 562,
+        "y1": 499,
+        "x2": 649,
+        "y2": 748
+      },
+      "confidence": 0.4881,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_039",
+      "bbox": {
+        "x1": 644,
+        "y1": 530,
+        "x2": 722,
+        "y2": 755
+      },
+      "confidence": 0.324,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_040",
+      "bbox": {
+        "x1": 723,
+        "y1": 530,
+        "x2": 799,
+        "y2": 755
+      },
+      "confidence": 0.2798,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_041",
+      "bbox": {
+        "x1": 799,
+        "y1": 532,
+        "x2": 875,
+        "y2": 755
+      },
+      "confidence": 0.3238,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_042",
+      "bbox": {
+        "x1": 875,
+        "y1": 469,
+        "x2": 961,
+        "y2": 761
+      },
+      "confidence": 0.2655,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_043",
+      "bbox": {
+        "x1": 960,
+        "y1": 470,
+        "x2": 1046,
+        "y2": 767
+      },
+      "confidence": 0.3826,
+      "class_name": "product",
+      "group_id": "group_001",
+      "label": "PANTENE"
+    },
+    {
+      "detection_id": "det_044",
+      "bbox": {
+        "x1": 1065,
+        "y1": 534,
+        "x2": 1149,
+        "y2": 759
+      },
+      "confidence": 0.3399,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_045",
+      "bbox": {
+        "x1": 1169,
+        "y1": 533,
+        "x2": 1251,
+        "y2": 760
+      },
+      "confidence": 0.3254,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_046",
+      "bbox": {
+        "x1": 1280,
+        "y1": 533,
+        "x2": 1363,
+        "y2": 759
+      },
+      "confidence": 0.344,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_047",
+      "bbox": {
+        "x1": 1369,
+        "y1": 532,
+        "x2": 1468,
+        "y2": 756
+      },
+      "confidence": 0.1894,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_048",
+      "bbox": {
+        "x1": 1473,
+        "y1": 521,
+        "x2": 1571,
+        "y2": 757
+      },
+      "confidence": 0.2448,
+      "class_name": "product",
+      "group_id": "group_002",
+      "label": "DOVE"
+    },
+    {
+      "detection_id": "det_049",
+      "bbox": {
+        "x1": 1578,
+        "y1": 513,
+        "x2": 1600,
+        "y2": 739
+      },
+      "confidence": 0.1259,
+      "class_name": "product",
+      "group_id": "group_008",
+      "label": "group_008"
+    },
+    {
+      "detection_id": "det_050",
+      "bbox": {
+        "x1": 3,
+        "y1": 834,
+        "x2": 62,
+        "y2": 900
+      },
+      "confidence": 0.1189,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_051",
+      "bbox": {
+        "x1": 76,
+        "y1": 838,
+        "x2": 140,
+        "y2": 899
+      },
+      "confidence": 0.0916,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_052",
+      "bbox": {
+        "x1": 156,
+        "y1": 838,
+        "x2": 227,
+        "y2": 900
+      },
+      "confidence": 0.1342,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_053",
+      "bbox": {
+        "x1": 235,
+        "y1": 838,
+        "x2": 303,
+        "y2": 900
+      },
+      "confidence": 0.1526,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_054",
+      "bbox": {
+        "x1": 316,
+        "y1": 837,
+        "x2": 380,
+        "y2": 900
+      },
+      "confidence": 0.1106,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_055",
+      "bbox": {
+        "x1": 390,
+        "y1": 837,
+        "x2": 465,
+        "y2": 900
+      },
+      "confidence": 0.154,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_056",
+      "bbox": {
+        "x1": 471,
+        "y1": 837,
+        "x2": 541,
+        "y2": 900
+      },
+      "confidence": 0.0936,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_057",
+      "bbox": {
+        "x1": 548,
+        "y1": 838,
+        "x2": 614,
+        "y2": 900
+      },
+      "confidence": 0.1173,
+      "class_name": "product",
+      "group_id": "group_003",
+      "label": "group_003"
+    },
+    {
+      "detection_id": "det_058",
+      "bbox": {
+        "x1": 637,
+        "y1": 850,
+        "x2": 699,
+        "y2": 899
+      },
+      "confidence": 0.0854,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_059",
+      "bbox": {
+        "x1": 672,
+        "y1": 771,
+        "x2": 753,
+        "y2": 825
+      },
+      "confidence": 0.0784,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_060",
+      "bbox": {
+        "x1": 722,
+        "y1": 851,
+        "x2": 770,
+        "y2": 900
+      },
+      "confidence": 0.1578,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_061",
+      "bbox": {
+        "x1": 788,
+        "y1": 850,
+        "x2": 844,
+        "y2": 900
+      },
+      "confidence": 0.2215,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_062",
+      "bbox": {
+        "x1": 789,
+        "y1": 771,
+        "x2": 871,
+        "y2": 824
+      },
+      "confidence": 0.0605,
+      "class_name": "product",
+      "group_id": "group_004",
+      "label": "group_004"
+    },
+    {
+      "detection_id": "det_063",
+      "bbox": {
+        "x1": 859,
+        "y1": 826,
+        "x2": 946,
+        "y2": 900
+      },
+      "confidence": 0.1227,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_064",
+      "bbox": {
+        "x1": 947,
+        "y1": 827,
+        "x2": 1034,
+        "y2": 900
+      },
+      "confidence": 0.098,
+      "class_name": "product",
+      "group_id": "group_005",
+      "label": "group_005"
+    },
+    {
+      "detection_id": "det_065",
+      "bbox": {
+        "x1": 1084,
+        "y1": 854,
+        "x2": 1147,
+        "y2": 900
+      },
+      "confidence": 0.0649,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_066",
+      "bbox": {
+        "x1": 1306,
+        "y1": 835,
+        "x2": 1384,
+        "y2": 900
+      },
+      "confidence": 0.0881,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_067",
+      "bbox": {
+        "x1": 1375,
+        "y1": 833,
+        "x2": 1450,
+        "y2": 900
+      },
+      "confidence": 0.1182,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_068",
+      "bbox": {
+        "x1": 1474,
+        "y1": 876,
+        "x2": 1523,
+        "y2": 900
+      },
+      "confidence": 0.1272,
+      "class_name": "product",
+      "group_id": "group_007",
+      "label": "group_007"
+    },
+    {
+      "detection_id": "det_069",
+      "bbox": {
+        "x1": 1546,
+        "y1": 870,
+        "x2": 1600,
+        "y2": 900
+      },
+      "confidence": 0.1108,
+      "class_name": "product",
+      "group_id": "group_010",
+      "label": "group_010"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "group_001",
+      "label": "PANTENE",
+      "label_source": "ocr",
+      "label_confidence": 0.935,
+      "member_count": 26,
+      "detection_ids": [
+        "det_006",
+        "det_007",
+        "det_008",
+        "det_009",
+        "det_010",
+        "det_011",
+        "det_012",
+        "det_013",
+        "det_014",
+        "det_015",
+        "det_016",
+        "det_017",
+        "det_018",
+        "det_031",
+        "det_032",
+        "det_033",
+        "det_034",
+        "det_035",
+        "det_036",
+        "det_037",
+        "det_038",
+        "det_039",
+        "det_040",
+        "det_041",
+        "det_042",
+        "det_043"
+      ],
+      "cohesion": 0.726
+    },
+    {
+      "group_id": "group_002",
+      "label": "DOVE",
+      "label_source": "ocr",
+      "label_confidence": 0.977,
+      "member_count": 10,
+      "detection_ids": [
+        "det_019",
+        "det_020",
+        "det_021",
+        "det_022",
+        "det_023",
+        "det_044",
+        "det_045",
+        "det_046",
+        "det_047",
+        "det_048"
+      ],
+      "cohesion": 0.858
+    },
+    {
+      "group_id": "group_003",
+      "label": "group_003",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 8,
+      "detection_ids": [
+        "det_050",
+        "det_051",
+        "det_052",
+        "det_053",
+        "det_054",
+        "det_055",
+        "det_056",
+        "det_057"
+      ],
+      "cohesion": 0.91
+    },
+    {
+      "group_id": "group_004",
+      "label": "group_004",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 7,
+      "detection_ids": [
+        "det_025",
+        "det_026",
+        "det_027",
+        "det_029",
+        "det_030",
+        "det_059",
+        "det_062"
+      ],
+      "cohesion": 0.923
+    },
+    {
+      "group_id": "group_005",
+      "label": "group_005",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 5,
+      "detection_ids": [
+        "det_058",
+        "det_060",
+        "det_061",
+        "det_063",
+        "det_064"
+      ],
+      "cohesion": 0.833
+    },
+    {
+      "group_id": "group_006",
+      "label": "group_006",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 4,
+      "detection_ids": [
+        "det_001",
+        "det_002",
+        "det_003",
+        "det_004"
+      ],
+      "cohesion": 0.831
+    },
+    {
+      "group_id": "group_007",
+      "label": "group_007",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 4,
+      "detection_ids": [
+        "det_065",
+        "det_066",
+        "det_067",
+        "det_068"
+      ],
+      "cohesion": 0.837
+    },
+    {
+      "group_id": "group_008",
+      "label": "group_008",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 3,
+      "detection_ids": [
+        "det_005",
+        "det_024",
+        "det_049"
+      ],
+      "cohesion": 0.84
+    },
+    {
+      "group_id": "group_009",
+      "label": "group_009",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_028"
+      ],
+      "cohesion": 1.0
+    },
+    {
+      "group_id": "group_010",
+      "label": "group_010",
+      "label_source": "cluster",
+      "label_confidence": 0.0,
+      "member_count": 1,
+      "detection_ids": [
+        "det_069"
+      ],
+      "cohesion": 1.0
+    }
+  ],
+  "models": {
+    "detector": "yoloe-11s-seg-pf.pt",
+    "detector_backend": "ultralytics-yoloe"
+  },
+  "visualization": {
+    "available": true,
+    "url": "/outputs/09_haircare_pantene_id_visualization.jpg"
+  }
+}

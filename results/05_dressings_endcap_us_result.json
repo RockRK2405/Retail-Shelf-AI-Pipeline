@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "request_id": "5",
-  "processing_time_ms": 4045.09,
+  "request_id": "05_dressings_endcap_us",
+  "processing_time_ms": 4007.73,
   "timings_ms": {
-    "preprocess_ms": 8.25,
-    "detection_ms": 827.76,
-    "grouping_ms": 3192.05,
-    "visualization_ms": 16.9,
-    "total_ms": 4045.09
+    "preprocess_ms": 8.15,
+    "detection_ms": 889.69,
+    "grouping_ms": 3092.73,
+    "visualization_ms": 17.03,
+    "total_ms": 4007.73
   },
   "image": {
     "width": 1500,
@@ -3114,6 +3114,6 @@
   },
   "visualization": {
     "available": true,
-    "url": "/outputs/5_visualization.jpg"
+    "url": "/outputs/05_dressings_endcap_us_visualization.jpg"
   }
 }

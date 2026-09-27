@@ -297,3 +297,36 @@ def test_segmentation_does_not_swallow_real_brands(brand):
     """The segmenter must not decompose a genuine brand into stopwords."""
     assert is_brandlike(brand)
     assert normalise_text(brand) == [brand]
+
+
+# ------------------------------------------------------------ determinism
+def test_label_choice_is_reproducible_under_tied_votes():
+    """Ties must not be resolved by insertion order.
+
+    ``Counter.most_common()`` orders equal counts by insertion, and insertion
+    order here follows OCR's line order, which is not stable across runs when
+    crops are read on a thread pool. A two-member group reading "whiskey" once
+    and "jennessee" once was observed getting a different name on different
+    runs of byte-identical input.
+    """
+    forward = [
+        OcrRecord(tokens=["whiskey"], confidence=0.9),
+        OcrRecord(tokens=["jennessee"], confidence=0.9),
+    ]
+    reverse = [
+        OcrRecord(tokens=["jennessee"], confidence=0.9),
+        OcrRecord(tokens=["whiskey"], confidence=0.9),
+    ]
+    assert dominant_token(forward, [0, 1], min_support=1) == dominant_token(
+        reverse, [0, 1], min_support=1
+    )
+
+
+def test_a_clear_majority_still_wins_over_alphabetical_order():
+    """The tie-break must not override actual vote counts."""
+    records = [
+        OcrRecord(tokens=["zenses"], confidence=0.9),
+        OcrRecord(tokens=["zenses"], confidence=0.9),
+        OcrRecord(tokens=["apothic"], confidence=0.9),
+    ]
+    assert dominant_token(records, [0, 1, 2], min_support=2) == "zenses"

@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "request_id": "3",
-  "processing_time_ms": 1118.36,
+  "request_id": "03_adultcare_seni_ru",
+  "processing_time_ms": 1148.95,
   "timings_ms": {
-    "preprocess_ms": 23.77,
-    "detection_ms": 353.97,
-    "grouping_ms": 730.4,
-    "visualization_ms": 10.11,
-    "total_ms": 1118.36
+    "preprocess_ms": 24.88,
+    "detection_ms": 353.7,
+    "grouping_ms": 760.08,
+    "visualization_ms": 10.16,
+    "total_ms": 1148.95
   },
   "image": {
     "width": 1125,
@@ -760,6 +760,6 @@
   },
   "visualization": {
     "available": true,
-    "url": "/outputs/3_visualization.jpg"
+    "url": "/outputs/03_adultcare_seni_ru_visualization.jpg"
   }
 }

@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "request_id": "4",
-  "processing_time_ms": 1739.87,
+  "request_id": "04_beverages_bournvita_in",
+  "processing_time_ms": 1715.63,
   "timings_ms": {
-    "preprocess_ms": 23.4,
-    "detection_ms": 371.29,
-    "grouping_ms": 1333.37,
-    "visualization_ms": 11.71,
-    "total_ms": 1739.87
+    "preprocess_ms": 23.1,
+    "detection_ms": 376.67,
+    "grouping_ms": 1304.54,
+    "visualization_ms": 11.22,
+    "total_ms": 1715.63
   },
   "image": {
     "width": 1125,
@@ -168,7 +168,7 @@
       "confidence": 0.0959,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "VITA"
+      "label": "BOURN"
     },
     {
       "detection_id": "det_012",
@@ -181,7 +181,7 @@
       "confidence": 0.1329,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "VITA"
+      "label": "BOURN"
     },
     {
       "detection_id": "det_013",
@@ -194,7 +194,7 @@
       "confidence": 0.1338,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "VITA"
+      "label": "BOURN"
     },
     {
       "detection_id": "det_014",
@@ -207,7 +207,7 @@
       "confidence": 0.1138,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "VITA"
+      "label": "BOURN"
     },
     {
       "detection_id": "det_015",
@@ -220,7 +220,7 @@
       "confidence": 0.1763,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "VITA"
+      "label": "BOURN"
     },
     {
       "detection_id": "det_016",
@@ -233,7 +233,7 @@
       "confidence": 0.0674,
       "class_name": "product",
       "group_id": "group_002",
-      "label": "VITA"
+      "label": "BOURN"
     },
     {
       "detection_id": "det_017",
@@ -726,7 +726,7 @@
     },
     {
       "group_id": "group_002",
-      "label": "VITA",
+      "label": "BOURN",
       "label_source": "ocr",
       "label_confidence": 0.96,
       "member_count": 6,
@@ -890,6 +890,6 @@
   },
   "visualization": {
     "available": true,
-    "url": "/outputs/4_visualization.jpg"
+    "url": "/outputs/04_beverages_bournvita_in_visualization.jpg"
   }
 }

@@ -68,7 +68,7 @@ Other endpoints: `GET /health`, `GET /ready`, `GET /config`,
 
 | Location | What |
 | --- | --- |
-| **`sample_data/output/`** | **Pre-generated annotated images for all 5 sample shelves — included in the archive.** `*_visualization.jpg` plus `*_result.json` and `summary.json`. |
+| **`results/`** | **Pre-generated annotated images for all 5 sample shelves — included in the archive.** `*_visualization.jpg` plus `*_result.json` and `summary.json`. |
 | `outputs/` | Visualisations generated at run time, one per request, named `<request_id>.jpg`. Gitignored and not in the archive. |
 | `GET /outputs/<id>` | How a client fetches one. The response returns a **URL**, never a server path. |
 
@@ -77,7 +77,7 @@ Regenerate everything with `python scripts/run_demo.py`.
 ## 5. Test command
 
 ```bash
-pytest tests/ -q                       # 116 tests, ~0.8 s, no models needed
+pytest tests/ -q                       # 147 tests, ~0.8 s, no models needed
 RUN_INTEGRATION=1 pytest tests/ -q     # + 5 tests that load the real models
 ```
 
@@ -85,12 +85,12 @@ RUN_INTEGRATION=1 pytest tests/ -q     # + 5 tests that load the real models
 
 `make test`:
 ```
-116 passed, 5 skipped in 0.75s
+147 passed, 5 skipped in 0.82s
 ```
 
 `RUN_INTEGRATION=1 pytest tests/ -q`:
 ```
-121 passed in 7.2s
+152 passed in 7.2s
 ```
 
 `python scripts/run_demo.py`:
@@ -116,6 +116,8 @@ Infilect_Assignment/
 ├── README.md                     start here — setup, API, results, limitations
 ├── SUBMISSION_CHECKLIST.md       this file
 ├── docs/
+│   ├── research_document.md      abstract, gaps, papers/patents, datasets,
+│   │                             methodology, algorithms, flowcharts, results
 │   ├── technical_report.md       design decisions, benchmarks, alternatives
 │   ├── architecture.md           services, data flow, failure modes
 │   └── api.md                    full API reference + per-block JSON contracts
@@ -126,11 +128,11 @@ Infilect_Assignment/
 │   ├── visualization/            colour-coded renderer
 │   └── gateway/                  public API, web UI, orchestration
 ├── web/                          index.html · styles.css · app.js
-├── tests/                        121 tests
+├── tests/                        152 tests
 ├── scripts/                      download_models · run_demo · services · make_submission
 ├── sample_data/
 │   ├── input/                    5 real shelf photographs
-│   └── output/                   ANNOTATED VISUALISATIONS + JSON results
+│   └── (annotated outputs live in results/)
 ├── Dockerfile, docker-compose.yml, .dockerignore
 ├── requirements.txt, requirements-dev.txt, .env.example
 ├── Makefile, run.sh, .gitignore
@@ -144,7 +146,7 @@ Infilect_Assignment/
 | `.git/` | History is not part of the deliverable. |
 | `.venv/` | Machine-specific; recreated by `pip install -r requirements-dev.txt`. |
 | `models/*.pt` | ~33 MB of third-party weights, not ours to redistribute. `python scripts/download_models.py` fetches them from public GitHub release assets. |
-| `outputs/*.jpg` | Runtime artefacts. Sample outputs are kept in `sample_data/output/`. |
+| `outputs/*.jpg` | Runtime artefacts. Sample outputs are kept in `results/`. |
 | `__pycache__/`, `.pytest_cache/` | Build/test caches. |
 | `.env` | Local overrides. `.env.example` documents every variable. |
 | `.run/`, `*.log` | Local PID files and logs. |
@@ -182,12 +184,12 @@ runnable.
 | Detection works | 36–197 facings per sample image |
 | Grouping works | 8–32 groups per sample image |
 | Unique group ids | `group_001` … `group_0NN`, every detection assigned exactly one |
-| Visualisation generated | `sample_data/output/*_visualization.jpg` |
+| Visualisation generated | `results/*_visualization.jpg` |
 | Colour-coded boxes | One generated colour per group + legend |
 | Browser displays output | Web UI shows the image, counts, timings and JSON |
-| Clean JSON | `docs/api.md`, `sample_data/output/*_result.json` |
+| Clean JSON | `docs/api.md`, `results/*_result.json` |
 | Errors handled | `tests/test_api.py`, `docs/api.md` error table |
-| Tests pass | `pytest tests/ -q` → 116 passed |
+| Tests pass | `pytest tests/ -q` → 147 passed |
 | Architecture documented | `docs/architecture.md` |
 | API documented | `docs/api.md` |
 | Technical report | `docs/technical_report.md` |

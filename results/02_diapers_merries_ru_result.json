@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "request_id": "2",
-  "processing_time_ms": 1649.21,
+  "request_id": "02_diapers_merries_ru",
+  "processing_time_ms": 1714.54,
   "timings_ms": {
-    "preprocess_ms": 22.48,
-    "detection_ms": 554.0,
-    "grouping_ms": 1061.73,
-    "visualization_ms": 10.88,
-    "total_ms": 1649.21
+    "preprocess_ms": 23.28,
+    "detection_ms": 546.77,
+    "grouping_ms": 1133.11,
+    "visualization_ms": 11.27,
+    "total_ms": 1714.54
   },
   "image": {
     "width": 1125,
@@ -620,6 +620,6 @@
   },
   "visualization": {
     "available": true,
-    "url": "/outputs/2_visualization.jpg"
+    "url": "/outputs/02_diapers_merries_ru_visualization.jpg"
   }
 }

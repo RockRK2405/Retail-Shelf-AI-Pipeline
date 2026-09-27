@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "request_id": "1",
-  "processing_time_ms": 3247.48,
+  "request_id": "01_diapers_multibrand_ru",
+  "processing_time_ms": 3213.82,
   "timings_ms": {
-    "preprocess_ms": 51.84,
-    "detection_ms": 733.49,
-    "grouping_ms": 2424.35,
-    "visualization_ms": 37.63,
-    "total_ms": 3247.48
+    "preprocess_ms": 30.15,
+    "detection_ms": 712.08,
+    "grouping_ms": 2431.49,
+    "visualization_ms": 39.95,
+    "total_ms": 3213.82
   },
   "image": {
     "width": 1125,
@@ -814,6 +814,6 @@
   },
   "visualization": {
     "available": true,
-    "url": "/outputs/1_visualization.jpg"
+    "url": "/outputs/01_diapers_multibrand_ru_visualization.jpg"
   }
 }

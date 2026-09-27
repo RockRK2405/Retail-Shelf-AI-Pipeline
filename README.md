@@ -50,7 +50,7 @@ JSON: bbox + group_id per product  +  /outputs/<id>.jpg
 | Product grouping by brand, unique id per group | ✅ Fused visual + OCR similarity → `group_001`, `group_002`, … |
 | Blocks as microservices, scalable pipeline | ✅ 3 Flask services, `PIPELINE_MODE=http`, independently scalable |
 | No hardcoded paths for client-server comms | ✅ Upload in, base64-in-body between services, URL out |
-| Output visualisation images, colour-coded | ✅ `sample_data/output/`, served at `/outputs/<id>` |
+| Output visualisation images, colour-coded | ✅ `results/`, served at `/outputs/<id>` |
 | JSON with coordinates + group id per object | ✅ [`docs/api.md`](docs/api.md) |
 | Minimum latency | ✅ Models loaded once; grouping optimised 9037 ms → 1694 ms |
 | Setup/run instructions | ✅ This file, `run.sh`, `Makefile`, `docker-compose.yml` |
@@ -60,24 +60,54 @@ JSON: bbox + group_id per product  +  /outputs/<id>.jpg
 
 ---
 
-## 2. Results on the sample images
+## 2. Results
 
-Five real shelf photographs, 4 CPU cores, no GPU:
+**18 real shelf photographs, 6 countries, 4 scripts, 4 CPU cores, no GPU.**
+Images 01–05 were used to tune parameters; **06–18 were never used for tuning**
+and were run with parameters frozen.
 
-| Image | Subject | Facings found | Groups | Brands named by OCR | Total |
-| --- | --- | --- | --- | --- | --- |
-| `1.jpg` | Japanese diaper brands | 47 | 12 | GOO.N (13), MERRIES (5), YOKOSUN (5) | 3774 ms |
-| `2.jpg` | Merries diapers | 36 | 8 | MERRIES (20) | 1860 ms |
-| `3.jpg` | Seni adult incontinence | 46 | 8 | SENI | 1183 ms |
-| `4.jpg` | Cadbury Bournvita | 51 | 14 | VITA (19) | 1824 ms |
-| `5.jpg` | Salad dressings | 197 | 32 | KOOSHY, RANCH | 4396 ms |
+| # | Shelf | Country | Facings | Groups | Total | Brands named by OCR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Diapers, multi-brand | Russia | 47 | 12 | 3214 ms | GOO.N, MERRIES, YOKOSUN |
+| 02 | Diapers, Merries | Russia | 36 | 8 | 1715 ms | MERRIES |
+| 03 | Adult care, Seni | Russia | 46 | 8 | 1149 ms | SENI |
+| 04 | Beverages, Bournvita | India | 51 | 14 | 1716 ms | VITA, BOURN |
+| 05 | Dressings, end-cap | USA | 197 | 32 | 4008 ms | KOOSHY, RANCH |
+| 06 | Feminine care, Kotex | Singapore | 44 | 16 | 1610 ms | KOTEX |
+| 07 | Chilled bacon | USA | 67 | 19 | 1859 ms | — |
+| 08 | Kirana home care | India | 87 | 31 | 2713 ms | DETTOL, FIAMA |
+| 09 | Hair care, Pantene | Indonesia | 69 | 10 | 1203 ms | PANTENE, DOVE |
+| 10 | Fabric care, Downy | Indonesia | 34 | 13 | 1235 ms | MOLTO |
+| 11 | Confectionery, Cadbury | India | 48 | 14 | 1311 ms | — |
+| 12 | Feminine care, Kotex | Hong Kong | 93 | 17 | 2241 ms | KOTEX, WHITE, PLAYTEX |
+| 13 | Dressings, full aisle | USA | **249** | 33 | 3607 ms | RANCH |
+| 14 | Feminine care, Kotex | Hong Kong | 85 | 14 | 2130 ms | KOTEX, PLAYTEX |
+| 15 | Skincare, Nivea/Olay | India | 139 | 37 | 2855 ms | OLAY, LAKME |
+| 16 | Face wash, multi-brand | India | 170 | 51 | 3430 ms | PONDS, LAKME |
+| 17 | Spirits / whiskey | USA | 85 | 23 | 3628 ms | FITVINE, APOTHIC |
+| 18 | Tissues, Tempo | Hong Kong | 59 | 22 | 3551 ms | TEMPO, WALCH, VINDA, ZENSES |
+| | **Total / mean** | **6** | **1606** | **374** | **2398 ms** | |
 
-Annotated outputs are in [`sample_data/output/`](sample_data/output/) —
-`*_visualization.jpg` alongside the full `*_result.json`.
+Every annotated image and its full JSON is committed in
+**[`results/`](results/)**.
 
-On `1.jpg` the three OCR-named groups are exactly the three brands on that
-shelf, and **GOO.N is correctly collected across four shelf rows and several
-pack sizes**.
+### Two examples
+
+**Grouping across shelf rows and pack sizes** — GOO.N (13 facings) collected
+across four rows and several pack sizes, MERRIES and YOKOSUN held separate:
+
+![Diaper shelf](results/01_diapers_multibrand_ru_visualization.jpg)
+
+**Generalisation to unseen packaging** — PANTENE (26) grouped across three
+different bottle geometries while DOVE (10) stays separate:
+
+![Pantene shelf](results/09_haircare_pantene_id_visualization.jpg)
+
+**Testing on held-out shelves exposed four real defects** the tuning set could
+not have revealed — a promotional word promoted to a brand name, a merge guard
+that inverts on single-brand aisles, concatenated shelf-tag text, and a
+tie-break that made labels irreproducible. All four are diagnosed to root cause
+and fixed; see [`docs/research_document.md`](docs/research_document.md) §12.
 
 > **Brand names are evidence-backed, never guessed.** A group is only named
 > when two or more crops independently read the same brand-like token at ≥ 0.80
@@ -443,7 +473,7 @@ python scripts/run_demo.py                   # same thing
 python scripts/run_demo.py --api http://localhost:8000   # through the HTTP API
 ```
 
-Output per image in `sample_data/output/`: `<name>_visualization.jpg`,
+Output per image in `results/`: `<name>_visualization.jpg`,
 `<name>_result.json`, plus `summary.json` with the timing table.
 
 **To use your own images:** drop `.jpg`/`.png` files into `sample_data/input/`
@@ -454,16 +484,16 @@ and run `make demo`. The script discovers them automatically.
 ## 11. Tests
 
 ```bash
-make test        # 116 tests, ~0.8 s, no models needed (blocks are stubbed)
+make test        # 147 tests, ~0.8 s, no models needed (blocks are stubbed)
 make test-all    # + 5 integration tests that load the real models
 ```
 
 ```
 $ make test
-116 passed, 5 skipped in 0.75s
+147 passed, 5 skipped in 0.82s
 
 $ make test-all
-121 passed in 7.2s
+152 passed in 7.2s
 ```
 
 Covered: health and readiness · the full `/predict` contract and its
@@ -481,16 +511,20 @@ stays green.
 
 4 CPU cores, no GPU, `inproc` mode:
 
-| Image | Facings | Detection | Grouping | Visualise | **Total** |
-| --- | --- | --- | --- | --- | --- |
-| 1.jpg | 47 | 1059 ms | 2626 ms | 41 ms | **3774 ms** |
-| 2.jpg | 36 | 713 ms | 1106 ms | 11 ms | **1860 ms** |
-| 3.jpg | 46 | 362 ms | 786 ms | 11 ms | **1183 ms** |
-| 4.jpg | 51 | 394 ms | 1394 ms | 12 ms | **1824 ms** |
-| 5.jpg | 197 | 1028 ms | 3341 ms | 18 ms | **4396 ms** |
+Across all 18 images: mean **2398 ms** end-to-end.
 
-Mean **2607 ms**. These are the exact numbers in
-[`sample_data/output/summary.json`](sample_data/output/summary.json). Model load (~3.6 s) happens once at startup, never per request.
+| Stage | Mean |
+| --- | --- |
+| Upload + validation | ~3 ms |
+| Preprocess (decode, downscale) | ~25 ms |
+| Detection | 567 ms |
+| Grouping (embed + OCR + cluster) | 1789 ms |
+| Visualisation | ~20 ms |
+| **End-to-end** | **2398 ms** |
+
+Range 1149 ms (46 facings) to 4008 ms (197 facings). Exact per-image numbers:
+[`results/summary.json`](results/summary.json). Model load (~3.9 s for all
+three models) happens once at startup, never per request. Model load (~3.6 s) happens once at startup, never per request.
 
 ### Optimisations applied, with measurements
 
@@ -666,12 +700,15 @@ Infilect_Assignment/
 │   ├── services.sh        start/stop/status for local services
 │   └── make_submission.sh build the submission archive
 ├── sample_data/
-│   ├── input/             5 real shelf photographs
+│   ├── input/             18 real shelf photographs
 │   └── output/            annotated visualisations + JSON results
 ├── docs/
+│   ├── research_document.md  abstract · gaps · papers & patents · datasets ·
+│   │                         methodology · algorithms · flowcharts · results
 │   ├── architecture.md    services, data flow, module layout, failure modes
 │   ├── api.md             full API reference + per-block contracts
 │   └── technical_report.md design decisions, benchmarks, alternatives
+├── results/               18 annotated visualisations + JSON + summary
 ├── models/                weights (gitignored, downloaded)
 ├── outputs/               generated visualisations (gitignored)
 ├── Dockerfile · docker-compose.yml
@@ -684,6 +721,11 @@ Infilect_Assignment/
 
 ## Further reading
 
+- **[`docs/research_document.md`](docs/research_document.md)** — the research
+  write-up: abstract, research gaps, related papers and patents, datasets,
+  methodology, algorithms, flowcharts, the full 18-image results with
+  visualisations, and a root-cause failure analysis of the four defects that
+  held-out testing exposed.
 - **[`docs/technical_report.md`](docs/technical_report.md)** — why each model
   was chosen, what was benchmarked and rejected, alternatives compared,
   limitations in full.

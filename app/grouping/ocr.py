@@ -336,7 +336,16 @@ def dominant_token(records: list[OcrRecord], indices: list[int], min_support: in
     if not counter or read_count == 0:
         return None
 
-    candidates = [(t, c) for t, c in counter.most_common() if is_brandlike(t)]
+    # Deterministic ordering. Counter.most_common() breaks ties by INSERTION
+    # order, and insertion order here follows the order OCR returned its text
+    # lines -- which is not stable across runs when crops are read on a thread
+    # pool. A two-member group whose crops read "whiskey" and "jennessee" once
+    # each would then be named differently on different runs of identical
+    # input. Sorting by (-count, token) makes the choice reproducible.
+    candidates = sorted(
+        ((t, c) for t, c in counter.items() if is_brandlike(t)),
+        key=lambda item: (-item[1], item[0]),
+    )
     if not candidates:
         return None
     token, support = candidates[0]
