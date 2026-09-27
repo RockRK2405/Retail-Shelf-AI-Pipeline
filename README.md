@@ -91,6 +91,32 @@ and were run with parameters frozen.
 Every annotated image and its full JSON is committed in
 **[`results/`](results/)**.
 
+### Measured accuracy — zero-shot on SKU-110K
+
+The 18 shelves above have no ground truth, so no accuracy metric is computed on
+them. Accuracy is instead measured against **SKU-110K** — the canonical
+densely-packed retail benchmark — which the detector has **never been trained
+on**:
+
+| Metric | Value |
+| --- | --- |
+| mAP@0.50 | **0.394** |
+| mAP@0.50:0.95 | 0.186 |
+| Precision@0.50 | 0.627 |
+| Recall@0.50 | 0.493 |
+| Sample | 200 test images, **28,068 annotated facings** |
+
+An ablation on that benchmark **contradicted one of this project's own claims**:
+containment suppression, presented as the load-bearing post-processing rule,
+*costs* ~8 mAP points on SKU-110K, because its annotations contain no nested
+boxes for the rule to remove. The finding is reported in full rather than
+omitted, and the claim narrowed —
+[`docs/research_document.md`](docs/research_document.md) §10A.
+
+```bash
+python scripts/evaluate_sku110k.py --data /path/to/SKU110K_fixed --limit 200
+```
+
 ### Two examples
 
 **Grouping across shelf rows and pack sizes** — GOO.N (13 facings) collected
@@ -484,16 +510,16 @@ and run `make demo`. The script discovers them automatically.
 ## 11. Tests
 
 ```bash
-make test        # 147 tests, ~0.8 s, no models needed (blocks are stubbed)
+make test        # 159 tests, ~2 s, no models needed (blocks are stubbed)
 make test-all    # + 5 integration tests that load the real models
 ```
 
 ```
 $ make test
-147 passed, 5 skipped in 0.82s
+159 passed, 5 skipped in 2.10s
 
 $ make test-all
-152 passed in 7.2s
+164 passed in 8s
 ```
 
 Covered: health and readiness · the full `/predict` contract and its
@@ -599,9 +625,10 @@ Stated plainly, because they matter more than the numbers:
    the Japanese and Cyrillic packaging in the sample set reads poorly, so brand
    naming is uneven. `VITA` rather than `BOURNVITA` is a word-segmentation
    artefact — the system reports the token it actually read.
-5. **No accuracy metrics.** The sample images have no ground-truth boxes or
-   group labels, so every figure in this README is a count or a latency. No
-   mAP or precision/recall is claimed, because none was measured.
+5. **Accuracy is measured only for detection, and only on SKU-110K.** The 18
+   supplied images have no ground truth, so their figures are counts and
+   latencies. **The grouping stage has no quantitative evaluation at all** —
+   no reachable public dataset carries the brand-group labels it would need.
 6. **Group ids are per-image,** not stable across requests.
 7. **Docker Compose is not a production cluster** — see §15.
 
@@ -695,6 +722,7 @@ Infilect_Assignment/
 ├── web/                   index.html · styles.css · app.js
 ├── tests/                 118 tests (113 fast + 5 integration)
 ├── scripts/
+│   ├── evaluate_sku110k.py  zero-shot mAP/precision/recall vs SKU-110K
 │   ├── download_models.py fetch weights from GitHub release assets
 │   ├── run_demo.py        batch demo, in-process or via the API
 │   ├── services.sh        start/stop/status for local services

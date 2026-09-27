@@ -24,6 +24,7 @@
 8. [Algorithms](#8-algorithms)
 9. [Flowcharts](#9-flowcharts)
 10. [Results](#10-results)
+10A. [Quantitative evaluation on SKU-110K](#10a-quantitative-evaluation-on-sku-110k)
 11. [Result gallery](#11-result-gallery)
 12. [Failure analysis](#12-failure-analysis)
 13. [Discussion](#13-discussion)
@@ -74,9 +75,14 @@ held out from the tuning set exposed **four defects** invisible to the tuning
 set — price-tag text promoted to a brand, a merge guard that fails on
 single-brand aisles, concatenated shelf-tag tokens, and a non-reproducible
 tie-break in label selection — each of which is diagnosed to root cause and
-resolved. We deliberately report no mAP or precision/recall: the evaluation
-images carry no ground-truth annotation, and computing such figures would
-require fabricating one.
+resolved. Because the 18 supplied images carry no annotation, no accuracy metric is
+computed on them. Accuracy is instead measured **zero-shot on SKU-110K** [1]:
+**mAP@0.50 = 0.394**, precision 0.627, recall 0.493 over 28,068 annotated
+facings. An ablation on that benchmark **contradicts** one of this work's own
+claims — containment suppression, presented as the load-bearing rule, *costs*
+~8 mAP points there, because SKU-110K's annotations contain no nesting for it
+to remove. That result is reported in full (§10A) rather than omitted, and the
+claim is narrowed accordingly.
 
 ---
 
@@ -741,6 +747,157 @@ level and not only at count level (gap **G6**).
 
 ---
 
+## 10A. Quantitative evaluation on SKU-110K
+
+§10 reports counts and latencies because the 18 supplied shelves carry no
+annotation. To obtain *measured* accuracy, the detector was additionally
+evaluated against **SKU-110K** [1] — the canonical densely-packed retail
+benchmark, single-class, ~147 annotated facings per image.
+
+**This is a zero-shot evaluation.** The detector has never seen SKU-110K, was
+not fine-tuned on it, and its parameters were fixed on unrelated shelf photos
+before this evaluation was run. No parameter was changed as a result of it.
+
+### 10A.1 Protocol
+
+| | |
+| --- | --- |
+| Split | `test` (2,936 images available; 200 sampled) |
+| Sampling | deterministic, `numpy` seed 0, over images present on disk |
+| Sample size | **200 images, 28,068 ground-truth facings** |
+| Metric | COCO-style 101-point interpolated AP, greedy highest-score-first matching, one GT per prediction |
+| Implementation | `scripts/evaluate_sku110k.py`, no `pycocotools` dependency |
+
+The metric code was validated before use against six analytic cases — exact IoU
+values, perfect detection (AP = 1.0), partial recall, duplicate predictions
+(must not double-count), all-false-positives (AP = 0), and IoU-threshold
+sensitivity. All six passed.
+
+### 10A.2 Headline result
+
+| Metric | Value |
+| --- | --- |
+| **mAP@0.50** | **0.394** |
+| mAP@0.75 | 0.155 |
+| mAP@0.50:0.95 | 0.186 |
+| Precision@0.50 | 0.627 |
+| Recall@0.50 | 0.493 |
+| F1@0.50 | 0.552 |
+| Predictions vs ground truth | 22,066 vs 28,068 |
+| Latency | 854 ms/image (CPU) |
+
+Roughly half of all annotated facings are recovered, at ~63 % precision, by a
+detector that has never been trained on retail data. That is the quantitative
+answer to the question this study poses. It is also, unambiguously, far below
+what a model fine-tuned on this dataset achieves — which is the expected and
+honest outcome of the trade made in §6.3.
+
+### 10A.3 Ablation — and a result that contradicts the narrative
+
+The retail post-processing of §8.2 was ablated on the **identical** 200-image
+sample:
+
+| Configuration | mAP@0.50 | mAP@0.50:0.95 | Precision | Recall | F1 | Predictions |
+| --- | --- | --- | --- | --- | --- | --- |
+| Full post-processing *(committed default)* | 0.394 | 0.186 | **0.627** | 0.493 | 0.552 | 22,066 |
+| Raw detector, no post-processing | 0.438 | 0.206 | 0.490 | **0.634** | 0.553 | 36,325 |
+| **Area filter only (containment disabled)** | **0.472** | **0.223** | 0.558 | 0.627 | **0.590** | 31,529 |
+| Containment only (area filter disabled) | 0.011 | 0.005 | 0.307 | 0.029 | 0.053 | 2,674 |
+
+Two findings, one of which is inconvenient.
+
+**Finding 1 — the two rules are strictly coupled, and order matters.**
+Containment suppression *without* the area filter is catastrophic: mAP collapses
+to 0.011 and predictions fall to 2,674. The reason is mechanical. If a
+whole-shelf box is not removed first, containment — which visits boxes
+largest-first — absorbs every genuine product inside it. The area filter is not
+a cosmetic pre-filter; it is a precondition for the containment rule being safe
+at all.
+
+**Finding 2 — containment suppression *costs* accuracy on SKU-110K.**
+Disabling it, while keeping the area filter, is the best configuration measured:
+mAP@0.50 rises from 0.394 to **0.472** and F1 from 0.552 to **0.590**. This
+directly contradicts the emphasis placed on containment suppression in §8.2,
+and it is reported rather than omitted.
+
+**Why.** Measuring the annotation geometry of a SKU-110K image explains it:
+
+```
+test_100.jpg — 1920×2560, 154 ground-truth facings
+  GT boxes >70% inside a larger GT box : 0  (0.0%)
+  GT box area as fraction of image     : median 0.0023, max 0.0125
+  GT boxes above our 12% max_frac cut  : 0
+```
+
+**No SKU-110K ground-truth box is nested inside another.** The annotations tile
+the shelf; facings are small (median 0.23 % of image area) and uniform. The
+failure mode containment suppression exists to remove — a photograph *printed
+on* a large pack, detected as an object in its own right — is essentially
+absent from this dataset, because SKU-110K images contain few large packs
+bearing imagery.
+
+So on SKU-110K the rule has no true nesting to remove, and everything it does
+remove is either a duplicate or a true positive. Worse, our own detector emits
+shelf-*row* boxes that fall **under** the 12 % area cut on these large images;
+those survive the filter and then cause containment to delete the correct small
+boxes inside them.
+
+![Ground truth vs prediction on SKU-110K](../results/sku110k_gt_vs_prediction.jpg)
+
+*Green: SKU-110K ground truth. Red: our predictions. The annotations tile the
+shelf with no nesting. Several of our red boxes span entire shelf rows — these
+are false positives that additionally trigger containment suppression against
+the correct boxes they enclose.*
+
+### 10A.4 What this changes, and what it does not
+
+The claim in §8.2 must be narrowed, and is:
+
+> Containment suppression is what makes an open-vocabulary detector usable on
+> **shelf photographs containing large packs that bear printed imagery**. On
+> SKU-110K's distribution — small, uniform, non-nested facings — it removes
+> true positives and costs ~8 mAP points.
+
+It remains the correct rule for the 18 supplied images, where the failure it
+targets is demonstrably present (a photographed infant on a diaper pack, §8.2)
+and where disabling it reintroduces nested false positives. It is the wrong
+rule for SKU-110K-like imagery.
+
+**The default was not changed.** Retuning it on SKU-110K would be tuning on the
+evaluation set, and would degrade the behaviour on the imagery the system was
+actually built for. Instead the rule is exposed as
+`DETECTION_CONTAINMENT_IOA`, and the operating guidance is now explicit:
+
+```bash
+# Shelf photos with large packs / printed imagery (default)
+DETECTION_CONTAINMENT_IOA=0.70
+
+# Densely tiled uniform facings, SKU-110K-like — disable containment
+DETECTION_CONTAINMENT_IOA=1.01
+```
+
+This is the gap between a rule that is *right* and a rule that is *right for a
+distribution*. A single held-out benchmark surfaced the difference; the 18
+qualitative images could not have, because the failure mode they contain is the
+one the rule was designed against.
+
+### 10A.5 Threats to this evaluation
+
+1. **200 of 2,936 test images.** Deterministically sampled, but a subset; the
+   figures carry sampling error not quantified here.
+2. **Single-class benchmark.** SKU-110K has no brand or SKU identity, so it
+   scores **detection only**. The grouping stage — the substance of the
+   assignment — remains unmeasured, and no public dataset used here evaluates
+   it.
+3. **Domain shift is real and asymmetric.** SKU-110K is predominantly US/
+   European large-format grocery. The supplied images include small independent
+   stores and four scripts. Neither set is a substitute for the other.
+4. **Not a leaderboard comparison.** Published SKU-110K results come from
+   models trained on its training split. Placing a zero-shot number beside them
+   would be a category error, and no such comparison is made here.
+
+---
+
 ## 11. Result gallery
 
 Full-resolution visualisations and the complete JSON for every image are in
@@ -1014,10 +1171,13 @@ transferable methodological point in the work.
 
 Stated plainly, because they bound every claim above.
 
-1. **No ground truth, therefore no accuracy metrics.** The evaluation images
-   carry no annotations. Every number reported is a **count or a latency**. No
-   mAP, precision, recall or cluster-purity figure is claimed, because none was
-   measured. Facing counts are *what the system found*, not *what was there*.
+1. **The 18 supplied images have no ground truth.** Every number in §10 is a
+   **count or a latency**; facing counts are *what the system found*, not
+   *what was there*. Measured accuracy comes only from SKU-110K (§10A), which
+   is a different distribution and scores detection only.
+   **The grouping stage — the substance of this assignment — has no
+   quantitative evaluation anywhere in this study**, because no reachable
+   public dataset carries the brand-group labels it would need.
 2. **Small evaluation set.** 18 images is enough to expose defects and
    demonstrate transfer; it is not enough to estimate performance distributions.
 3. **Not a retail-trained detector.** A general open-vocabulary model
